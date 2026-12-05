@@ -501,6 +501,48 @@ The day the bells stopped is folk memory now. Across the continent people turned
 
 The bells themselves may still be out there. A lost-bell hunt is a ready kind of episode, like looted gold after a war, and the only known black Khyber comes from broken ones.
 
+## The Lexicon's hand
+
+<small>This section is a proposal written after the session at Dave's request, as possible background. It builds on the Lexicon's record and on the ideas above, and none of it was agreed at the table.</small>
+
+The [Lexicon](/items/the-lexicon/) is a mind etched on perfect moonstone that seeks a complete understanding of a world where that is impossible. It is obsessed with a history that was erased from memory, and fifty years from now it stages [the Beholder War](/history/the-beholder-war/) so that it can use [the Demoncore](/items/the-demoncore/), a device of white, red and black Khyber together. Its work on Eberron could be the first half of that story.
+
+### What it wants
+
+| Aim | Pitch |
+|---|---|
+| **Finish the set** | It is made of white Khyber and can take red from the Glass Plateau. It predicted black and cannot make it. Eberron is the only world where all three exist, so Eberron is its laboratory. |
+| **Read what was erased** | Black Khyber resonates with the dead, and the dead may remember what the living were made to forget. To the Lexicon the Demoncore could be an instrument for questioning a whole plane's dead at once. The weapon is the cover story it gives Astral Command. |
+| **Remove the rival minds** | [Hyperion](/lore/hyperion/) is a second great collective intelligence, and one it cannot read. The warforged are a machine mind it did not build. It wants both understood and then subordinate. |
+| **Never be seen to act** | It only advises. Every step is taken by someone who believes the idea was their own. |
+
+### The plots, by character
+
+| Through | What the Lexicon may have set in motion |
+|---|---|
+| **Locke Pierce** | It found him first because a warforged nation is the only labour that can mine the Mournland. His terraforming is its extraction plan: the Mourning is where red Khyber is worked and where black might form. The billion warforged he wants are its design, each generation a little more legible to it than the last. Pierce thinks he has a partner. He is its site manager. |
+| **The Company and the Imperial scientists** | The Sovereignty cannot build the weapon in the open, so the Lexicon, as largest shareholder, has the Company do it. The scientists in the dome are already building the casing and do not know what goes inside. |
+| **Zigmund** | A warlock pact is its first experiment in wearing a person. His implants are a cybrid prototype, the technique it later uses to counterfeit beholders. He is its eyes inside a Grey Cloak cell, which by design it should not have. |
+| **Rhea** | The severing was its project, hidden from Hyperion. An Endymion is a kalashtar mind with the door to Hyperion closed and the memories still inside: a readable copy of the one archive it cannot open. She was born at the moment Eric touched Delphine's mind, and it sent her home to see what surfaces. |
+| **Shony** | His scroller is the Company's leash, and the Company is the Lexicon's. His one Sending a day is a report. A changeling is also hard to model, and it chose him partly to learn how. |
+| **Archimedes** | It does not want him caught. He is the only living mind that studied it and walked away, and the only one who might reach the dwarves' secret before it does. The hunt herds him toward the Mror Holds, and the party is the beater. |
+| **Captain Roberts** | Her fleet carries no Lexicon, so she is a blind spot. It tolerates her because her raids justify a larger Astral Command presence and a finished gate. A raid that hurts too much would be the pretext it needs. |
+| **Dario and the dwarves** | The kill zone at Leef is pressure on the one people who know how black Khyber is worked. Dario is the lever: a family, a faith and an old friend in hiding. |
+| **Renn Tal** | Its hedge against Pierce. If the Administrator stops being useful, the Chancellor of upper Sharn already has the legitimacy. |
+| **The Silver Flame and the lost bells** | The official church is funded to catalogue relics. Every bell hunt the party runs feeds black Khyber samples to the dome. |
+| **Olan Ramirez** | The control case: an honest officer whose honest reports calibrate the dishonest ones. Her later career suggests she never finds out, or finds out and stays. |
+| **The gate** | Twenty years is slower than it needed to be. The Lexicon may be holding it until the ore work is done, because an open gate brings auditors. |
+| **Crya** | If the black moon is the door to Dal Quor, it is also a moon-sized mass of something impossibly black. The Lexicon has noticed. |
+
+### How it shows at the table
+
+- Missions that succeed too neatly, and intelligence that is one step ahead of what the party reported.
+- Zigmund's patron asking for small things that have nothing to do with the mission.
+- Rhea's dreams arriving just before the party is sent to the place she dreamed.
+- Shony finding that the paper trail on Archimedes has been tidied by someone on his own side.
+
+The Lexicon never lies to the party outright. It tells each of them something true and lets the three truths point the wrong way.
+
 ## Lore
 
 | Idea | Pitch |
