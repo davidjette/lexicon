@@ -121,6 +121,38 @@
 		}
 	},
 	{
+		"id": "siberys",
+		"title": "Siberys",
+		"tagline": "Twenty years after First Contact, three agents of the Sovereignty arrive above a dying Eberron.",
+		"summary": "Twenty years after First Contact, three young Grey Cloaks wake above a wounded Eberron to hunt a terrorist called Archimedes, on a world that Locke Pierce administers and the machines are remaking.",
+		"banner": "/images/generated/campaign-siberys.webp",
+		"bannerPosition": "center",
+		"overview": "sessions/siberys-session-0",
+		"featured": {
+			"people": [
+				"people/locke-pierce",
+				"people/eric-the-cleric",
+				"people/gemma-corso",
+				"people/sir-dario-argentino",
+				"people/renn-tal"
+			],
+			"places": [
+				"places/mt-silicon",
+				"places/leef",
+				"places/sharn",
+				"places/new-mourning"
+			],
+			"organizations": [
+				"organizations/the-sovereignty-of-realms"
+			],
+			"history": [],
+			"sessions": [
+				"sessions/siberys-session-0"
+			],
+			"lore": []
+		}
+	},
+	{
 		"id": "starfall-tng",
 		"title": "Starfall: TNG",
 		"tagline": "The SSJ Zanzibar, five thousand years after the Ages.",
