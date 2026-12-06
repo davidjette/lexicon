@@ -203,6 +203,8 @@ gallery:
 
 **Siberys — Session 0** is the concept briefing for *Siberys*, the campaign that follows [Korth Ep 23 — First Contact](/sessions/korth-ep-23-the-father-of-the-hundreds/). It is an idea board and a proposal for a campaign bible, drawn from a five-hour brainstorm between Dave, Nico and JL. Nothing in it has happened in the world yet. Every entry is a pitch, held loosely, and any of the three DMs may bend it at the table. The pictures are concept art in deliberately mixed hands, some grand and some half finished.
 
+**Character sheets:** [Zigmund Burginbuns](/characters/zigmund-burginbuns/) · [Rhea Ward](/characters/rhea-ward/) · [Shony Hemlock](/characters/shony-hemlock/)
+
 ## The pitch
 
 Twenty years after First Contact, three young agents of the [Sovereignty](/organizations/the-sovereignty-of-realms/) wake from months of magical sleep above a wounded planet they have only read about. They are Grey Cloaks, the covert hand of a government they trust, sent to find a group of separatists who hold the recipe for a doomsday weapon. Their briefing is thin: the planet is war torn, a race of artificial life forms rules it, the locals are angry, and a terrorist named Archimedes destroys infrastructure. They believe every word.

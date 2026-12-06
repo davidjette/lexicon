@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rhea Ward · The Lexicon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=VT323&family=Share+Tech+Mono&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../sheet.css?v=2">
+</head>
+<body style="margin:0">
+<div class="sheet">
+
+  <!-- ================= TOP: what you need at the table ================= -->
+  <section class="top" aria-label="Playable numbers">
+    <div class="top-main">
+      <div class="kicker"><a href="../../">The Lexicon</a> &middot; <a href="../">Characters</a></div>
+      <h1 class="wordmark">Rhea Ward</h1>
+
+      <div class="banner">
+        <div><span class="label">Species</span><b>Kalashtar</b></div>
+        <div><span class="label">Class</span><b>Druid 4 (Circle of the Land)</b></div>
+        <div><span class="label">Level</span><b>4</b></div>
+        <div><span class="label">Background</span><b>Sage</b></div>
+        <div><span class="label">Primal Order</span><b>Warden</b></div>
+        <div><span class="label">Land</span><b>Temperate</b></div>
+      </div>
+
+      <div class="abilities">
+        <div class="ab"><div class="label">Strength</div><div class="mod num">&minus;1</div><div class="score num">9</div><div class="save">Save <b>&minus;1</b></div></div>
+        <div class="ab"><div class="label">Dexterity</div><div class="mod num">+1</div><div class="score num">12</div><div class="save">Save <b>+1</b></div></div>
+        <div class="ab"><div class="label">Constitution</div><div class="mod num">+3</div><div class="score num">16</div><div class="save">Save <b>+3</b></div></div>
+        <div class="ab prof"><div class="label">Intelligence</div><div class="mod num">+0</div><div class="score num">10</div><div class="save">Save <b>+2</b></div></div>
+        <div class="ab prof"><div class="label">Wisdom</div><div class="mod num">+5</div><div class="score num">20</div><div class="save">Save <b>+7</b></div></div>
+        <div class="ab"><div class="label">Charisma</div><div class="mod num">+1</div><div class="score num">12</div><div class="save">Save <b>+1</b></div></div>
+      </div>
+
+      <div class="vitals">
+        <div class="vital shield"><span class="label">Armor Class</span><span class="big num">18</span></div>
+        <div class="vital"><span class="label">Initiative</span><span class="big num">+1</span></div>
+        <div class="vital"><span class="label">Speed</span><span class="big num">30<small> ft.</small></span></div>
+        <div class="vital"><span class="label">Proficiency</span><span class="big num">+2</span></div>
+        <div class="vital hp">
+          <div class="hp-row">
+            <span class="label">Hit Points</span>
+            <span class="big num"><span id="hp-now">35</span> / 35</span>
+          </div>
+          <div class="hp-row">
+            <button type="button" id="hp-minus" aria-label="Take damage">&minus;</button>
+            <input id="hp-amt" type="number" min="1" value="1" inputmode="numeric" aria-label="Amount">
+            <button type="button" id="hp-plus" aria-label="Heal">+</button>
+            <span class="label">Temp</span>
+            <input id="hp-temp" type="number" min="0" value="0" inputmode="numeric" aria-label="Temporary hit points">
+            <button type="button" class="reset" id="hp-reset">Long rest</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="quick">
+        <div class="chip"><span class="n num">17</span><span>Passive Perception</span></div>
+        <div class="chip"><span class="n num">10</span><span>Passive Investigation</span></div>
+        <div class="chip"><span class="n num">17</span><span>Passive Insight</span></div>
+        <div class="chip"><span class="n num">40</span><span>Telepathy, ft.</span></div>
+      </div>
+    </div>
+
+    <figure class="portrait">
+      <img src="portrait.jpg?v=1" alt="Rhea Ward standing on cracked ground strewn with black glass before a ruined city in orange haze: a woman with silver-white braids in dark half plate edged with bronze, a round shield on her left arm with a small white owl perched on its rim, and a tall staff topped with a glowing blue crystal in her right hand." width="900" height="1350">
+    </figure>
+  </section>
+
+  <section class="row2">
+    <div class="box stack">
+      <h2>Attacks &amp; Spellcasting <small>1 attack per action. <i>Shillelagh</i> first, as a bonus action</small></h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Attack</th><th>Range</th><th>Hit / DC</th><th>Damage</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td><b>Staff + <i>Shillelagh</i></b><span class="sub">Cantrip, bonus action, lasts 1 minute. Uses Wisdom</span></td><td>5 ft.</td><td><span class="hit">+7</span></td><td><b>1d8+5</b> bludgeoning or force</td><td>V/S/M</td></tr>
+            <tr><td><b>Quarterstaff</b><span class="sub">Melee weapon, without <i>Shillelagh</i></span></td><td>5 ft.</td><td><span class="hit">+1</span></td><td><b>1d6&minus;1</b> bludgeoning</td><td>Versatile (1d8&minus;1)</td></tr>
+            <tr><td><b><i>Fire Bolt</i></b><span class="sub">Cantrip, Magic Initiate</span></td><td>120 ft.</td><td><span class="hit">+7</span></td><td><b>1d10</b> fire</td><td>V/S</td></tr>
+            <tr><td><b><i>Shocking Grasp</i></b><span class="sub">Cantrip, Temperate Land</span></td><td>Touch</td><td><span class="hit">+7</span></td><td><b>1d8</b> lightning</td><td>V/S. Can be delivered by the familiar</td></tr>
+            <tr><td><b><i>Moonfire</i></b><span class="sub">1st level, bonus action</span></td><td>60 ft.</td><td><span class="hit">DEX 15</span></td><td><b>2d8</b>, or <b>3d8</b> at 2nd level</td><td>V</td></tr>
+            <tr><td><b><i>Flaming Sphere</i></b><span class="sub">2nd level</span></td><td>60 ft.</td><td><span class="hit">DEX 15</span></td><td><b>2d6</b> fire</td><td>Concentration, 1 min.</td></tr>
+            <tr><td><b><i>Wither and Bloom</i></b><span class="sub">2nd level</span></td><td>60 ft.</td><td><span class="hit">CON 15</span></td><td><b>3d6</b> necrotic</td><td>10-ft. radius. One creature there can spend a Hit Die to heal</td></tr>
+            <tr><td><b>Land's Aid</b><span class="sub">Magic action, one use of Wild Shape</span></td><td>60 ft.</td><td><span class="hit">CON 15</span></td><td><b>2d6</b> necrotic</td><td>10-ft. radius, creatures of her choice. One creature there heals 2d6</td></tr>
+            <tr><td><b>Unarmed Strike</b><span class="sub">Melee attack</span></td><td>5 ft.</td><td><span class="hit">+1</span></td><td><b>0</b> bludgeoning</td><td>Or Grapple / Shove, DC 9</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="trackers">
+        <span><span class="label">Spell attack</span> <span class="hit">+7</span></span>
+        <span><span class="label">Save DC</span> <span class="hit">15</span></span>
+        <span class="pips"><span class="label">1st-level slots</span>
+          <button type="button" class="pip" data-k="a1" data-rest="1" aria-pressed="false" aria-label="1st-level slot 1 used"></button>
+          <button type="button" class="pip" data-k="a2" data-rest="1" aria-pressed="false" aria-label="1st-level slot 2 used"></button>
+          <button type="button" class="pip" data-k="a3" data-rest="1" aria-pressed="false" aria-label="1st-level slot 3 used"></button>
+          <button type="button" class="pip" data-k="a4" data-rest="1" aria-pressed="false" aria-label="1st-level slot 4 used"></button></span>
+        <span class="pips"><span class="label">2nd-level slots</span>
+          <button type="button" class="pip" data-k="b1" data-rest="1" aria-pressed="false" aria-label="2nd-level slot 1 used"></button>
+          <button type="button" class="pip" data-k="b2" data-rest="1" aria-pressed="false" aria-label="2nd-level slot 2 used"></button>
+          <button type="button" class="pip" data-k="b3" data-rest="1" aria-pressed="false" aria-label="2nd-level slot 3 used"></button></span>
+        <span class="pips"><span class="label">Wild Shape</span>
+          <button type="button" class="pip sq" data-k="w1" data-rest="1" aria-pressed="false" aria-label="Wild Shape use 1 spent"></button>
+          <button type="button" class="pip sq" data-k="w2" data-rest="1" aria-pressed="false" aria-label="Wild Shape use 2 spent"></button></span>
+        <span class="pips"><span class="label">Free <i>Shield</i></span>
+          <button type="button" class="pip sq" data-k="shield" data-rest="1" aria-pressed="false" aria-label="Free Shield used"></button></span>
+        <span class="pips"><span class="label">Heroic Inspiration</span>
+          <button type="button" class="pip sq" data-k="insp" aria-pressed="false" aria-label="Heroic Inspiration held"></button></span>
+      </div>
+    </div>
+
+    <div class="box alt stack">
+      <h2>Equipment <small>67 lb. carried, unencumbered</small></h2>
+      <table>
+        <thead><tr><th>Item</th><th>Wt.</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td><b>Half Plate</b></td><td>40 lb.</td><td>Medium armor, AC 15 + DEX (max 2). Disadvantage on Stealth</td></tr>
+          <tr><td><b>Shield</b></td><td>6 lb.</td><td>+2 AC</td></tr>
+          <tr><td><b>Quarterstaff</b></td><td>4 lb.</td><td>Her staff. The weapon for <i>Shillelagh</i> and <i>True Strike</i></td></tr>
+          <tr><td><b>Herbalism Kit</b></td><td>3 lb.</td><td>Tool</td></tr>
+          <tr><td><b>Calligrapher's Supplies</b></td><td>5 lb.</td><td>Tool</td></tr>
+          <tr><td><b>Book, parchment</b></td><td>5 lb.</td><td>Eight sheets</td></tr>
+          <tr><td><b>Robe</b></td><td>4 lb.</td><td></td></tr>
+          <tr><td><b>Pack</b></td><td>50 lb.</td><td>Bedroll, rope, 10 rations, 10 torches, oil, tinderbox, waterskin. Not counted in the carried weight</td></tr>
+        </tbody>
+      </table>
+      <div class="trackers"><span><span class="label">Familiar</span> Amon, an owl</span><span><span class="label">Attuned items</span> none</span></div>
+    </div>
+  </section>
+
+  <div class="rule"><span>The rest of the file</span></div>
+
+  <!-- ================= DETAIL ================= -->
+  <section class="row2">
+    <div class="box stack">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li><i class="dot"></i><span class="a">DEX</span>Acrobatics<span class="v num">+1</span></li>
+        <li><i class="dot"></i><span class="a">WIS</span>Animal Handling<span class="v num">+5</span></li>
+        <li class="p"><i class="dot"></i><span class="a">INT</span>Arcana<span class="v num">+2</span></li>
+        <li><i class="dot"></i><span class="a">STR</span>Athletics<span class="v num">&minus;1</span></li>
+        <li><i class="dot"></i><span class="a">CHA</span>Deception<span class="v num">+1</span></li>
+        <li class="p"><i class="dot"></i><span class="a">INT</span>History<span class="v num">+2</span></li>
+        <li class="p"><i class="dot"></i><span class="a">WIS</span>Insight<span class="v num">+7</span></li>
+        <li><i class="dot"></i><span class="a">CHA</span>Intimidation<span class="v num">+1</span></li>
+        <li><i class="dot"></i><span class="a">INT</span>Investigation<span class="v num">+0</span></li>
+        <li><i class="dot"></i><span class="a">WIS</span>Medicine<span class="v num">+5</span></li>
+        <li><i class="dot"></i><span class="a">INT</span>Nature<span class="v num">+0</span></li>
+        <li class="p"><i class="dot"></i><span class="a">WIS</span>Perception<span class="v num">+7</span></li>
+        <li><i class="dot"></i><span class="a">CHA</span>Performance<span class="v num">+1</span></li>
+        <li><i class="dot"></i><span class="a">CHA</span>Persuasion<span class="v num">+1</span></li>
+        <li><i class="dot"></i><span class="a">INT</span>Religion<span class="v num">+0</span></li>
+        <li><i class="dot"></i><span class="a">DEX</span>Sleight of Hand<span class="v num">+1</span></li>
+        <li><i class="dot"></i><span class="a">DEX</span>Stealth<span class="v num">+1</span></li>
+        <li class="p"><i class="dot"></i><span class="a">WIS</span>Survival<span class="v num">+7</span></li>
+      </ul>
+      <div class="key"><span class="p"><i class="dot"></i>Proficient</span></div>
+    </div>
+
+    <div class="box alt stack">
+      <h2>Proficiencies &amp; Languages</h2>
+      <dl>
+        <dt>Armor</dt><dd>Light armor, medium armor, shields</dd>
+        <dt>Weapons</dt><dd>Simple weapons, martial weapons</dd>
+        <dt>Tools</dt><dd>Calligrapher's supplies, herbalism kit</dd>
+        <dt>Languages</dt><dd>Common, Deep Speech, Druidic, Gnomish</dd>
+        <dt>Saves</dt><dd>Intelligence, Wisdom</dd>
+      </dl>
+      <h2 style="margin-top:8px">Characteristics</h2>
+      <dl>
+        <dt>Size</dt><dd>Medium</dd>
+        <dt>Type</dt><dd>Aberration</dd>
+        <dt>Resistance</dt><dd>Psychic damage</dd>
+        <dt>Saves</dt><dd>Advantage on Wisdom and Charisma saves, and on Constitution saves to keep Concentration</dd>
+        <dt>Background</dt><dd>Sage (origin feat: Magic Initiate, Wizard)</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="box stack">
+    <h2>On Your Turn</h2>
+    <div class="row3">
+      <div class="stack">
+        <h3><span class="tag">Action</span></h3>
+        <div class="feat"><h3>Attack</h3><p>One blow with the staff. Under <i>Shillelagh</i>: <b>+7</b> to hit, <b>1d8+5</b>, bludgeoning or force.</p></div>
+        <div class="feat"><h3><i>True Strike</i></h3><p>Magic action in place of Attack. One staff attack using Wisdom, bludgeoning or radiant. It adds 1d6 radiant at character level 5.</p></div>
+        <div class="feat"><h3>Heal</h3><p><i>Cure Wounds</i>, touch: <b>2d8+5</b>, or 4d8+5 with a 2nd-level slot.</p></div>
+        <div class="feat"><h3>Land's Aid</h3><p>Spend a use of Wild Shape. 10-ft.-radius sphere within 60 ft.: CON 15 or 2d6 necrotic, half on a success. One creature of her choice in the area regains 2d6 HP.</p></div>
+        <div class="feat"><h3>Wild Companion</h3><p>Spend a slot or a use of Wild Shape to cast <i>Find Familiar</i>. Her familiar is Amon, an owl.</p></div>
+        <div class="feat"><h3>Mind Link</h3><p>Telepathy, 40 ft. A Magic action lets one creature answer telepathically for 1 hour.</p></div>
+      </div>
+      <div class="stack">
+        <h3><span class="tag ox">Bonus action</span></h3>
+        <div class="feat"><h3><i>Shillelagh</i></h3><p>1 minute. The staff uses Wisdom and its die becomes 1d8.</p></div>
+        <div class="feat"><h3><i>Healing Word</i></h3><p>60 ft.: <b>2d4+5</b>, or 4d4+5 with a 2nd-level slot.</p></div>
+        <div class="feat"><h3><i>Moonfire</i></h3><p>60 ft., DEX 15, 2d8.</p></div>
+        <div class="feat"><h3><i>Misty Step</i></h3><p>Teleport 30 ft. A 2nd-level slot.</p></div>
+        <div class="feat"><h3>Wild Shape</h3><p>Two uses. 4 Temporary HP on taking a form. Lasts 2 hours.</p></div>
+      </div>
+      <div class="stack">
+        <h3><span class="tag">Reaction</span></h3>
+        <div class="feat"><h3><i>Shield</i></h3><p>+5 AC until the start of her next turn. Free once per Long Rest, then a slot.</p></div>
+        <div class="feat"><h3>Reactive Spell</h3><p>War Caster. Cast a one-action, single-target spell in place of an Opportunity Attack.</p></div>
+        <div class="feat"><h3>Opportunity Attack</h3></div>
+        <h3 style="margin-top:8px"><span class="tag ox">Free</span></h3>
+        <div class="feat"><h3>Interact with an Object</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="box alt stack">
+    <h2>Spells <small>Wisdom, modifier +5, attack +7, save DC 15, four 1st-level and three 2nd-level slots</small></h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Spell</th><th>Level</th><th>Time</th><th>Range</th><th>Hit / DC</th><th>Effect</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td><b><i>Elementalism</i></b></td><td>Cantrip</td><td>1 action</td><td>30 ft.</td><td>&ndash;</td><td>Utility</td><td>V/S</td></tr>
+          <tr><td><b><i>Fire Bolt</i></b></td><td>Cantrip</td><td>1 action</td><td>120 ft.</td><td><span class="hit">+7</span></td><td>1d10 fire</td><td>V/S. Magic Initiate</td></tr>
+          <tr><td><b><i>Guidance</i></b></td><td>Cantrip</td><td>1 action</td><td>Touch</td><td>&ndash;</td><td>+1d4 to an ability check</td><td>Concentration, 1 min. V/S</td></tr>
+          <tr><td><b><i>Shillelagh</i></b></td><td>Cantrip</td><td>1 bonus action</td><td>Self</td><td><span class="hit">+7</span></td><td>1d8+5</td><td>1 min. V/S/M</td></tr>
+          <tr><td><b><i>Shocking Grasp</i></b></td><td>Cantrip</td><td>1 action</td><td>Touch</td><td><span class="hit">+7</span></td><td>1d8 lightning</td><td>V/S. Temperate Land</td></tr>
+          <tr><td><b><i>True Strike</i></b></td><td>Cantrip</td><td>1 action</td><td>Self</td><td><span class="hit">+7</span></td><td>One staff attack using Wisdom</td><td>S/M (the staff). Magic Initiate</td></tr>
+          <tr><td><b><i>Cure Wounds</i></b></td><td>1st</td><td>1 action</td><td>Touch</td><td>&ndash;</td><td>Heal 2d8+5</td><td>V/S. 4d8+5 at 2nd level</td></tr>
+          <tr><td><b><i>Find Familiar</i></b></td><td>1st</td><td>1 action</td><td>10 ft.</td><td>&ndash;</td><td>Summoning</td><td>Through Wild Companion. Gone after a Long Rest</td></tr>
+          <tr><td><b><i>Healing Word</i></b></td><td>1st</td><td>1 bonus action</td><td>60 ft.</td><td>&ndash;</td><td>Heal 2d4+5</td><td>V. 4d4+5 at 2nd level</td></tr>
+          <tr><td><b><i>Moonfire</i></b></td><td>1st</td><td>1 bonus action</td><td>60 ft.</td><td><span class="hit">DEX 15</span></td><td>2d8</td><td>V. 3d8 at 2nd level</td></tr>
+          <tr><td><b><i>Shield</i></b></td><td>1st</td><td>1 reaction</td><td>Self</td><td>&ndash;</td><td>+5 AC</td><td>V/S. Magic Initiate, free once per Long Rest</td></tr>
+          <tr><td><b><i>Sleep</i></b></td><td>1st</td><td>1 action</td><td>60 ft.</td><td><span class="hit">WIS 15</span></td><td>Incapacitated, then Unconscious</td><td>Concentration, 1 min. Temperate Land</td></tr>
+          <tr><td><b><i>Speak with Animals</i></b> <span class="tag">Ritual</span></td><td>1st</td><td>1 action</td><td>Self</td><td>&ndash;</td><td>Communication</td><td>10 min. Always prepared, from Druidic</td></tr>
+          <tr><td><b><i>Air Bubble</i></b></td><td>2nd</td><td>1 action</td><td>60 ft.</td><td>&ndash;</td><td>Fresh air around a creature's head</td><td>24 hours. S</td></tr>
+          <tr><td><b><i>Flaming Sphere</i></b></td><td>2nd</td><td>1 action</td><td>60 ft.</td><td><span class="hit">DEX 15</span></td><td>2d6 fire</td><td>Concentration, 1 min. V/S/M</td></tr>
+          <tr><td><b><i>Misty Step</i></b></td><td>2nd</td><td>1 bonus action</td><td>Self</td><td>&ndash;</td><td>Teleport 30 ft.</td><td>V. Temperate Land</td></tr>
+          <tr><td><b><i>Pass without Trace</i></b></td><td>2nd</td><td>1 action</td><td>Self</td><td>&ndash;</td><td>+10 to Stealth, 30-ft. aura</td><td>Concentration, 1 hour. V/S/M</td></tr>
+          <tr><td><b><i>Wither and Bloom</i></b></td><td>2nd</td><td>1 action</td><td>60 ft.</td><td><span class="hit">CON 15</span></td><td>3d6 necrotic</td><td>10-ft. radius. V/S/M</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="row2">
+    <div class="box stack">
+      <h2>Druid Features</h2>
+      <div>
+        <div class="feat"><h3>Core Druid Traits<span class="src">PHB 2024, p. 79</span></h3><div class="pick">Survival, Insight</div></div>
+        <div class="feat"><h3>Spellcasting<span class="src">PHB 2024, p. 79</span></h3></div>
+        <div class="feat"><h3>Druidic<span class="src">PHB 2024, p. 80</span></h3><p>She knows Druidic and always has <i>Speak with Animals</i> prepared. She can use Druidic to leave a hidden message. Others who know Druidic spot it automatically; anyone else needs a DC 15 Intelligence (Investigation) check to notice it and cannot read it without magic.</p></div>
+        <div class="feat"><h3>Primal Order<span class="src">PHB 2024, p. 80</span></h3><div class="pick">Warden</div><p>Trained for battle: proficiency with Martial weapons and training with Medium armor.</p></div>
+        <div class="feat"><h3>Wild Shape<span class="src">PHB 2024, p. 80</span></h3><p>As a Bonus Action, she shape-shifts into a Beast form she has learned, for 2 hours or until she uses Wild Shape again, is Incapacitated, or dies. She gains 4 Temporary HP on assuming a form. She keeps her personality, memories, speech, hit points, Intelligence, Wisdom and Charisma scores, class features, languages and feats. She cannot cast spells in the form, and shape-shifting does not break Concentration. Two uses.</p></div>
+        <div class="feat"><h3>Wild Companion<span class="src">PHB 2024, p. 81</span></h3><p>As a Magic action, she can expend a spell slot or a use of Wild Shape to cast <i>Find Familiar</i> without Material components. The familiar is Fey and disappears when she finishes a Long Rest.</p><div class="pick">Amon, an owl</div></div>
+        <div class="feat"><h3>Druid Subclass<span class="src">PHB 2024, p. 81</span></h3><div class="pick">Circle of the Land</div></div>
+        <div class="feat"><h3>Circle of the Land Spells<span class="src">PHB 2024, p. 84</span></h3><p>She chooses a type of land whenever she finishes a Long Rest, and has its spells prepared.</p><div class="pick">Temperate Land: Shocking Grasp, Sleep, Misty Step</div></div>
+        <div class="feat"><h3>Land's Aid<span class="src">PHB 2024, p. 85</span></h3><p>As a Magic action, she can expend a use of Wild Shape and choose a point within 60 ft. A 10-ft.-radius Sphere is centered there; each creature of her choice in it makes a DC 15 Constitution saving throw, taking 2d6 Necrotic damage on a failure or half as much on a success. One creature of her choice in that area regains 2d6 HP.</p></div>
+        <div class="feat"><h3>Ability Score Improvement<span class="src">PHB 2024, p. 81</span></h3><div class="pick">War Caster</div></div>
+      </div>
+    </div>
+
+    <div class="stack" style="gap:22px">
+      <div class="box alt stack">
+        <h2>Kalashtar Traits</h2>
+        <div>
+          <div class="feat"><h3>Creature Type, Size and Speed<span class="src">EFotA, p. 35</span></h3><p>Aberration. Medium. Speed 30 ft.</p></div>
+          <div class="feat"><h3>Dual Mind<span class="src">EFotA, p. 35</span></h3><p>Advantage on Wisdom and Charisma saving throws.</p></div>
+          <div class="feat"><h3>Mental Discipline<span class="src">EFotA, p. 35</span></h3><p>Resistance to Psychic damage.</p></div>
+          <div class="feat"><h3>Mind Link<span class="src">EFotA, p. 35</span></h3><p>Telepathy with a range of 40 ft. While speaking telepathically to a creature, she can take a Magic action to let that creature speak telepathically with her for 1 hour, or until she takes another Magic action to end it.</p></div>
+          <div class="feat"><h3>Severed from Dreams<span class="src">EFotA, p. 35</span></h3><p>She can't be the target of the <i>Dream</i> spell. When she finishes a Long Rest, she gains proficiency in one skill of her choice until she finishes another.</p><div class="pick">Perception</div></div>
+          <div class="feat"><h3>Languages<span class="src">EFotA</span></h3><p>Common plus two standard languages.</p><div class="pick">Gnomish; one not yet chosen</div></div>
+        </div>
+      </div>
+
+      <div class="box stack">
+        <h2>Feats</h2>
+        <div>
+          <div class="feat"><h3>War Caster<span class="src">PHB 2024, p. 209, from Druid 4</span></h3>
+            <p><b>Ability Score Increase.</b> Wisdom +1.</p>
+            <p><b>Concentration.</b> Advantage on Constitution saving throws to maintain Concentration.</p>
+            <p><b>Reactive Spell.</b> When a creature provokes an Opportunity Attack by leaving her reach, she can take a Reaction to cast a spell at it instead. The spell must have a casting time of one action and target only that creature.</p>
+            <p><b>Somatic Components.</b> She can perform Somatic components with a weapon or Shield in one or both hands.</p></div>
+          <div class="feat"><h3>Magic Initiate (Wizard)<span class="src">PHB 2024, p. 201, from Sage</span></h3>
+            <p>Two Wizard cantrips and one 1st-level Wizard spell, cast with Wisdom. The spell is always prepared and can be cast once per Long Rest without a slot, or with her own slots.</p><div class="pick">Fire Bolt, True Strike, Shield</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>Taken from the D&amp;D Beyond sheet as recorded on December 5, 2026. Hit points, slots and the checkboxes save in this browser only.</footer>
+</div>
+
+<script>
+(function(){
+  var KEY='rhea-ward-v1', MAX=35;
+  var pips=[].slice.call(document.querySelectorAll('.pip[data-k]'));
+  var s={hp:MAX,temp:0};
+  pips.forEach(function(p){ s[p.getAttribute('data-k')]=false; });
+  try{var raw=localStorage.getItem(KEY); if(raw){var o=JSON.parse(raw); for(var k in s){ if(k in o) s[k]=o[k]; }}}catch(e){}
+  function save(){ try{localStorage.setItem(KEY,JSON.stringify(s));}catch(e){} }
+  function $(id){return document.getElementById(id);}
+  function render(){
+    $('hp-now').textContent=s.hp;
+    $('hp-temp').value=s.temp;
+    pips.forEach(function(p){ p.setAttribute('aria-pressed', s[p.getAttribute('data-k')]?'true':'false'); });
+  }
+  function amt(){ var n=parseInt($('hp-amt').value,10); return (isNaN(n)||n<1)?1:n; }
+  $('hp-minus').addEventListener('click',function(){
+    var d=amt(), t=Math.min(s.temp,d); s.temp-=t; s.hp=Math.max(0,s.hp-(d-t)); save(); render();
+  });
+  $('hp-plus').addEventListener('click',function(){ s.hp=Math.min(MAX,s.hp+amt()); save(); render(); });
+  $('hp-temp').addEventListener('change',function(){ var n=parseInt(this.value,10); s.temp=(isNaN(n)||n<0)?0:n; save(); render(); });
+  $('hp-reset').addEventListener('click',function(){
+    s.hp=MAX; s.temp=0; pips.forEach(function(p){ if(p.getAttribute('data-rest')) s[p.getAttribute('data-k')]=false; }); save(); render();
+  });
+  pips.forEach(function(p){
+    p.addEventListener('click',function(){ var k=p.getAttribute('data-k'); s[k]=!s[k]; save(); render(); });
+  });
+  render();
+})();
+</script>
+</body>
+</html>

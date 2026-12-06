@@ -262,6 +262,9 @@ def check_links(a, known):
             continue
         key = target.strip('/')
         if key not in known:
+            # a static page shipped from public/ (the character sheets, for one)
+            if os.path.exists(os.path.join(ROOT, 'public', *key.split('/'), 'index.html')):
+                continue
             out.append(('broken-link', target))
     return out
 

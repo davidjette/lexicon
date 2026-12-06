@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zigmund Burginbuns · The Lexicon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=VT323&family=Share+Tech+Mono&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../sheet.css?v=2">
+</head>
+<body style="margin:0">
+<div class="sheet">
+
+  <!-- ================= TOP: what you need at the table ================= -->
+  <section class="top" aria-label="Playable numbers">
+    <div class="top-main">
+      <div class="kicker"><a href="../../">The Lexicon</a> &middot; <a href="../">Characters</a></div>
+      <h1 class="wordmark">Zigmund Burginbuns</h1>
+
+      <div class="banner">
+        <div><span class="label">Species</span><b>Khoravar</b></div>
+        <div><span class="label">Class</span><b>Warlock 4 (Great Old One)</b></div>
+        <div><span class="label">Level</span><b>4</b></div>
+        <div><span class="label">Background</span><b>Scribe</b></div>
+        <div><span class="label">Patron</span><b>The Lexicon</b></div>
+        <div><span class="label">Pact</span><b>Pact of the Blade</b></div>
+      </div>
+
+      <div class="abilities">
+        <div class="ab"><div class="label">Strength</div><div class="mod num">&minus;1</div><div class="score num">8</div><div class="save">Save <b>&minus;1</b></div></div>
+        <div class="ab"><div class="label">Dexterity</div><div class="mod num">+3</div><div class="score num">16</div><div class="save">Save <b>+3</b></div></div>
+        <div class="ab"><div class="label">Constitution</div><div class="mod num">+1</div><div class="score num">12</div><div class="save">Save <b>+1</b></div></div>
+        <div class="ab"><div class="label">Intelligence</div><div class="mod num">+0</div><div class="score num">10</div><div class="save">Save <b>+0</b></div></div>
+        <div class="ab prof"><div class="label">Wisdom</div><div class="mod num">+2</div><div class="score num">14</div><div class="save">Save <b>+4</b></div></div>
+        <div class="ab prof"><div class="label">Charisma</div><div class="mod num">+3</div><div class="score num">16</div><div class="save">Save <b>+5</b></div></div>
+      </div>
+
+      <div class="vitals">
+        <div class="vital shield"><span class="label">Armor Class</span><span class="big num">15</span></div>
+        <div class="vital"><span class="label">Initiative</span><span class="big num">+3</span></div>
+        <div class="vital"><span class="label">Speed</span><span class="big num">30<small> ft.</small></span></div>
+        <div class="vital"><span class="label">Proficiency</span><span class="big num">+2</span></div>
+        <div class="vital hp">
+          <div class="hp-row">
+            <span class="label">Hit Points</span>
+            <span class="big num"><span id="hp-now">27</span> / 27</span>
+          </div>
+          <div class="hp-row">
+            <button type="button" id="hp-minus" aria-label="Take damage">&minus;</button>
+            <input id="hp-amt" type="number" min="1" value="1" inputmode="numeric" aria-label="Amount">
+            <button type="button" id="hp-plus" aria-label="Heal">+</button>
+            <span class="label">Temp</span>
+            <input id="hp-temp" type="number" min="0" value="0" inputmode="numeric" aria-label="Temporary hit points">
+            <button type="button" class="reset" id="hp-reset">Long rest</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="quick">
+        <div class="chip"><span class="n num">14</span><span>Passive Perception</span></div>
+        <div class="chip"><span class="n num">12</span><span>Passive Investigation</span></div>
+        <div class="chip"><span class="n num">14</span><span>Passive Insight</span></div>
+        <div class="chip"><span class="n num">60</span><span>Darkvision, ft.</span></div>
+      </div>
+    </div>
+
+    <figure class="portrait">
+      <img src="portrait.jpg?v=1" alt="Zigmund Burginbuns crouched on a broken stone gargoyle high above a ruined city in orange haze: a tall, skinny half-elf with red-copper curls and goggles with one green and one red lens, dark studded armour lit by teal implants, a heavy pistol raised in one hand and a longsword across his back." width="900" height="1350">
+    </figure>
+  </section>
+
+  <section class="row2">
+    <div class="box stack">
+      <h2>Attacks &amp; Spellcasting <small>1 attack per action. Every pact spell is cast at 2nd level</small></h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Attack</th><th>Range</th><th>Hit / DC</th><th>Damage</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td><b>The gun: <i>Eldritch Blast</i></b><span class="sub">Cantrip, Warlock. His blast is fired from a gun</span></td><td>120 ft.</td><td><span class="hit">+5</span></td><td><b>1d10+3</b> force</td><td><span class="tag">Agonizing Blast</span> V/S. Can be psychic</td></tr>
+            <tr><td><b>Longsword</b><span class="sub">Pact weapon. Uses Charisma</span></td><td>5 ft.</td><td><span class="hit">+5</span></td><td><b>1d8+3</b> slashing, <b>1d10+3</b> in two hands</td><td>Versatile. Can deal necrotic, psychic or radiant</td></tr>
+            <tr><td><b><i>Shocking Grasp</i></b><span class="sub">Cantrip, Fey Gift</span></td><td>Touch</td><td><span class="hit">+5</span></td><td><b>1d8</b> lightning</td><td>V/S</td></tr>
+            <tr><td><b><i>Lightning Lure</i></b><span class="sub">Cantrip, Warlock</span></td><td>15 ft.</td><td><span class="hit">STR 13</span></td><td><b>1d8</b> lightning</td><td>V. Pulls the target toward him</td></tr>
+            <tr><td><b><i>Dissonant Whispers</i></b><span class="sub">Pact slot, Great Old One</span></td><td>60 ft.</td><td><span class="hit">WIS 13</span></td><td><b>4d6</b> psychic</td><td>V. The target must move away</td></tr>
+            <tr><td><b><i>Hellish Rebuke</i></b><span class="sub">Pact slot, reaction</span></td><td>60 ft.</td><td><span class="hit">DEX 13</span></td><td><b>3d10</b> fire</td><td>V/S. When he takes damage</td></tr>
+            <tr><td><b><i>Hex</i></b><span class="sub">Pact slot, bonus action</span></td><td>90 ft.</td><td>&ndash;</td><td><b>+1d6</b> necrotic per hit</td><td>Concentration, up to 4 hours</td></tr>
+            <tr><td><b>Unarmed Strike</b><span class="sub">Melee attack</span></td><td>5 ft.</td><td><span class="hit">+1</span></td><td><b>0</b> bludgeoning</td><td>Or Grapple / Shove, DC 9</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="trackers">
+        <span><span class="label">Spell attack</span> <span class="hit">+5</span></span>
+        <span><span class="label">Save DC</span> <span class="hit">13</span></span>
+        <span class="pips"><span class="label">Pact slots (2nd)</span>
+          <button type="button" class="pip" data-k="s1" data-rest="1" aria-pressed="false" aria-label="Pact slot 1 used"></button>
+          <button type="button" class="pip" data-k="s2" data-rest="1" aria-pressed="false" aria-label="Pact slot 2 used"></button></span>
+        <span class="pips"><span class="label">Magical Cunning</span>
+          <button type="button" class="pip sq" data-k="cunning" data-rest="1" aria-pressed="false" aria-label="Magical Cunning used"></button></span>
+        <span class="pips"><span class="label">Free <i>Bless</i></span>
+          <button type="button" class="pip sq" data-k="bless" data-rest="1" aria-pressed="false" aria-label="Free Bless used"></button></span>
+        <span class="pips"><span class="label">Free <i>Misty Step</i></span>
+          <button type="button" class="pip sq" data-k="misty" data-rest="1" aria-pressed="false" aria-label="Free Misty Step used"></button></span>
+        <span class="pips"><span class="label">Heroic Inspiration</span>
+          <button type="button" class="pip sq" data-k="insp" aria-pressed="false" aria-label="Heroic Inspiration held"></button></span>
+      </div>
+    </div>
+
+    <div class="box alt stack">
+      <h2>Equipment <small>53 lb. carried, unencumbered</small></h2>
+      <table>
+        <thead><tr><th>Item</th><th>Wt.</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td><b>The gun</b></td><td>&ndash;</td><td>How his <i>Eldritch Blast</i> appears. Not an item in the rules</td></tr>
+          <tr><td><b>Longsword</b></td><td>3 lb.</td><td>Pact weapon and spell focus</td></tr>
+          <tr><td><b>Studded Leather</b></td><td>13 lb.</td><td>Light armor, AC 12 + DEX</td></tr>
+          <tr><td><b>Orb</b></td><td>3 lb.</td><td>Arcane focus</td></tr>
+          <tr><td><b>Dagger</b> &times;2</td><td>2 lb.</td><td>Finesse, Light, Thrown (20/60)</td></tr>
+          <tr><td><b>Sickle</b></td><td>2 lb.</td><td>Simple, Light</td></tr>
+          <tr><td><b>Leather</b></td><td>10 lb.</td><td>Spare light armor, AC 11 + DEX</td></tr>
+          <tr><td><b>Calligrapher's Supplies</b></td><td>5 lb.</td><td>Tool</td></tr>
+          <tr><td><b>Fine Clothes</b></td><td>6 lb.</td><td></td></tr>
+          <tr><td><b>Pack</b></td><td>22 lb.</td><td>Two books, ink and pen, parchment, lamp, oil, tinderbox</td></tr>
+        </tbody>
+      </table>
+      <div class="trackers"><span><span class="label">Attuned items</span> none</span></div>
+    </div>
+  </section>
+
+  <div class="rule"><span>The rest of the file</span></div>
+
+  <!-- ================= DETAIL ================= -->
+  <section class="row2">
+    <div class="box stack">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li class="p"><i class="dot"></i><span class="a">DEX</span>Acrobatics<span class="v num">+5</span></li>
+        <li><i class="dot"></i><span class="a">WIS</span>Animal Handling<span class="v num">+2</span></li>
+        <li><i class="dot"></i><span class="a">INT</span>Arcana<span class="v num">+0</span></li>
+        <li><i class="dot"></i><span class="a">STR</span>Athletics<span class="v num">&minus;1</span></li>
+        <li><i class="dot"></i><span class="a">CHA</span>Deception<span class="v num">+3</span></li>
+        <li class="p"><i class="dot"></i><span class="a">INT</span>History<span class="v num">+2</span></li>
+        <li class="p"><i class="dot"></i><span class="a">WIS</span>Insight<span class="v num">+4</span></li>
+        <li class="p"><i class="dot"></i><span class="a">CHA</span>Intimidation<span class="v num">+5</span></li>
+        <li class="p"><i class="dot"></i><span class="a">INT</span>Investigation<span class="v num">+2</span></li>
+        <li><i class="dot"></i><span class="a">WIS</span>Medicine<span class="v num">+2</span></li>
+        <li><i class="dot"></i><span class="a">INT</span>Nature<span class="v num">+0</span></li>
+        <li class="p"><i class="dot"></i><span class="a">WIS</span>Perception<span class="v num">+4</span></li>
+        <li><i class="dot"></i><span class="a">CHA</span>Performance<span class="v num">+3</span></li>
+        <li><i class="dot"></i><span class="a">CHA</span>Persuasion<span class="v num">+3</span></li>
+        <li><i class="dot"></i><span class="a">INT</span>Religion<span class="v num">+0</span></li>
+        <li><i class="dot"></i><span class="a">DEX</span>Sleight of Hand<span class="v num">+3</span></li>
+        <li class="p"><i class="dot"></i><span class="a">DEX</span>Stealth<span class="v num">+5</span></li>
+        <li><i class="dot"></i><span class="a">WIS</span>Survival<span class="v num">+2</span></li>
+      </ul>
+      <div class="key"><span class="p"><i class="dot"></i>Proficient</span></div>
+    </div>
+
+    <div class="box alt stack">
+      <h2>Proficiencies &amp; Languages</h2>
+      <dl>
+        <dt>Armor</dt><dd>Light armor</dd>
+        <dt>Weapons</dt><dd>Simple weapons, and his pact weapon</dd>
+        <dt>Tools</dt><dd>Calligrapher's supplies, thieves' tools</dd>
+        <dt>Languages</dt><dd>Common, Elvish, Gnomish</dd>
+        <dt>Saves</dt><dd>Wisdom, Charisma</dd>
+      </dl>
+      <h2 style="margin-top:8px">Characteristics</h2>
+      <dl>
+        <dt>Size</dt><dd>Medium</dd>
+        <dt>Type</dt><dd>Humanoid</dd>
+        <dt>Senses</dt><dd>Darkvision 60 ft.</dd>
+        <dt>Saves</dt><dd>Advantage on saves to avoid or end the Charmed condition</dd>
+        <dt>Background</dt><dd>Scribe (origin feat: Skilled)</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="box stack">
+    <h2>On Your Turn</h2>
+    <div class="row3">
+      <div class="stack">
+        <h3><span class="tag">Action</span></h3>
+        <div class="feat"><h3><i>Eldritch Blast</i></h3><p>One shot from the gun: <b>+5</b> to hit, <b>1d10+3</b> force, 120 ft. Add 1d6 necrotic against a creature under his <i>Hex</i>.</p></div>
+        <div class="feat"><h3>Attack</h3><p>One swing of the pact longsword using Charisma: <b>+5</b> to hit, <b>1d8+3</b>, or 1d10+3 in two hands.</p></div>
+        <div class="feat"><h3>Pact spells</h3><p><i>Dissonant Whispers</i>, <i>Tasha's Hideous Laughter</i>, <i>Phantasmal Force</i>, <i>Detect Thoughts</i>, <i>Spider Climb</i>. His Enchantment and Illusion spells need no Verbal or Somatic components.</p></div>
+        <div class="feat"><h3>Also</h3><p>Dash, Disengage, Dodge, Grapple, Help, Hide, Improvise, Influence, Magic, Ready, Search, Shove, Study, Utilize.</p></div>
+      </div>
+      <div class="stack">
+        <h3><span class="tag ox">Bonus action</span></h3>
+        <div class="feat"><h3><i>Jump</i></h3><p>Otherworldly Leap. Cast on himself at will with no slot. Once on each of his turns for 1 minute he can jump up to 30 ft. by spending 10 ft. of movement.</p></div>
+        <div class="feat"><h3><i>Misty Step</i></h3><p>Teleport 30 ft. Free once per Long Rest, then a pact slot.</p></div>
+        <div class="feat"><h3><i>Hex</i> / <i>Armor of Agathys</i></h3><p>A pact slot each. <i>Armor of Agathys</i> gives 10 Temporary HP at 2nd level.</p></div>
+        <div class="feat"><h3>Awakened Mind</h3><p>Telepathic link with one creature within 30 ft. for 4 minutes, good out to 3 miles.</p></div>
+        <div class="feat"><h3>Pact of the Blade</h3><p>Conjure the pact weapon, or bond with a magic weapon he touches.</p></div>
+      </div>
+      <div class="stack">
+        <h3><span class="tag">Reaction</span></h3>
+        <div class="feat"><h3><i>Hellish Rebuke</i></h3><p>When damaged by a creature within 60 ft.: DEX 13, 3d10 fire.</p></div>
+        <div class="feat"><h3>Opportunity Attack</h3></div>
+        <h3 style="margin-top:8px"><span class="tag ox">Free</span></h3>
+        <div class="feat"><h3>Psychic Spells</h3><p>Change the damage of a Warlock spell to psychic.</p></div>
+        <div class="feat"><h3>Interact with an Object</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="box alt stack">
+    <h2>Spells <small>Charisma, modifier +3, attack +5, save DC 13, two pact slots at 2nd level, back on a Short Rest</small></h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Spell</th><th>Level</th><th>Time</th><th>Range</th><th>Hit / DC</th><th>Effect</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td><b><i>Eldritch Blast</i></b></td><td>Cantrip</td><td>1 action</td><td>120 ft.</td><td><span class="hit">+5</span></td><td>1d10+3 force</td><td>V/S. Agonizing Blast</td></tr>
+          <tr><td><b><i>Lightning Lure</i></b></td><td>Cantrip</td><td>1 action</td><td>15 ft.</td><td><span class="hit">STR 13</span></td><td>1d8 lightning</td><td>V</td></tr>
+          <tr><td><b><i>Mage Hand</i></b></td><td>Cantrip</td><td>1 action</td><td>30 ft.</td><td>&ndash;</td><td>Utility</td><td>1 min. V/S</td></tr>
+          <tr><td><b><i>Shocking Grasp</i></b></td><td>Cantrip</td><td>1 action</td><td>Touch</td><td><span class="hit">+5</span></td><td>1d8 lightning</td><td>V/S. Fey Gift; can be swapped on a Long Rest</td></tr>
+          <tr><td><b><i>Jump</i></b></td><td>1st</td><td>1 bonus action</td><td>Self</td><td>&ndash;</td><td>Movement</td><td>1 min. At will, from Otherworldly Leap</td></tr>
+          <tr><td><b><i>Bless</i></b></td><td>1st</td><td>1 action</td><td>30 ft.</td><td>&ndash;</td><td>Buff</td><td>Concentration, 1 min. Fey Touched, free once per Long Rest</td></tr>
+          <tr><td><b><i>Armor of Agathys</i></b></td><td>1st</td><td>1 bonus action</td><td>Self</td><td>&ndash;</td><td>10 Temporary HP</td><td>1 hour. V/S/M</td></tr>
+          <tr><td><b><i>Dissonant Whispers</i></b></td><td>1st</td><td>1 action</td><td>60 ft.</td><td><span class="hit">WIS 13</span></td><td>4d6 psychic</td><td>V. Great Old One</td></tr>
+          <tr><td><b><i>Hellish Rebuke</i></b></td><td>1st</td><td>1 reaction</td><td>60 ft.</td><td><span class="hit">DEX 13</span></td><td>3d10 fire</td><td>V/S</td></tr>
+          <tr><td><b><i>Hex</i></b></td><td>1st</td><td>1 bonus action</td><td>90 ft.</td><td>&ndash;</td><td>+1d6 necrotic</td><td>Concentration, up to 4 hours. V/S/M</td></tr>
+          <tr><td><b><i>Tasha's Hideous Laughter</i></b></td><td>1st</td><td>1 action</td><td>30 ft.</td><td><span class="hit">WIS 13</span></td><td>Prone, Incapacitated</td><td>Concentration, 1 min. Two targets at 2nd level. Great Old One</td></tr>
+          <tr><td><b><i>Battle Familiar</i></b></td><td>2nd</td><td>1 action</td><td>10 ft.</td><td>&ndash;</td><td>Summoning</td><td>1 hour. V/S/M</td></tr>
+          <tr><td><b><i>Detect Thoughts</i></b></td><td>2nd</td><td>1 action</td><td>Self</td><td><span class="hit">WIS 13</span></td><td>Social</td><td>Concentration, 1 min. Great Old One</td></tr>
+          <tr><td><b><i>Misty Step</i></b></td><td>2nd</td><td>1 bonus action</td><td>Self</td><td>&ndash;</td><td>Teleport 30 ft.</td><td>V. Fey Touched, free once per Long Rest</td></tr>
+          <tr><td><b><i>Phantasmal Force</i></b></td><td>2nd</td><td>1 action</td><td>60 ft.</td><td><span class="hit">INT 13</span></td><td>2d8 psychic each turn</td><td>Concentration, 1 min. Great Old One</td></tr>
+          <tr><td><b><i>Spider Climb</i></b></td><td>2nd</td><td>1 action</td><td>Touch</td><td>&ndash;</td><td>Buff</td><td>Concentration, 1 hour. V/S/M</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="row2">
+    <div class="box stack">
+      <h2>Warlock Features</h2>
+      <div>
+        <div class="feat"><h3>Core Warlock Traits<span class="src">PHB 2024, p. 153</span></h3><div class="pick">Intimidation, History</div></div>
+        <div class="feat"><h3>Eldritch Invocations<span class="src">PHB 2024, p. 153</span></h3>
+          <p><b>Agonizing Blast (Eldritch Blast).</b> Add his Charisma modifier to the damage rolls of <i>Eldritch Blast</i>.</p>
+          <p><b>Pact of the Blade.</b> As a Bonus Action, he can conjure a pact weapon in his hand, or create a bond with a magic weapon he touches. He is proficient with it and can use it as a Spellcasting Focus. He can attack with it using Charisma in place of Strength or Dexterity, and can make it deal Necrotic, Psychic or Radiant damage or its normal type. The bond ends if the weapon is more than 5 ft. away from him for more than 1 minute.</p>
+          <p><b>Otherworldly Leap.</b> He can cast <i>Jump</i> on himself without expending a spell slot.</p></div>
+        <div class="feat"><h3>Pact Magic<span class="src">PHB 2024, p. 153</span></h3><p>Two spell slots, both 2nd level. They return on a Short or Long Rest.</p></div>
+        <div class="feat"><h3>Magical Cunning<span class="src">PHB 2024, p. 154</span></h3><p>Once per Long Rest, he can perform an esoteric rite for 1 minute and regain 1 expended Pact Magic slot.</p></div>
+        <div class="feat"><h3>Warlock Subclass<span class="src">PHB 2024, p. 154</span></h3><div class="pick">Great Old One Patron: the Lexicon</div></div>
+        <div class="feat"><h3>Awakened Mind<span class="src">PHB 2024, p. 162</span></h3><p>As a Bonus Action, choose one creature he can see within 30 ft. The two can communicate telepathically while within 3 miles of each other, if they share a language. The link lasts 4 minutes and ends early if he links to another creature.</p></div>
+        <div class="feat"><h3>Great Old One Spells<span class="src">PHB 2024, p. 163</span></h3><div class="pick">Dissonant Whispers, Tasha's Hideous Laughter, Detect Thoughts, Phantasmal Force</div></div>
+        <div class="feat"><h3>Psychic Spells<span class="src">PHB 2024, p. 163</span></h3><p>When he casts a Warlock spell that deals damage, he can change its damage to Psychic. When he casts a Warlock spell that is an Enchantment or Illusion, he can do so without Verbal or Somatic components.</p></div>
+        <div class="feat"><h3>Ability Score Improvement<span class="src">PHB 2024, p. 155</span></h3><div class="pick">Fey Touched</div></div>
+      </div>
+    </div>
+
+    <div class="stack" style="gap:22px">
+      <div class="box alt stack">
+        <h2>Khoravar Traits</h2>
+        <div>
+          <div class="feat"><h3>Creature Type, Size and Speed<span class="src">EFotA, p. 35</span></h3><p>Humanoid. Medium. Speed 30 ft.</p></div>
+          <div class="feat"><h3>Darkvision<span class="src">EFotA, p. 35</span></h3><p>Darkvision with a range of 60 ft.</p></div>
+          <div class="feat"><h3>Fey Ancestry<span class="src">EFotA, p. 35</span></h3><p>Advantage on saving throws to avoid or end the Charmed condition.</p></div>
+          <div class="feat"><h3>Fey Gift<span class="src">EFotA, p. 35</span></h3><p>He knows one cantrip from the Cleric, Druid or Wizard list and can replace it whenever he finishes a Long Rest. Charisma is his spellcasting ability for it.</p><div class="pick">Shocking Grasp</div></div>
+          <div class="feat"><h3>Lethargy Resilience<span class="src">EFotA, p. 35</span></h3><p>When he fails a saving throw to avoid or end the Unconscious condition, he can succeed instead. Once used, it returns after 1d4 Long Rests.</p></div>
+          <div class="feat"><h3>Skill Versatility<span class="src">EFotA, p. 35</span></h3><p>Proficiency in one skill or tool of his choice, which he can replace whenever he finishes a Long Rest.</p><div class="pick">Acrobatics</div></div>
+          <div class="feat"><h3>Languages<span class="src">EFotA</span></h3><p>Common plus two standard languages.</p><div class="pick">Elvish, Gnomish</div></div>
+        </div>
+      </div>
+
+      <div class="box stack">
+        <h2>Feats</h2>
+        <div>
+          <div class="feat"><h3>Fey Touched<span class="src">PHB 2024, p. 204, from Warlock 4</span></h3>
+            <p><b>Ability Score Increase.</b> Charisma +1.</p>
+            <p><b>Fey Magic.</b> He always has <i>Misty Step</i> and one 1st-level Divination or Enchantment spell prepared. He can cast each once per Long Rest without a slot, and can also cast them with his own slots.</p><div class="pick">Bless, Misty Step</div></div>
+          <div class="feat"><h3>Skilled<span class="src">PHB 2024, p. 201, from Scribe</span></h3><p>Proficiency in any combination of three skills or tools.</p><div class="pick">Thieves' Tools, Investigation, Insight</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>Taken from the D&amp;D Beyond sheet as recorded on December 5, 2026. Hit points, slots and the checkboxes save in this browser only.</footer>
+</div>
+
+<script>
+(function(){
+  var KEY='zigmund-burginbuns-v1', MAX=27;
+  var pips=[].slice.call(document.querySelectorAll('.pip[data-k]'));
+  var s={hp:MAX,temp:0};
+  pips.forEach(function(p){ s[p.getAttribute('data-k')]=false; });
+  try{var raw=localStorage.getItem(KEY); if(raw){var o=JSON.parse(raw); for(var k in s){ if(k in o) s[k]=o[k]; }}}catch(e){}
+  function save(){ try{localStorage.setItem(KEY,JSON.stringify(s));}catch(e){} }
+  function $(id){return document.getElementById(id);}
+  function render(){
+    $('hp-now').textContent=s.hp;
+    $('hp-temp').value=s.temp;
+    pips.forEach(function(p){ p.setAttribute('aria-pressed', s[p.getAttribute('data-k')]?'true':'false'); });
+  }
+  function amt(){ var n=parseInt($('hp-amt').value,10); return (isNaN(n)||n<1)?1:n; }
+  $('hp-minus').addEventListener('click',function(){
+    var d=amt(), t=Math.min(s.temp,d); s.temp-=t; s.hp=Math.max(0,s.hp-(d-t)); save(); render();
+  });
+  $('hp-plus').addEventListener('click',function(){ s.hp=Math.min(MAX,s.hp+amt()); save(); render(); });
+  $('hp-temp').addEventListener('change',function(){ var n=parseInt(this.value,10); s.temp=(isNaN(n)||n<0)?0:n; save(); render(); });
+  $('hp-reset').addEventListener('click',function(){
+    s.hp=MAX; s.temp=0; pips.forEach(function(p){ if(p.getAttribute('data-rest')) s[p.getAttribute('data-k')]=false; }); save(); render();
+  });
+  pips.forEach(function(p){
+    p.addEventListener('click',function(){ var k=p.getAttribute('data-k'); s[k]=!s[k]; save(); render(); });
+  });
+  render();
+})();
+</script>
+</body>
+</html>
