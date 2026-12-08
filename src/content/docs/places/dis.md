@@ -72,7 +72,7 @@ The sisters killing Asmodeus at the final battle and "returning Death to its nat
 
 ## The Penteract
 
-At the **Heart of Dis** lies a **fragment of the [Mammon Machine](/items/the-mammon-machine/)**, thrown off in the great cataclysm of the ancient past and trapped there. The **Penteract** is the five-dimensional barrier constructed around that fragment. <small>(The session record of Arc VI Part VII has it as "The Penteract is a five-dimensional structure surrounding the City of Dis, which is ½ of Zoth's vessel (i.e Mammon Machine).")</small>
+At the **Heart of Dis** lies a **fragment of the [Mammon Machine](/items/the-mammon-machine/)**, thrown off in the great cataclysm of the ancient past and trapped there. The **Penteract** is the five-dimensional barrier constructed around that fragment. :redacted[<small>(The session record of Arc VI Part VII has it as "The Penteract is a five-dimensional structure surrounding the City of Dis, which is ½ of Zoth's vessel (i.e Mammon Machine).")</small>]{label="What lies at the Heart of Dis" reason="Obliviated: the Seat of Judgment as an alien artifact" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 The Penteract was built in antiquity by [Tylerjynex](/people/tylerjinex/) with the god of puzzles, to keep the Banefae and the Netherese from taking the Seat. His partner was Dae, the Infanta of Puzzles, his adopted child and the inventor of the [Tudyx Cube](/items/the-tudyx-cube/). <small>(Dave, sources/dave/2026-10-08-tudyx-cube-spine.md)</small> It is an impossible labyrinth the dead can solve because they have an eternity, and the living cannot.
 

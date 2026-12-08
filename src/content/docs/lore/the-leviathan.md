@@ -60,6 +60,15 @@ image:
   caption: "Lexical rendering of a colossal winged and tentacled being asleep, folded inside a cracked shell deep underground."
 campaigns:
   - ages-of-the-infanta
+redacted:
+  names:
+    - "Cthulhu"
+    - "the Leviathan"
+    - "The Leviathan"
+    - "Leviathan Egg"
+  label: "The god in the Egg, erased by the Wish at the End of the Infanta"
+  reason: "Obliviated by Stonecypher's Wish, with the Obliviator and herself"
+  source: sources/dave/2026-12-08-the-forgetting-line.md
 ---
 
 **Colossal aberration (Great Old One) · Cthulhu · Mammon · In his long slumber, folded within [the Egg](/places/the-egg/)**

@@ -57,7 +57,7 @@ campaigns:
 
 **Five-dimensional labyrinth · Built around the fragment at the Heart of Dis · Passable only by the dead**
 
-The **Penteract** is a lock on the **Seat of Death**. It is a five-dimensional barrier built around the fragment of the [Mammon Machine](/items/the-mammon-machine/) trapped at the Heart of the [City of Dis](/places/dis/) — the thing the souls of mortals are drawn toward, because they are fragments of Zoth seeking to recombine at his Seat. The Seat of Death is also called the **Seat of Judgement**.
+The **Penteract** is a lock on the **Seat of Death**. It is a five-dimensional barrier built around the Seat at the Heart of the [City of Dis](/places/dis/):redacted[: the fragment of the [Mammon Machine](/items/the-mammon-machine/) trapped there, the thing the souls of mortals are drawn toward, because they are fragments of Zoth seeking to recombine at his Seat]{label="What the Seat of Death is" reason="Obliviated: the Seat of Judgment as an alien artifact" source="sources/dave/2026-12-08-the-forgetting-line.md"}. The Seat of Death is also called the **Seat of Judgement**.
 
 The places nest. **Despondos**, a maze dimension in the Shadowfell, holds Dis; Dis holds the Penteract; and the Penteract holds the Seat, the fragment of the Mammon Machine, the **[Soul Syphon](/items/the-soul-syphon/)** and the corpse of **Thanatos**. "It used to be that the Mammon Machine and the Soul Syphon were are the heart of the Penteract, located at Sigil/Dis inside Despondos, a great labyrinth in the Shadowfell." <small>(Sic on "were are". Oral Histories: The Inevitables, 2023-12-02)</small> Its power "drew apostolic souls from the dead through the maze and into the syphon, where Thanatos (and later the Raven Queen) divided them into their heavens and hells". <small>(Oral Histories: The Inevitables, 2023-12-02)</small>
 
@@ -86,7 +86,7 @@ That refusal held until [St. Cloud](/people/wainwright-st-cloud/) convinced **Re
 
 ## Solved
 
-The Penteract still surrounds the Seat of Judgment, which is the Mammon Machine, and all souls still wander toward it in search of their origin in Zoth. The puzzle itself has been solved. Its mysteries are the basis of many occult traditions, of divine mathematics, and of the deep planar lore known to the original House of Nimbus, to the Banefae, who sought to capture the Seat for themselves, and to St. Cloud. That knowledge is what allowed St. Cloud, with Asmodeus, to defeat the Raven Queen and start the Infanta crisis again. <small>(Dave, sources/dave/2026-10-08-tudyx-cube-spine.md)</small>
+The Penteract still surrounds the Seat of Judgment:redacted[, which is the Mammon Machine, and all souls still wander toward it in search of their origin in Zoth]{label="The Seat of Judgment, after the Oblivia" reason="Obliviated: the Seat of Judgment as an alien artifact" source="sources/dave/2026-12-08-the-forgetting-line.md"}. The puzzle itself has been solved. Its mysteries are the basis of many occult traditions, of divine mathematics, and of the deep planar lore known to the original House of Nimbus, to the Banefae, who sought to capture the Seat for themselves, and to St. Cloud. That knowledge is what allowed St. Cloud, with Asmodeus, to defeat the Raven Queen and start the Infanta crisis again. <small>(Dave, sources/dave/2026-10-08-tudyx-cube-spine.md)</small>
 
 ## At the door
 

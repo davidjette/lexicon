@@ -68,6 +68,14 @@ image:
 campaigns:
   - ages-of-the-infanta
   - starfall-tng
+redacted:
+  names:
+    - "the Egg"
+    - "The Egg"
+    - "God Egg"
+  label: "A place erased by the Wish at the End of the Infanta"
+  reason: "Obliviated with Cthulhu by Stonecypher's Wish"
+  source: sources/dave/2026-12-08-the-forgetting-line.md
 ---
 
 **The Egg** is the womb-prison in which the fetal god [Leviathan](/lore/the-leviathan/) lies folded. It is also the **Black Omen**, the **God Egg**, and — falling toward the world as a pristine black sphere — the **Evening Star**. It is reached only through **the Crack**, a wound beneath [Motherstone](/places/motherstone/).

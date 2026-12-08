@@ -44,7 +44,7 @@ campaigns:
 
 **Settlement · Site of the Mammon Machine's portal · Held in a repeating hour**
 
-Refuge is a settlement and the site of [the Mammon Machine](/items/the-mammon-machine/)'s portal, and one of the three places where time is broken. The [Infanta of Time](/people/the-infanta-of-time/), **June**, incarnated near the machine in order to protect it from [St. Cloud](/people/wainwright-st-cloud/) and **encased it in a one-hour bubble that repeated over and over**, and it went on repeating until the party arrived to free her and try to stop him. They did not stop him at Refuge; they followed him through the portal and further back, to [R'lyeh](/places/rlyeh/). When the party returned to the "present", Chronocypher took June's place at Refuge.
+Refuge is a settlement and the site of [the Mammon Machine](/items/the-mammon-machine/)'s portal, and one of the three places where time is broken. The [Infanta of Time](/people/the-infanta-of-time/), **June**, incarnated near the machine in order to protect it from [St. Cloud](/people/wainwright-st-cloud/) and **encased it in a one-hour bubble that repeated over and over**, and it went on repeating until the party arrived to free her and try to stop him. They did not stop him at Refuge:redacted[; they followed him through the portal and further back, to [R'lyeh](/places/rlyeh/)]{label="Where St. Cloud went from Refuge" reason="Obliviated: St. Cloud's flight into the past" source="sources/dave/2026-12-08-the-forgetting-line.md"}. When the party returned to the "present", Chronocypher took June's place at Refuge.
 
 ## The repeating hour
 
@@ -54,7 +54,7 @@ The party dreams of it afterwards: "Couch — **The clock tower of Refuge** — 
 
 ## The party at Refuge
 
-Refuge is a desert mining town with a diamond mine. After the party went near the mine, the [Anachron](/items/the-anachron/) began "working in new ways". <small>(Oral Histories: Temporal Holdings, 2020-01-13)</small> Among the party's choices for the start of Arc V, Dave listed "Go to the diamond mine at Refuge and look for St Cloud/Mammon Machine". <small>(Oral Histories: Temporal Holdings, 2020-01-19)</small> Asking the table for names for the town's people before the session of 2020-01-26, he wrote, "Remember we’re in a desert mining town". <small>(Oral Histories: Temporal Holdings, 2020-01-26)</small> There the party found St. Cloud "inside a time bubble" and followed him into the deep past. <small>(Oral Histories: Temporal Holdings, 2020-02-17)</small>
+Refuge is a desert mining town with a diamond mine. After the party went near the mine, the [Anachron](/items/the-anachron/) began "working in new ways". <small>(Oral Histories: Temporal Holdings, 2020-01-13)</small> Among the party's choices for the start of Arc V, Dave listed "Go to the diamond mine at Refuge and look for St Cloud/Mammon Machine". <small>(Oral Histories: Temporal Holdings, 2020-01-19)</small> Asking the table for names for the town's people before the session of 2020-01-26, he wrote, "Remember we’re in a desert mining town". <small>(Oral Histories: Temporal Holdings, 2020-01-26)</small> There the party found St. Cloud "inside a time bubble":redacted[ and followed him into the deep past]{label="Where the party followed St. Cloud" reason="Obliviated: St. Cloud's flight into the past" source="sources/dave/2026-12-08-the-forgetting-line.md"}. <small>(Oral Histories: Temporal Holdings, 2020-02-17)</small>
 
 ## One of the three broken moments
 

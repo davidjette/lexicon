@@ -81,6 +81,13 @@ image:
 campaigns:
   - ages-of-the-infanta
   - starfall-tng
+redacted:
+  names:
+    - "Obliviator"
+    - "Obliviators"
+  label: "The Infernal Machine that erases knowledge from memory"
+  reason: "Obliviated by Stonecypher's Wish, with Cthulhu and herself"
+  source: sources/dave/2026-12-08-the-forgetting-line.md
 ---
 
 The **Obliviator** is the motionless orb suspended in the great bronze ring above [Motherstone](/places/motherstone/) — one of the **[Infernal Machines](/lore/the-infernal-machines/)**, "much older than human civilization," and the source of every absence the world calls [Oblivia](/lore/the-oblivia/). The Infernal Machines are parts of Zoth's craft and of [R'lyeh](/places/rlyeh/), scattered over deep time, and their origin is told in many competing ways.

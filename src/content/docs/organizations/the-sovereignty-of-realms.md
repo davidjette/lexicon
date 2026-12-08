@@ -126,7 +126,7 @@ The Sovereignty reached Eberron about a hundred years before the Starfall era, i
 
 ## Government
 
-In form the Sovereignty's leadership is heavily advised by the Lexicon, whose main node is in Sigil and is overseen by what emerged from the Church of Cypher, the church that saved the world from [the Leviathan](/lore/the-leviathan/). <small>(Oral Histories: The Inevitables, 2023-02-03)</small> In practice, under the **Pax Léxica**, the Lexicon rules. The overseers of its node are [the Cypherian Pontificate](/organizations/the-cypherian-pontificate/).
+In form the Sovereignty's leadership is heavily advised by the Lexicon, whose main node is in Sigil and is overseen by what emerged from the Church of Cypher:redacted[, the church that saved the world from [the Leviathan](/lore/the-leviathan/)]{label="What the Church of Cypher saved the world from" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. <small>(Oral Histories: The Inevitables, 2023-02-03)</small> In practice, under the **Pax Léxica**, the Lexicon rules. The overseers of its node are [the Cypherian Pontificate](/organizations/the-cypherian-pontificate/).
 
 Dave's first description of the polity, in 2022, was a union of "free" systems led mostly from Sigil by distant descendants of the major powers of the Forgotten Realms, among them the Nimbus Company and the Cypherian Pontifex. <small>(Oral Histories: The Inevitables, 2022-10-09)</small> [Nimbus Corp](/organizations/nimbus-corp/), the Company, came together with the Lexicon and became a major arm of its control over the Sovereignty.
 
