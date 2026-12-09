@@ -60,6 +60,14 @@ image:
   caption: "Lexical rendering of a heart of amber and bronze lying in turned earth beside a small tunnel burrowed into the ground."
 campaigns:
   - ages-of-the-infanta
+redacted:
+  names:
+    - "Carlysle"
+    - "Carlile"
+    - "Carlyle"
+  label: "A member of the St. Cloud family, erased from memory"
+  reason: "Obliviated: thrown into the Obliviator at Motherstone"
+  source: sources/dave/2026-12-08-the-forgetting-line.md
 ---
 
 **Human · Commander, Imperial garrison · Sword Coast Trading Company · Dead, then obliviated**

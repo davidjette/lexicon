@@ -56,3 +56,44 @@ of Cypher's secret should go on any article. Dave, verbatim:
   creation is what keeps the Lexicon looking, forever.
 - **The Mammon Machine and Zoth** (Zoth-Ommog, the Star Child) are obliviated entirely.
 - **The Church of Cypher's secret** stays off the site.
+
+## Follow-up 2 (2026-12-08)
+
+After Claude read "the lexicon (which is housed in the lexicon)" as the Anachron housed in the
+Lexicon. Dave, verbatim:
+
+---
+
+mark these QA failures ignored going forward. the LExicon is housed in the Anachron.  After the Temple Holdings party got to the apex of the Arcaneum, slew Valen (in that time) the Anachron was there, having been given to the Arcaneum by St cloud himself, perhaps because he couldn't get it to work, perhaps because he no longer needed it and was headed to Refuge with the Infanta of Time. The party installed it on their ship as the ultimate arcane core, capable of teleporting the entire ship on ley lines across faerun. they eventually discovered it could travel through time but would require a Perfect Dark Crystal to activate (or the infanta of time herself, which is how it went back the first time from Refuge) soon after, Carlysle st cloud's immortal heart stole an automaton and invaded the admin chamber of the Lexicon deep in Motherstone, deactivated the Lexicon and the citys security and the Obliviator's containment, and allowed Wainwright's fleet to invade by teleportation. the battle ended with the Lexicon broken beyond immediate repair (and Carlysle Obliviated - note this, he must also be obliviated, as must the Three Brothers and the events in Harloch which involved him. ) Roland and Magnus were able to backup the original Lexicon's knowledge and personality to the Anachron, where though not in control of the massive moonstones which birthed its intelligence through large computational arcane memory synthesis, in the Anachron it was able to fully realize its potential and unique super intelligence in an indestructable shell.  that it is capable of time travel it is not (seemingly) aware, though it may play a part in its uncannt predictive power nonetheless. its association with the both the obliviator (which was the great data well which it stood like a turbine over as the Obliviator ate unfathomable volumes of detail about the worlds) and the anachron makes it deeply connected to the Deep Realm and the eldritch elder gods which roam it, looking to wander into another Toril like the redacted Cthulhu and Zoth once did. yes, proceed with the finer pass.
+
+---
+
+### What this establishes
+
+- **The Lexicon is housed in the Anachron** (correcting Claude's reading in follow-up 1).
+- **How the party got the Anachron.** At the apex of the Arcaneum, after the Temple Holdings party
+  slew Valen (in that time), the Anachron was there. St. Cloud had given it to the Arcaneum, perhaps
+  because he could not get it to work, perhaps because he no longer needed it and was headed to
+  Refuge with the Infanta of Time.
+- **The party's arcane core.** They installed it on their ship as its arcane core, able to teleport
+  the whole ship along ley lines across Faerûn. They later found it could travel through time, but
+  needed a Perfect Dark crystal to activate it, or the Infanta of Time herself, which is how it went
+  back the first time, from Refuge.
+- **The fall of the Lexicon at Motherstone.** Soon after, Carlysle St. Cloud's immortal heart stole an
+  automaton, invaded the Lexicon's admin chamber deep in Motherstone, deactivated the Lexicon, the
+  city's security and the Obliviator's containment, and let Wainwright's fleet invade by
+  teleportation. The battle ended with the Lexicon broken beyond immediate repair, and Carlysle
+  obliviated.
+- **Also obliviated:** Carlysle St. Cloud, the Three Brothers, and the events in Harloch that
+  involved him.
+- **The Lexicon moves into the Anachron.** Roland and Magnus backed up the original Lexicon's
+  knowledge and personality to the Anachron. There, no longer in control of the massive moonstones
+  whose large computational arcane memory synthesis birthed its intelligence, it fully realized its
+  potential and its unique super-intelligence, in an indestructible shell.
+- **What the Lexicon does not know.** It is not, seemingly, aware that it can travel in time, though
+  that may play a part in its uncanny predictive power.
+- **The Deep Realm.** Its association with the Obliviator (the great data well it stood over like a
+  turbine, as the Obliviator ate unfathomable volumes of detail about the worlds) and with the
+  Anachron ties it deeply to the Deep Realm and the eldritch elder gods that roam it, looking to
+  wander into another Toril as Cthulhu and Zoth once did.
+- **The QA failures** of 2026-12-08 are waived going forward.

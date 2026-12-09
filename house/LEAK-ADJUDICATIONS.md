@@ -93,3 +93,13 @@ carries every adjudication above.
   with that misspelling, which hid it from the check. Correcting the spelling on 2026-11-15 made it match the copy
   of the same sentence in `dmnotes/preview.txt`.
 - **Scope:** this clears only that sentence for `uriel-qualanthri`.
+
+## WAIVED 2026-12-08 — seven Korth-era QA failures (Dave)
+
+Dave marked these ignored going forward. They are listed in `scripts/qa.py` (`KNOWN_GOOD` for the
+leak, `WAIVED` for the style findings):
+
+- `john-c-lebeefe` / `preview(1).txt`: "in valenar she was already married to malrik zeir when".
+- `no-defining-lead`: `eden`, `the-bright-dawn-crimson-sun-unbound`, `the-forge-of-binding`,
+  `the-lower-city`, `the-upper-city`.
+- `source-consulted`: `varyn-crona` ("no surviving record explains his family…").

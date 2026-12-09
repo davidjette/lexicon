@@ -309,6 +309,16 @@ KNOWN_GOOD = {
     ('varyn-crona', 'preview(9).txt'),
     ('gemma-corso', 'preview.txt'),
     ('esther-crona', 'preview(1).txt'),
+    ('john-c-lebeefe', 'preview(1).txt'),  # waived by Dave 2026-12-08
+}
+# Style findings Dave has waived for good, (slug, kind). See house/LEAK-ADJUDICATIONS.md, 2026-12-08.
+WAIVED = {
+    ('eden', 'no-defining-lead'),
+    ('the-bright-dawn-crimson-sun-unbound', 'no-defining-lead'),
+    ('the-forge-of-binding', 'no-defining-lead'),
+    ('the-lower-city', 'no-defining-lead'),
+    ('the-upper-city', 'no-defining-lead'),
+    ('varyn-crona', 'source-consulted'),
 }
 
 
@@ -405,6 +415,7 @@ def run(articles, leaks=True, known=None, leak_index=None):
         flags += [('notes', k, d) for k, d in check_notes(a)]
         if leaks:
             flags += [('leaks', k, d) for k, d in leak_index.check(a)]
+        flags = [f for f in flags if (a.slug, f[1]) not in WAIVED]
         if flags:
             report[a.slug] = flags
     return report

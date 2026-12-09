@@ -53,6 +53,14 @@ image:
   caption: "Lexical rendering of three merchant brothers around a bonfire of burning books, one reaching for a single black book that did not burn."
 campaigns:
   - ages-of-the-infanta
+redacted:
+  names:
+    - "the Three Brothers"
+    - "The Three Brothers"
+    - "the three brothers"
+  label: "A tale erased from memory with its brothers"
+  reason: "Obliviated with Carlysle St. Cloud"
+  source: sources/dave/2026-12-08-the-forgetting-line.md
 ---
 
 **Fairy tale · Told across Faerûn · True**
