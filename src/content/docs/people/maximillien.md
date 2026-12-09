@@ -66,7 +66,7 @@ campaigns:
 
 *Also known as:* Max · Ser Maximilian · Maximilian · Maximillian · Maximilien · Dark Max
 
-**Maximillien** was a human bard and courtier of [Punis](/places/punis/), a knight and Steward of [House Zanzibar](/organizations/house-zanzibar/) in the service of [Zanzibar](/people/zanzibar/). He was raised as a Punisian court scribe, proved himself on the Sembian border and was knighted, and he was with Zanzibar in [Waterdeep](/places/waterdeep/) during the Winking Depths. When Zanzibar was crowned King of Punis he promoted Maximillien to Steward. After the party left [Refuge](/places/refuge/) for the past, Max went forward with the Zanzibar left behind to fight beside the sea elves for [the Egg](/places/the-egg/), and there [Blackstaff](/people/khelben-arunsun/) sent the two of them back in time to stop [Wainwright St. Cloud](/people/wainwright-st-cloud/). At [R'lyeh](/places/rlyeh/), just before the party's first time in the deep past, he and [Dark Zanzibar](/people/dark-zanzibar/) entered together, and the entry cost Max his life.
+**Maximillien** was a human bard and courtier of [Punis](/places/punis/), a knight and Steward of [House Zanzibar](/organizations/house-zanzibar/) in the service of [Zanzibar](/people/zanzibar/). He was raised as a Punisian court scribe, proved himself on the Sembian border and was knighted, and he was with Zanzibar in [Waterdeep](/places/waterdeep/) during the Winking Depths. When Zanzibar was crowned King of Punis he promoted Maximillien to Steward. :redacted[After the party left [Refuge](/places/refuge/) for the past, ]{label="When Max went forward" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}Max went forward with the Zanzibar left behind to fight beside the sea elves:redacted[ for [the Egg](/places/the-egg/), and there]{label="What the war was for" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} [Blackstaff](/people/khelben-arunsun/) sent the two of them back in time to stop [Wainwright St. Cloud](/people/wainwright-st-cloud/). At [R'lyeh](/places/rlyeh/):redacted[, just before the party's first time in the deep past,]{label="When Max reached R'lyeh" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} he and [Dark Zanzibar](/people/dark-zanzibar/) entered together, and the entry cost Max his life.
 
 ## Description
 
@@ -88,7 +88,7 @@ The sheet names his ally as "Zanzibar the Younger, Heir of Punis and Paenis", an
 
 ## The treason trial
 
-Max is Zanzibar's best friend. He accompanied Zanzibar through all of the party's downtime, and sometimes in the campaign itself. After the temple of Punis collapsed on the royal wedding, Max hired a rogue, the fixer [Stonecypher](/people/stonecypher/), to help Zanzibar leave the town unnoticed, and travelled with the two of them on the lightning rail train from Suzail to Baldur's Gate, having discovered that it carried cargo important to the [War Wizards](/organizations/war-wizards/). After the crash he crossed the sea with them and [Una](/people/una/) to [Motherstone](/places/motherstone/).
+Max is Zanzibar's best friend. He accompanied Zanzibar through all of the party's downtime, and sometimes in the campaign itself. After the temple of Punis collapsed on the royal wedding, Max hired a rogue:redacted[, the fixer [Stonecypher](/people/stonecypher/),]{label="Whom Max hired" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} to help Zanzibar leave the town unnoticed, and travelled with the two of them on the lightning rail train from Suzail to Baldur's Gate, having discovered that it carried cargo important to the [War Wizards](/organizations/war-wizards/). After the crash he crossed the sea with them and [Una](/people/una/) to [Motherstone](/places/motherstone/).
 
 People loyal to the War Wizards and a rival house had the Maximilliens tried for treason, after they were shown to have helped Max hire the rogue. At Motherstone Max received word that his father and many of his brothers had been hanged for treason and for the deception and assassination of the crown prince Zanzibar. They were not cleared until Zanzibar returned during [the Suzail Coup](/history/the-suzail-coup/) and laid the blame on the War Wizards. <small>(Dave, sources/dave/2026-10-09-zanzibar-prequel-and-the-maximilliens.md)</small>
 
@@ -100,11 +100,11 @@ Maximillien is Maximillien the Elder, as [Zanzibar](/people/zanzibar/) is Zanzib
 
 ## Waterdeep
 
-In [the Winking Depths](/places/the-winking-depths/), Piergerion the Younger and Allo Vera stepped into a bank vault in Waterdeep "with Zanzibar, Maximillian, and Laereli behind them", and found [Obi](/people/obi/) there with [Elistrae](/people/elistrae/) and [Marcus](/people/marcus/). Elistrae "looks up at Max, Stonecypher and Zanzibar and nods", and all three were transported into visions of the two priests' memories. <small>(The Winking Depths, Part IV.)</small> See [Stonecypher](/people/stonecypher/).
+In [the Winking Depths](/places/the-winking-depths/), Piergerion the Younger and Allo Vera stepped into a bank vault in Waterdeep "with Zanzibar, Maximillian, and Laereli behind them", and found [Obi](/people/obi/) there with [Elistrae](/people/elistrae/) and [Marcus](/people/marcus/). Elistrae "looks up at Max, :redacted[Stonecypher and ]{label="Who stood with Max" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}Zanzibar and nods", and all three were transported into visions of the two priests' memories. <small>(The Winking Depths, Part IV.)</small> See [Stonecypher](/people/stonecypher/).
 
 ## Steward of Punis
 
-After his exile at the hands of the Arcaneum, Zanzibar returned to Punis and was crowned its king. Dave: "He named Stonecypher his general, and promotes Maximillien to Steward." <small>(Dave, sources/dave/2026-09-14-temple-holdings-c30-coronation.md)</small> See [Arc III](/history/arc-iii-age-of-the-infanta/).
+After his exile at the hands of the Arcaneum, Zanzibar returned to Punis and was crowned its king. Dave: ":redacted[He named Stonecypher his general, and ]{label="Whom Zanzibar named general" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}promotes Maximillien to Steward." <small>(Dave, sources/dave/2026-09-14-temple-holdings-c30-coronation.md)</small> See [Arc III](/history/arc-iii-age-of-the-infanta/).
 
 ## The Infernal Machines
 
@@ -116,15 +116,15 @@ While the party planned for [the Battle of the River Lis](/history/the-battle-of
 
 ## The war for the Egg
 
-The war Zanzibar fought with Max and the sea elves came after the party left Refuge for the past. Zanzibar was left behind, and in that loop he went forward to fight beside the sea elves against the Drow and the mind flayers to reach the Egg. Once there, Blackstaff sent him back in time, with Max, to stop St. Cloud. <small>(Dave, sources/dave/2026-09-14-ages-rulings-a1-a30.md)</small>
+:redacted[The war Zanzibar fought with Max and the sea elves came after the party left Refuge for the past.]{label="When the war was fought" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} Zanzibar was left behind, and in that loop he went forward to fight beside the sea elves against the Drow and the mind flayers:redacted[ to reach the Egg]{label="What the war was for" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. :redacted[Once there, ]{label="Where Blackstaff found them" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}Blackstaff sent him back in time, with Max, to stop St. Cloud. <small>(Dave, sources/dave/2026-09-14-ages-rulings-a1-a30.md)</small>
 
 The sea-elf prince Atlas IV fought beside them, "the third wheel to Max + Zan in the offscreen future war VS the spiderbros". <small>(Oral Histories: The Inevitables, 2021-10-09)</small> See [Atlas and the Sea Elves](/organizations/atlas-and-the-sea-elves/) and [Atlantis](/places/atlantis/).
 
-Among the time points stored in the party's [Anachron](/items/the-anachron/) was "the far future wheee dark San and dark max came from to find you in the ancient past". <small>(Sic. Oral Histories: Temporal Holdings, 2021-07-02)</small>
+:redacted[Among the time points stored in the party's [Anachron](/items/the-anachron/) was "the far future wheee dark San and dark max came from to find you in the ancient past". <small>(Sic. Oral Histories: Temporal Holdings, 2021-07-02)</small>]{label="Where Max came from" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## R'lyeh
 
-Dark Zanzibar arrived at R'lyeh just before the party's first time in the deep past. He and Maximillien entered, sacrificing Max's life, and Zanzibar freed Chronocypher from the Zoth matrix, after which she was the three-fold goddess, the Sisters. <small>(Dave, sources/dave/2026-09-14-temple-holdings-rulings-c11-c36.md)</small>
+Dark Zanzibar arrived at R'lyeh:redacted[ just before the party's first time in the deep past]{label="When Dark Zanzibar reached R'lyeh" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. He and Maximillien entered, sacrificing Max's life:redacted[, and Zanzibar freed Chronocypher from the Zoth matrix, after which she was the three-fold goddess, the Sisters]{label="What Zanzibar did at R'lyeh" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. <small>(Dave, sources/dave/2026-09-14-temple-holdings-rulings-c11-c36.md)</small>
 
 When Dave designed Zanzibar's own rune for Glassbane, he proposed that it let Zanzibar cast Knock at will, in honor of Max's sacrifice to open the gates of R'lyeh. <small>(Oral Histories: The Inevitables, 2021-10-23)</small> See [the Bane Blades](/items/the-bane-blades/).
 
@@ -146,9 +146,9 @@ From his character sheet:
 **Contacts & Relations:**
 
 - **[Zanzibar](/people/zanzibar/)** — his prince, "Zanzibar the Younger, Heir of Punis and Paenis", who promoted him to Steward when he was crowned King of Punis.
-- **[Dark Zanzibar](/people/dark-zanzibar/)** — the Zanzibar he went forward with to the Egg and back in time; with him at R'lyeh when he died.
-- **Atlas IV** — the sea-elf prince beside Max and Zanzibar in the war for the Egg.
-- **Blackstaff** — sent him back in time from the Egg with Zanzibar.
+- **[Dark Zanzibar](/people/dark-zanzibar/)** — :redacted[the Zanzibar he went forward with to the Egg and back in time;]{label="Where Max went with him" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} with him at R'lyeh when he died.
+- **Atlas IV** — the sea-elf prince beside Max and Zanzibar:redacted[ in the war for the Egg]{label="Which war" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
+- **Blackstaff** — sent him back in time:redacted[ from the Egg]{label="From where" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} with Zanzibar.
 - **His family** — his parents and two sisters, millers in Paenis.
 
 **Organizations:** House of Zanzibar, as Steward.

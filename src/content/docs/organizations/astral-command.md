@@ -117,7 +117,7 @@ campaigns:
 
 Astral Command's mission is to secure the galaxy for free trade and cooperation between the planets of the Union, to defend it from its enemies, and to explore and settle new worlds. It has no prime directive; its practical mission is to map the galaxy and establish basic colonial outposts, with a general mission to protect the freedom and safety of innocents. <small>(Oral Histories: The Inevitables, 2022-10-09)</small>
 
-In 2023 Dave proposed three prime directives for it: "Make not yourself a God", "Leave time alone, and do not allow the changing of history", and "Reveal no magic to the mundane, but allow the natural progression of magic among all civilizations". His reasoning was that, if the Church of Cypher and the Leviathan crisis were the founding events of the civilisation, changing time and constructing human gods would be anathema. <small>(Oral Histories: The Inevitables, 2023-02-16)</small>
+In 2023 Dave proposed three prime directives for it: "Make not yourself a God", "Leave time alone, and do not allow the changing of history", and "Reveal no magic to the mundane, but allow the natural progression of magic among all civilizations". His reasoning was that, if the Church of Cypher:redacted[ and the Leviathan crisis]{label="The other founding event" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} were the founding events of the civilisation, changing time and constructing human gods would be anathema. <small>(Oral Histories: The Inevitables, 2023-02-16)</small>
 
 ## Organization
 

@@ -48,7 +48,7 @@ campaigns:
 
 **Human commoners · Suzara's City and Camp Vengeance · Allies from Arc VI**
 
-The **Settlers of the Dale** are the people of **Suzara's City** and **Camp Vengeance**, and an allied people of the final battle at the Egg. Two things were done to them and undone: a working of Archmage **Valen**'s that their pledge remembers as "a rain of snakes," and the rule of **Gunch**, Suzara's brother.
+The **Settlers of the Dale** are the people of **Suzara's City** and **Camp Vengeance**, and an allied people of the final battle:redacted[ at the Egg]{label="Where the battle was fought" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. Two things were done to them and undone: a working of Archmage **Valen**'s that their pledge remembers as "a rain of snakes," and the rule of **Gunch**, Suzara's brother.
 
 ## Suzara and Gunch
 
@@ -69,11 +69,11 @@ The same people are named "The People of Suzara's City and Camp Vengeance" at [B
 
 ## At the Egg
 
-**White — God of Protection: "Grant +2 AC to all allies within 90 ft until the end of your next turn."**
+:redacted[**White — God of Protection: "Grant +2 AC to all allies within 90 ft until the end of your next turn."**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Suzara's Legacy: "You gain an additional Action this turn."**
+:redacted[**Black — Suzara's Legacy: "You gain an additional Action this turn."**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-The card belongs to the settlers. Suzara did not come to the Egg, and "Suzara's Legacy" is his people acting without him.
+The card belongs to the settlers. Suzara did not come:redacted[ to the Egg]{label="Where the battle was fought" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, and "Suzara's Legacy" is his people acting without him.
 
 <small>Theirs is the only card in the set of 41 whose sacrifice buys the party a whole turn's worth of tempo rather than damage.</small>
 

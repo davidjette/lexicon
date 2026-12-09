@@ -82,7 +82,7 @@ After Camelot, Kara's player Jenny wrote: "Seeing Morgana would be cool if she c
 
 Inside was a dungeon of paired rooms. Dave: "All rooms have a numbered twin, when you exit a room you end up exiting it’s twin in the same direction, with a couple exceptions". <small>(Oral Histories: Temporal Holdings, 2020-10-24)</small> The next morning Dave noted that he "should have had Morgana in an interior lair snatching people as they came in instead of the transformed exit idea". <small>(Oral Histories: Temporal Holdings, 2020-10-25)</small>
 
-Dave: "Tomorrow we get Morgana and meet back up with Magnus and Brightmantle". <small>(Oral Histories: Temporal Holdings, 2020-11-06)</small> The session awarded 1,500 experience each, and [Stonecypher](/people/stonecypher/)'s player Nico called it a "Great game!!! Lots of lore info." <small>(Oral Histories: Temporal Holdings, 2020-11-07)</small>
+Dave: "Tomorrow we get Morgana and meet back up with Magnus and Brightmantle". <small>(Oral Histories: Temporal Holdings, 2020-11-06)</small> The session awarded 1,500 experience each, and :redacted[[Stonecypher](/people/stonecypher/)'s player]{label="Whose player Nico was" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} Nico called it a "Great game!!! Lots of lore info." <small>(Oral Histories: Temporal Holdings, 2020-11-07)</small>
 
 ## The Solstice rite
 

@@ -122,7 +122,7 @@ His own thread in Arc I is titled in the script: **The Brave Viceroy** — Couch
 
 ## Signature capability — wearing the enemy
 
-Couch's real spell is impersonation, and the campaign uses it as a key rather than a joke. When the deed to Leftfork must be delivered inside an Imperial function, the script's own solution is that "Couch could impersonate Shor" — and if he pulls it off, Commander Carlysle personally invites him to the Toast and seats him at his side. It nearly goes wrong immediately: the ship's crew, hunting for the real Thaddeus Shor, compel the disguised Cuthbert to follow them. Later, at Starfall Tower, it is a Couch spell running out the clock that lets Kara and Drefan stand ready for the invisible double of Drefan before it can act.
+Couch's real spell is impersonation, and the campaign uses it as a key rather than a joke. When the deed to Leftfork must be delivered inside an Imperial function, the script's own solution is that "Couch could impersonate Shor" — and if he pulls it off, :redacted[Commander Carlysle]{label="Who hosts the Toast" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} personally invites him to the Toast and seats him at his side. It nearly goes wrong immediately: the ship's crew, hunting for the real Thaddeus Shor, compel the disguised Cuthbert to follow them. Later, at Starfall Tower, it is a Couch spell running out the clock that lets Kara and Drefan stand ready for the invisible double of Drefan before it can act.
 
 ## Motherstone, Sigil and after
 

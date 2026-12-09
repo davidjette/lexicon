@@ -55,7 +55,7 @@ A time temple first came up in the Time of Troubles, as a way home. Kara's playe
 
 ## The Moon's evacuees
 
-Before the session of 12 November 2022 Dave put a choice to the table: "Will you guys want to save the Banefae and the other fae on the Moon before it’s impact with the Egg or are you skipping that side quest to go straight to the Obliviator, or do you want to split up and try both at the same time?" <small>(Sic on "it’s". Oral Histories: Temporal Holdings, 2022-11-06)</small> See [the Lunar Fae](/organizations/lunar-fae/) and [the Banefae](/organizations/the-banefae/).
+Before the session of 12 November 2022 Dave put a choice to the table: "Will you guys want to save the Banefae and the other fae on the Moon before it’s impact:redacted[ with the Egg]{label="What the Moon would strike" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} or are you skipping that side quest:redacted[ to go straight to the Obliviator]{label="The other errand" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, or do you want to split up and try both at the same time?" <small>(Sic on "it’s". Oral Histories: Temporal Holdings, 2022-11-06)</small> See [the Lunar Fae](/organizations/lunar-fae/) and [the Banefae](/organizations/the-banefae/).
 
 ## Schmagnus
 

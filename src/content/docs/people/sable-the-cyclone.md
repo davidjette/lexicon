@@ -45,13 +45,13 @@ campaigns:
 
 *Also known as:* Sable, the Immortal Cyclone · the Immortal Tempest
 
-**Sable** is a half-elf monk of the **Nimbus Clan** and the sister of [Revan](/people/revan-darkcember/). Her and Revan's father sold the secret of [the Penteract](/places/the-penteract/) to [St. Cloud](/people/wainwright-st-cloud/) in exchange for safety from the Leviathan. By the final battle at the Egg she was undead, and she fought there as an ally. How she met the party, how she came to be at the Egg, and what became of her are not recorded.
+**Sable** is a half-elf monk of the **Nimbus Clan** and the sister of [Revan](/people/revan-darkcember/). Her and Revan's father sold the secret of [the Penteract](/places/the-penteract/) to [St. Cloud](/people/wainwright-st-cloud/):redacted[ in exchange for safety from the Leviathan]{label="What St. Cloud offered" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. By the final battle:redacted[ at the Egg]{label="Where the final battle was" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} she was undead, and she fought there as an ally. How she met the party,:redacted[ how she came to be at the Egg,]{label="What else is not recorded" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} and what became of her are not recorded.
 
 ## The clan
 
 The **Nimbus Clan** is [House Nimbus](/organizations/house-nimbus/): the human servants of the Drow of House Carls who became the only people able to solve the Penteract. They refused to do it for their masters. After her father sold the secret, St. Cloud killed the clan, which had guarded one of the machines in [Sigil](/places/sigil/): "Also Revan’s clan guarded one for a long time in Sigil which St Cloud killed them for." <small>(Oral Histories: Temporal Holdings, 2019-03-03)</small>
 
-The **House of Nimbus** is a place in the chronicle. The Company's archives call "the situation related to House Nimbus… unacceptable," and in Arc IV Revan, [Roland](/people/roland-deschain/), Stonecypher, [Drefan](/people/drefan/) and Stoth mount a full assault on it. <small>(Arc IV, The Infernal Machines, Part V.)</small>
+The **House of Nimbus** is a place in the chronicle. The Company's archives call "the situation related to House Nimbus… unacceptable," and in Arc IV Revan, [Roland](/people/roland-deschain/),:redacted[ Stonecypher,]{label="Another member of the assault" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} [Drefan](/people/drefan/) and Stoth mount a full assault on it. <small>(Arc IV, The Infernal Machines, Part V.)</small>
 
 In LaMont's short story "…It's time to come home…", Sable is "The Immortal Tempest, of the Nimbus clan", and she taught Revan the forms of spear fighting. The last time she told him "…It's time to come home…", he came home from a self-imposed isolation to find her and everyone else in the clan slaughtered. <small>(LaMont, "…It's time to come home…")</small>
 
@@ -61,9 +61,9 @@ In the Time of Troubles Dave offered the party, once back in the "present", the 
 
 ## At the Egg
 
-**White — Nimbus Form:** "Gain resistance to all damage, except psychic damage, until end of your next turn"
+:redacted[**White — Nimbus Form:** "Gain resistance to all damage, except psychic damage, until end of your next turn"]{label="Her Ally Card" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Spear of Destiny:** "Make a melee/thrown weapon attack against a creature with the weapon in your hand. If you hit and it has fewer than 300 hit points, it dies."
+:redacted[**Black — Spear of Destiny:** "Make a melee/thrown weapon attack against a creature with the weapon in your hand. If you hit and it has fewer than 300 hit points, it dies."]{label="Her Ally Card" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 <small>Her card type is **Creature — Undead Half-Elf Monk**, so she was already dead when she arrived.</small>
 
@@ -77,4 +77,4 @@ Not recorded.
 
 **Related:** [Roland Deschain](/people/roland-deschain/) · [Drefan](/people/drefan/) · [Arc IV: The Infernal Machines](/history/arc-iv-the-infernal-machines/)
 
-<small>**The Ally Cards.** Each ally in the final battle was a physical card with a repeatable **white** action and a **black** action that sacrificed them — and in fiction meant they died in spectacular fashion. Whether this ally's black action was used at the table is **not recorded**. See [The Ally Cards](/lore/the-ally-cards/) and [Arc VIII](/history/arc-viii-end-of-the-infanta/).</small>
+:redacted[<small>**The Ally Cards.** Each ally in the final battle was a physical card with a repeatable **white** action and a **black** action that sacrificed them — and in fiction meant they died in spectacular fashion. Whether this ally's black action was used at the table is **not recorded**. See [The Ally Cards](/lore/the-ally-cards/) and [Arc VIII](/history/arc-viii-end-of-the-infanta/).</small>]{label="A note on the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}

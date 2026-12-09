@@ -65,7 +65,7 @@ campaigns:
 
 <small>— Obi's Ally Card. The set contains two variants with almost the same text; the other renames the white ability from "Song of Ao" to "Aos Voice" and reads "sits by his side and starts to rub his face. She looks at St. Cloud and says: Obi is not safe with these people."</small>
 
-**Infanta of Order · Hidden near Waterdeep · Died; returned from the land of the Dead at the Egg**
+**Infanta of Order · Hidden near Waterdeep · Died; returned from the land of the Dead:redacted[ at the Egg]{label="Where he returned" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}**
 
 *Also known as:* Obi · the Infanta of Obus
 
@@ -73,7 +73,7 @@ campaigns:
 
 ## The observatory atop Mount Waterdeep
 
-Obi fled Motherstone to be near his followers. <small>(Oral Histories: Temporal Holdings, 2019-11-22)</small> St. Cloud hid him in the observatory, and put him to work. Obi was made to **chart the sky back millennia** in order to pinpoint **the date on which Cthulhu's course crossed the Moon's orbit** — so that St. Cloud could **prevent [Karametra](/people/karametra/) from moving the moon**, and stop the party from stopping him summoning Cthulhu. Obi showed [Stonecypher](/people/stonecypher/) charts that "described how an object would approach but NOT strike the planet at some time in the past"; St. Cloud was looking for the date when that object would come closest. <small>(Oral Histories: Temporal Holdings, 2020-01-13)</small>
+Obi fled Motherstone to be near his followers. <small>(Oral Histories: Temporal Holdings, 2019-11-22)</small> St. Cloud hid him in the observatory, and put him to work. Obi was made to **chart the sky back millennia**:redacted[ in order to pinpoint **the date on which Cthulhu's course crossed the Moon's orbit** — so that St. Cloud could **prevent [Karametra](/people/karametra/) from moving the moon**, and stop the party from stopping him summoning Cthulhu]{label="Why St. Cloud wanted the charts" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. :redacted[Obi showed [Stonecypher](/people/stonecypher/) charts that "described how an object would approach but NOT strike the planet at some time in the past"; St. Cloud was looking for the date when that object would come closest.]{label="What the charts showed" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} <small>(Oral Histories: Temporal Holdings, 2020-01-13)</small>
 
 The hiding place is also the mechanism of the deception below: the priests of Obus nearest Waterdeep felt his power and credited it to the boy the propaganda had given them. In September 2019 Dave listed the Infanta's positions, among them "Obi is hiding in Waterdeep". <small>(Oral Histories: Temporal Holdings, 2019-09-19)</small>
 
@@ -93,7 +93,7 @@ Because the divine power was real. It simply was not Jacob's. Lex's briefing aft
 
 ## The reveal
 
-It came out in public and at scale. After **an attempted coup**, **multiple assassinations**, and the rise of Revan Darkcember to the Masked Lords as **"the Panther"**, **Obi ascended over Waterdeep and destroyed the Company's armada in the harbour.** When St. Cloud threatened a civil war with a second false Infanta, "he flew over the city in a blinding light, destroyed the Company’s armada in the harbor, and burned concentric rings in the ground miles in diameter." [Zanzibar](/people/zanzibar/), Stonecypher and Revan saw it. <small>(Oral Histories: Temporal Holdings, 2019-11-22)</small> Obus revealed himself in the Winking Depths arc, right after [Blackstaff](/people/khelben-arunsun/) went down the hole into [Undermountain](/places/undermountain/). <small>(Oral Histories: The Inevitables, 2026-06-20)</small>
+It came out in public and at scale. After **an attempted coup**, **multiple assassinations**, and the rise of Revan Darkcember to the Masked Lords as **"the Panther"**, **Obi ascended over Waterdeep and destroyed the Company's armada in the harbour.** When St. Cloud threatened a civil war with a second false Infanta, "he flew over the city in a blinding light, destroyed the Company’s armada in the harbor, and burned concentric rings in the ground miles in diameter." [Zanzibar](/people/zanzibar/):redacted[, Stonecypher]{label="Who else saw it" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} and Revan saw it. <small>(Oral Histories: Temporal Holdings, 2019-11-22)</small> Obus revealed himself in the Winking Depths arc, right after [Blackstaff](/people/khelben-arunsun/) went down the hole into [Undermountain](/places/undermountain/). <small>(Oral Histories: The Inevitables, 2026-06-20)</small>
 
 ## The Battle of the River Lis
 
@@ -119,9 +119,9 @@ Obi was dead by the final battle, and came to it only as one of the dead the Rav
 
 ## At the Egg
 
-**White — Song of Ao** (the other variant: **Aos Voice**): "Cast Bless at a 3rd level without concentration with a duration of 1 round."
+:redacted[**White — Song of Ao** (the other variant: **Aos Voice**): "Cast Bless at a 3rd level without concentration with a duration of 1 round."]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Everything in its Right Place:** "Cast Scatter as a reaction."
+:redacted[**Black — Everything in its Right Place:** "Cast Scatter as a reaction."]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 

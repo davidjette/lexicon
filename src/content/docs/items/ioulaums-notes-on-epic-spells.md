@@ -44,7 +44,7 @@ campaigns:
 
 *Also known as:* Notes on Epic Spells
 
-Ioulaum's Notes on Epic Spells is a document from [the Time of Troubles](/history/arc-vi-time-of-troubles/) that lists epic spells by tier, with the book and page where each can be found, and marks with a star the ones "necessary for enclavement". It closes with an Orcish symbol, *avatara*, and an order to bring anything bearing it to [Zeal](/places/zeal/). It could be found in [the Chronicle](/items/the-chronicle/), and the party missed it there when they fled with Lex. Dave gave it to the players in October 2021, and in March 2022 posted a second version from which Move Planet had been removed. **Move Planet** is the spell [Karametra](/people/karametra/) cast to put the moon in the path of the Egg.
+Ioulaum's Notes on Epic Spells is a document from [the Time of Troubles](/history/arc-vi-time-of-troubles/) that lists epic spells by tier, with the book and page where each can be found, and marks with a star the ones "necessary for enclavement". It closes with an Orcish symbol, *avatara*, and an order to bring anything bearing it to [Zeal](/places/zeal/). It could be found in [the Chronicle](/items/the-chronicle/), and the party missed it there when they fled with Lex. Dave gave it to the players in October 2021, and in March 2022 posted a second version from which Move Planet had been removed. **Move Planet** is the spell [Karametra](/people/karametra/) cast to put the moon:redacted[ in the path of the Egg]{label="Where the moon was put" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 ## In the Chronicle
 
@@ -56,7 +56,7 @@ In July 2021 Dave asked the players about it:
 
 <small>— Dave. Oral Histories: Temporal Holdings, 2021-07-31</small>
 
-Revan's player LaMont did not remember it. Dave: "Hmm, well it seems that's something you all missed since you decided to flee with Lex instead of facing down the Sages". <small>(Oral Histories: Temporal Holdings, 2021-07-31)</small> The same day, asked whether the party had "discovered anything about “epic spells” yet", Stonecypher's player Nico answered "No epic spells", and Dave, going through his notes, found "there was a big clue/item to raid that you guys didn't get cause you bailed". <small>(Oral Histories: The Inevitables, 2021-07-31)</small> See [the Anachron](/items/the-anachron/) and [the Lexicon](/items/the-lexicon/).
+Revan's player LaMont did not remember it. Dave: "Hmm, well it seems that's something you all missed since you decided to flee with Lex instead of facing down the Sages". <small>(Oral Histories: Temporal Holdings, 2021-07-31)</small> The same day, asked whether the party had "discovered anything about “epic spells” yet", :redacted[Stonecypher's player ]{label="Whose player Nico was" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}Nico answered "No epic spells", and Dave, going through his notes, found "there was a big clue/item to raid that you guys didn't get cause you bailed". <small>(Oral Histories: The Inevitables, 2021-07-31)</small> See [the Anachron](/items/the-anachron/) and [the Lexicon](/items/the-lexicon/).
 
 ## The first version
 
@@ -85,7 +85,7 @@ At that session the party interrupted a Netherese ritual and took one of the sta
 
 ## Move Planet and the Charm of Making
 
-Karametra had the dragons build a platinum temple as the component for a casting of Move Planet, to push the moon into the Egg's path, and the party defended the temple while she cast it. See [Karametra](/people/karametra/) and [Dragon Mountain](/places/dragon-mountain/). Kara learned the Charm of Making in Avalon to free Merlin from his oak. <small>([Kara](/people/kara/).)</small> The black action on Karametra's Ally Card is "Charm of Making: Cast the Wish spell."
+Karametra had the dragons build a platinum temple as the component for a casting of Move Planet, to push the moon:redacted[ into the Egg's path]{label="Where the moon was pushed" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, and the party defended the temple while she cast it. See [Karametra](/people/karametra/) and [Dragon Mountain](/places/dragon-mountain/). Kara learned the Charm of Making in Avalon to free Merlin from his oak. <small>([Kara](/people/kara/).)</small> The black action on Karametra's Ally Card is "Charm of Making: Cast the Wish spell."
 
 ## The document
 

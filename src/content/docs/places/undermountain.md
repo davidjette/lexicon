@@ -158,7 +158,7 @@ The party crossed Level 3 on [the Road to Skullport](/history/the-road-to-skullp
 
 Five hundred years before Dead Man's Hand, male Drow rebels had taken Undermountain and the Winking Depths. [Khelben Arunsun](/people/khelben-arunsun/), the Blackstaff, went into Undermountain and was held there by the Drow. In the time of that quest, one of the three epochs from which the party attacked [the Egg](/places/the-egg/), the Egg lay far below Waterdeep, reached past countless mindflayers and those Drow. <small>(See [the Ally Cards](/lore/the-ally-cards/).)</small>
 
-The Blackstaff went down just before Obus revealed himself in the Winking Depths, and following his trail took the party straight to the 23rd level, where there was access to the Egg. Halaster's personal sanctum was in close proximity to the Egg; the party went through it at the end of that quest, in a rush, and Halaster was not there. <small>(Dave, Oral Histories: The Inevitables, 2026-06-20)</small>
+The Blackstaff went down just before Obus revealed himself in the Winking Depths, and following his trail took the party straight to the 23rd level:redacted[, where there was access to the Egg]{label="What the 23rd level gave access to" reason="Obliviated: the way below Undermountain" source="sources/dave/2026-12-08-the-forgetting-line.md"}. Halaster's personal sanctum was :redacted[in close proximity to the Egg]{label="Where Halaster's sanctum lay" reason="Obliviated: the way below Undermountain" source="sources/dave/2026-12-08-the-forgetting-line.md"}; the party went through it at the end of that quest, in a rush, and Halaster was not there. <small>(Dave, Oral Histories: The Inevitables, 2026-06-20)</small>
 
 ## Places of Interest
 

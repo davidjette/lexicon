@@ -55,7 +55,7 @@ The solved Penteract is the root of many occult traditions, of divine mathematic
 
 ## How St. Cloud got it anyway
 
-St. Cloud convinced **Revan's father** to betray the secret in exchange for safety from the Leviathan.
+St. Cloud convinced **Revan's father** to betray the secret :redacted[in exchange for safety from the Leviathan]{label="What St. Cloud offered" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 The Company memo that set that in motion survives, dated 28th Midyear 1461 DR:
 
@@ -71,13 +71,13 @@ Revan's clan had guarded one of the Infernal Machines in [Sigil](/places/sigil/)
 
 ## The assault
 
-In Arc IV, [Revan](/people/revan-darkcember/), [Roland](/people/roland-deschain/), Stonecypher, [Drefan](/people/drefan/) and Stoth "approach the House of Nimbus, ready for an assault on those inside. (Full battle)." <small>(Arc IV, The Infernal Machines, Part V. Revan is assaulting his own house.)</small>
+In Arc IV, [Revan](/people/revan-darkcember/), [Roland](/people/roland-deschain/), :redacted[Stonecypher,]{label="One of the assault party" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} [Drefan](/people/drefan/) and Stoth "approach the House of Nimbus, ready for an assault on those inside. (Full battle)." <small>(Arc IV, The Infernal Machines, Part V. Revan is assaulting his own house.)</small>
 
 Before the Arc IV finale LaMont, who played Revan, asked the table for help "ridding St clouds presence from the House of Nimbus’s fortress", and Dave proposed opening the next session "with an encounter to free the House of Nimbus". <small>(Oral Histories: Temporal Holdings, 2019-10-21, 2019-10-24)</small> At the session of 2019-11-09 the party freed the House. Among the moments Dave listed from it: "no alarm being set off at nimbus". <small>(Oral Histories: Temporal Holdings, 2019-11-10)</small> **[XIII](/people/xiii/)** was "the warforged that gave you the code" at Nimbus, the code "that let you beat Dox PRime in like two rounds". <small>(Dave. Sic. Oral Histories: Temporal Holdings, 2020-01-19)</small>
 
 ## The clan
 
-[Sable, the Immortal Cyclone](/people/sable-the-cyclone/), "of the Nimbus Clan," is Revan's sister. **Nimbus Form** is the name of her white Ally Action.
+[Sable, the Immortal Cyclone](/people/sable-the-cyclone/), "of the Nimbus Clan," is Revan's sister. :redacted[**Nimbus Form** is the name of her white Ally Action.]{label="Sable's part in the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Nimbus Corp
 

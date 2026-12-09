@@ -45,7 +45,7 @@ campaigns:
 
 *Also known as:* Lord Krapsmere · Crapshmer · Crapsmere
 
-**Lord Krapsmere** is the commander of the Purple Dragons, the army of King Glenn Danzig of Cormyr, in the Age of the Infanta. In the Dales War, twenty years before that age, he slew the Witch Queen of Cormanthor. On the night of [the Suzail Coup](/history/the-suzail-coup/) he believed the party, and he was sent against the campus of [the War Wizards](/organizations/war-wizards/) with orders to kill every War Wizard there. At the end of the Infanta Crisis he led columns of Purple Dragons into [the Egg](/places/the-egg/).
+**Lord Krapsmere** is the commander of the Purple Dragons, the army of King Glenn Danzig of Cormyr, in the Age of the Infanta. In the Dales War, twenty years before that age, he slew the Witch Queen of Cormanthor. On the night of [the Suzail Coup](/history/the-suzail-coup/) he believed the party, and he was sent against the campus of [the War Wizards](/organizations/war-wizards/) with orders to kill every War Wizard there. At the end of the Infanta Crisis he led columns of Purple Dragons :redacted[into [the Egg](/places/the-egg/)]{label="Where Krapsmere led the Purple Dragons" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 ## The Dales War
 

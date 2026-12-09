@@ -74,13 +74,13 @@ campaigns:
 
 ## Despondos and Deadfall Peak
 
-In the last loop, [Brightmantle](/people/brightmantle/) "collapsed the city and sent the mammon machine into the desert, it trapped the Queens and Grey Sage in Despondos for centuries". <small>(Dave. Oral Histories: The Inevitables, 2022-07-03)</small> When the Lady of Pain escapes [Despondos](/places/despondos/) she emerges at **Deadfall Peak**, the peak of Sigil and a nexus corresponding to [Dis](/places/dis/), while the Raven Queen stays behind to rule Dis. <small>(Dave, sources/dave/2026-09-14-temple-holdings-batch2-questions.md)</small>
+In the last loop, [Brightmantle](/people/brightmantle/) "collapsed the city:redacted[ and sent the mammon machine into the desert]{label="What else Brightmantle did" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, it trapped the Queens and Grey Sage in Despondos for centuries". <small>(Dave. Oral Histories: The Inevitables, 2022-07-03)</small> When the Lady of Pain escapes [Despondos](/places/despondos/) she emerges at **Deadfall Peak**, the peak of Sigil and a nexus corresponding to [Dis](/places/dis/), while the Raven Queen stays behind to rule Dis. <small>(Dave, sources/dave/2026-09-14-temple-holdings-batch2-questions.md)</small>
 
 ## How the party encountered her
 
 She appears the moment Marcus enters Sigil — which Marcus demanded the party arrange — and identifies St. Cloud for what he is:
 
-> Alphalpha Beginnigin and Wainwright St. Cloud are one in the same, surely you know that. He destroyed me and let Asmodeus take the land of the dead. He's doing the same thing here. Those demons tearing the city apart will bring the Demogorgon here to rule in your stead. Then one of them, or one of the mortal gods on earth will find the egg and bring us to the end.\
+> Alphalpha Beginnigin and Wainwright St. Cloud are one in the same, surely you know that. He destroyed me and let Asmodeus take the land of the dead. He's doing the same thing here. Those demons tearing the city apart will bring the Demogorgon here to rule in your stead. Then one of them, or one of the mortal gods on earth:redacted[ will find the egg and bring us to the end]{label="What she foresaw" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.\
 > \
 > Do not destroy these fools. It's their destiny to destroy the Traveler. That's why we failed. We were never meant to be.\
 > \
@@ -104,9 +104,9 @@ The Saharel sisters were at [the Egg](/places/the-egg/) twice: once as Marcus an
 
 Dave's working list of ally cards gave hers as "Aurora Saharel, Lady of Pain", separate from the card "Astra & Aurora Saharel". <small>(Oral Histories: The Inevitables, 2023-10-07)</small>
 
-**White — Sigilese Law:** "Cast Power Word Pain."
+:redacted[**White — Sigilese Law:** "Cast Power Word Pain."]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Lord of Despondos:** "Cast Maze without concentration."
+:redacted[**Black — Lord of Despondos:** "Cast Maze without concentration."]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 <small>Her card type is **Legendary Land Creature — Infanta**. She is one of three cards typed as a Land: the others are the [Lords of Waterdeep](/organizations/lords-of-waterdeep/) and [Nimue](/organizations/nimue-and-the-elves-of-avalon/). In each case the character and the place are the same thing.</small>
 

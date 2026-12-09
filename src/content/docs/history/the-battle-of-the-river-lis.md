@@ -60,7 +60,7 @@ campaigns:
 
 *Also known as:* the Battle of Elmwood · the Battle of River Lis
 
-The **Battle of the River Lis** was a mass battle fought on the River Lis, on the eastern border of [Cormanthor](/places/myth-drannor/), between the army of the Infanta **[Mora](/people/mora/)**, called the **Moradinate**, and an allied host of Cormyr, [Punis](/places/punis/) and the elves. Mora's dwarves and orcs had devastated every kingdom to the east and sacked Mulmaster, and the river was the last chokepoint before their dreadnoughts entered the West. The allies mustered at Elmwood. [Revan Darkcember](/people/revan-darkcember/), [Zanzibar](/people/zanzibar/), [Stonecypher](/people/stonecypher/) and [Roland Deschain](/people/roland-deschain/) fought as commissioned officers of [the Purple Dragons](/organizations/the-purple-dragons/), and Roland commanded a war machine called **The 24-Hour News**. The party "stopped the cities". After the battle Zanzibar married Princess Roseanne of Cormyr and left the party, and the chronicle turned to [Arc V — Starfall](/history/arc-v-starfall/).
+The **Battle of the River Lis** was a mass battle fought on the River Lis, on the eastern border of [Cormanthor](/places/myth-drannor/), between the army of the Infanta **[Mora](/people/mora/)**, called the **Moradinate**, and an allied host of Cormyr, [Punis](/places/punis/) and the elves. Mora's dwarves and orcs had devastated every kingdom to the east and sacked Mulmaster, and the river was the last chokepoint before their dreadnoughts entered the West. The allies mustered at Elmwood. [Revan Darkcember](/people/revan-darkcember/), [Zanzibar](/people/zanzibar/), :redacted[[Stonecypher](/people/stonecypher/)]{label="A fourth officer" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} and [Roland Deschain](/people/roland-deschain/) fought as commissioned officers of [the Purple Dragons](/organizations/the-purple-dragons/), and Roland commanded a war machine called **The 24-Hour News**. The party "stopped the cities". After the battle Zanzibar married Princess Roseanne of Cormyr and left the party, and the chronicle turned to [Arc V — Starfall](/history/arc-v-starfall/).
 
 ## Mora's march
 
@@ -92,7 +92,7 @@ Divine power at the Lis depended on distance. Zanzibar's paladin magic depended 
 
 ## Raising the host
 
-Revan, Zanzibar and Stonecypher were "enlisted and compelled to fight", and were told the major fighting was "a few weeks away", with "Enough time to get the angels and cormyrian forced to Lis, and local allies or those with flight". <small>(Sic. Oral Histories: Battle of River Lis, 2019-10-21)</small> Dave on the alliance the party brought to the river:
+Revan, Zanzibar :redacted[and Stonecypher]{label="A third recruit" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} were "enlisted and compelled to fight", and were told the major fighting was "a few weeks away", with "Enough time to get the angels and cormyrian forced to Lis, and local allies or those with flight". <small>(Sic. Oral Histories: Battle of River Lis, 2019-10-21)</small> Dave on the alliance the party brought to the river:
 
 > You have a really impressive force to start with, it’s true. You guys worked hard to line up entire kingdoms behind you and made choices to expand your allies instead of fighting more enemies, so you have most of humanity and elven kind behind you, the dwarves and orcs have lined up behind Mora
 
@@ -156,7 +156,7 @@ Dave's word on the result, that evening: "you stopped the cities". <small>(Oral 
 
 [Arc V](/history/arc-v-starfall/) opens "on the aftermath of the battle with a flying child adorned in luxurious black and silver robes, appearing over the battlefield about 500 feet away from your boat above the clouds". <small>(Oral Histories: Temporal Holdings, 2019-12-22)</small>
 
-After the Battle of the River Lis, Zanzibar married Princess Roseanne of Cormyr, and after the wedding he was crowned king of Cormyr. <small>(Dave, sources/dave/2026-09-14-zanzibar-punis-and-roseanne.md)</small> He did not go with the party into the deep past: "he left after the River Lis and you guys went off with Zeb!" <small>(Oral Histories: The Inevitables, 2025-11-09)</small>
+After the Battle of the River Lis, Zanzibar married Princess Roseanne of Cormyr, and after the wedding he was crowned king of Cormyr. <small>(Dave, sources/dave/2026-09-14-zanzibar-punis-and-roseanne.md)</small> He did not go with the party:redacted[ into the deep past]{label="Where the party went" reason="Obliviated: St. Cloud's flight into the past" source="sources/dave/2026-12-08-the-forgetting-line.md"}: "he left after the River Lis and you guys went off with Zeb!" <small>(Oral Histories: The Inevitables, 2025-11-09)</small>
 
 ## In Elven lore
 

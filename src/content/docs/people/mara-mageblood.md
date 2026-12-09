@@ -72,7 +72,7 @@ Mara's method was comparison. She held that the standard account of the age of t
 
 Her journal draws on Glacius' *History of the Moonshae Kingdom* and the ancient drama *Calix, Betrayer*. She visited Calix's tomb on the minor Waines, "empty now, as everyone knows", went deep into the crypt, overturned the sarcophagus, and found something etched into the underside of the coffin lid. <small>(Oral Histories: Temporal Holdings, 2020-09-26)</small>
 
-The Orcish tome she read to prove it cost her an eye and then her mind's balance. Off its last page she read: *"a buried throne for a living god, for even he fears the Leviathan."*
+The Orcish tome she read to prove it cost her an eye and then her mind's balance. Off its last page she read: *"a buried throne for a living god:redacted[, for even he fears the Leviathan]{label="The rest of the line" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}."*
 
 The tome speaks of a city in the Moonshae, the capital of the world, with a crest of a diamond and a crescent moon. Its first line reads: "Noon, on the Fifth Day of Leaffall, in the Forty-Ninth Year of the Age of the Infantas". <small>(Oral Histories: Temporal Holdings, 2020-09-26)</small>
 

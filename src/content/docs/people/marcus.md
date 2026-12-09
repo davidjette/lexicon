@@ -108,7 +108,7 @@ Marcus's own account of how the two of them came to hold Sigil, spoken through t
 
 <small>— Marcus, Arc IV, [The Infernal Machines](/history/arc-iv-the-infernal-machines/), Part V. The sage is [Wainwright St. Cloud](/people/wainwright-st-cloud/).</small>
 
-In the last loop, when Brightmantle collapsed the city and sent the Mammon Machine into the desert, "it trapped the Queens and Grey Sage in Despondos for centuries". <small>(Oral Histories: The Inevitables, 2022-07-03)</small> Dave's working list of ally cards for the final battle names "Marcus, Infanta of Death", "Aurora Saharel, Lady of Pain" and "Astra & Aurora Saharel" as separate cards. <small>(Oral Histories: The Inevitables, 2023-10-07)</small>
+In the last loop, when Brightmantle collapsed the city:redacted[ and sent the Mammon Machine into the desert]{label="What else Brightmantle sent away" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, "it trapped the Queens and Grey Sage in Despondos for centuries". <small>(Oral Histories: The Inevitables, 2022-07-03)</small> Dave's working list of ally cards for the final battle names "Marcus, Infanta of Death", "Aurora Saharel, Lady of Pain" and "Astra & Aurora Saharel" as separate cards. <small>(Oral Histories: The Inevitables, 2023-10-07)</small>
 
 ## Appearance
 
@@ -128,7 +128,7 @@ The enslaved children freed there, who became [Drefan's Kids](/organizations/dre
 
 ## Warning the party
 
-During the Arcaneum campaign [Stonecypher](/people/stonecypher/) prayed to Marcus, who told her that [Una](/people/una/) might have harmed some children in [Motherstone](/places/motherstone/) and was showing signs of extreme mental distress. Dave: "he did you a solid and gave you the heads up". <small>(Oral Histories: Temporal Holdings, 2019-02-19)</small>
+During the Arcaneum campaign :redacted[[Stonecypher](/people/stonecypher/)]{label="Who prayed to Marcus" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} prayed to Marcus, who told her that [Una](/people/una/) might have harmed some children in [Motherstone](/places/motherstone/) and was showing signs of extreme mental distress. Dave: "he did you a solid and gave you the heads up". <small>(Oral Histories: Temporal Holdings, 2019-02-19)</small>
 
 ## In the vault at Waterdeep
 
@@ -150,7 +150,7 @@ The party can bring her into Sigil through the portals in the living area. The r
 
 The Lady of Pain appears the moment Marcus enters the city:
 
-> Alphalpha Beginnigin and Wainwright St. Cloud are one in the same, surely you know that. He destroyed me and let Asmodeus take the land of the dead. He's doing the same thing here. Those demons tearing the city apart will bring the Demogorgon here to rule in your stead. Then one of them, or one of the mortal gods on earth will find the egg and bring us to the end.\
+> Alphalpha Beginnigin and Wainwright St. Cloud are one in the same, surely you know that. He destroyed me and let Asmodeus take the land of the dead. He's doing the same thing here. Those demons tearing the city apart will bring the Demogorgon here to rule in your stead. :redacted[Then one of them, or one of the mortal gods on earth will find the egg and bring us to the end.]{label="The Lady of Pain's warning" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}\
 > \
 > Do not destroy these fools. It's their destiny to destroy the Traveler. That's why we failed. We were never meant to be.\
 > \
@@ -168,9 +168,9 @@ They arrive together at the last battle, after the severed head of Asmodeus. Mar
 
 The record notes that "Marcus smiles for the first time you have ever seen." The friends stepping out of the land of the Dead behind them are Obi, Jeggings, Holden Tudyx, **the Orcs who served [the Chronicle](/items/the-chronicle/)**, and a sheepish **Flex Gimble**, "barely recognizable as such, his face long since replaced by a bronze mask and his limbs replaced with six mechanical multiarticulated prosthesis." <small>(Sic on "prosthesis." End of the Infanta, notes for a final encounter.)</small>
 
-The sisters were at [the Egg](/places/the-egg/) twice. They came once as Marcus and [the Lady of Pain](/people/the-lady-of-pain/) from the present, and once as [the Saharel twins](/people/aurora-and-astra-saharel/), young women of Netheril, from Antiquity in the second loop. The party went back in time and recruited allies for the Egg; some of those allies were allies, and some enemies, in their own timeline's future.
+The sisters were at [the Egg](/places/the-egg/) twice. They came once as Marcus and [the Lady of Pain](/people/the-lady-of-pain/) from the present, and once as [the Saharel twins](/people/aurora-and-astra-saharel/), young women of Netheril, from Antiquity in the second loop. :redacted[The party went back in time and recruited allies for the Egg;]{label="Where the party recruited allies" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} some of those allies were allies, and some enemies, in their own timeline's future.
 
-After the Wish, the Fates are held to be the source of "the seeming untouchable realms of the Raven Queen and Lady of Pain, who govern the central locus of that balance in Sigil and the City of Judgment in the shadowfell". <small>(Oral Histories: The Inevitables, 2024-04-27)</small>
+:redacted[After the Wish,]{label="When the Fates became the source" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"} the Fates are held to be the source of "the seeming untouchable realms of the Raven Queen and Lady of Pain, who govern the central locus of that balance in Sigil and the City of Judgment in the shadowfell". <small>(Oral Histories: The Inevitables, 2024-04-27)</small>
 
 ---
 

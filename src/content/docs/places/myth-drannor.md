@@ -63,7 +63,7 @@ campaigns:
 
 *Also known as:* Cormanthyr, the realm · Cormanthor, the forest
 
-**Myth Drannor** is an elven city behind a mythal in the forest of **Cormanthor**, the seat of the old elven realm of **Cormanthyr**. In Antiquity its queen, [Alen Tudyx](/people/alen-tudyx/), the "Lode Star of Myth Drannor", married Peter Glans and was murdered by her brother [Valen](/people/valen/), who had betrayed the Cormanthyrians to the men of the Dale; the city withdrew into mist to fight the encroaching humans. Twenty years before the Age of the Infanta, Lord Krapsmere of Cormyr killed its Witch Queen in the Dales War. In that age the party carried the Infanta of Nature there from Suzail and left him in its keeping, its bladesingers and archers fought the Moradinate at the River Lis, and its elves went down into the Egg with the allied host. Five centuries later Princess Zythara fled there, rekindled its mythal and rose as the Witch Queen of Myth Drannor.
+**Myth Drannor** is an elven city behind a mythal in the forest of **Cormanthor**, the seat of the old elven realm of **Cormanthyr**. In Antiquity its queen, [Alen Tudyx](/people/alen-tudyx/), the "Lode Star of Myth Drannor", married Peter Glans and was murdered by her brother [Valen](/people/valen/), who had betrayed the Cormanthyrians to the men of the Dale; the city withdrew into mist to fight the encroaching humans. Twenty years before the Age of the Infanta, Lord Krapsmere of Cormyr killed its Witch Queen in the Dales War. In that age the party carried the Infanta of Nature there from Suzail and left him in its keeping, its bladesingers and archers fought the Moradinate at the River Lis:redacted[, and its elves went down into the Egg with the allied host]{label="Where its elves went in the final battle" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}. Five centuries later Princess Zythara fled there, rekindled its mythal and rose as the Witch Queen of Myth Drannor.
 
 ## Names
 
@@ -114,7 +114,7 @@ Mora's orcs invaded Cormanthor. <small>(Oral Histories: Temporal Holdings, 2019-
 
 ## The Egg
 
-At the Crack in the side of [the Egg](/places/the-egg/), the allied host went group by group into the wound. "Elves of Myth Drannor see their plant clothes whither and proceed naked into the folds of brain", beside the Purple Dragons under Lord Krapsmere, Untari's Bladesingers of Motherstone, the Watch of Waterdeep and the armies of Amn. <small>(Sic on "whither". Arc VIII, notes for a final encounter)</small> See [Arc VIII — End of the Infanta](/history/arc-viii-end-of-the-infanta/).
+At the Crack in the side of [the Egg](/places/the-egg/), the allied host went group by group into the wound. :redacted["Elves of Myth Drannor see their plant clothes whither and proceed naked into the folds of brain", beside the Purple Dragons under Lord Krapsmere, Untari's Bladesingers of Motherstone, the Watch of Waterdeep and the armies of Amn.]{label="The elves in the final battle" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"} <small>(Sic on "whither". Arc VIII, notes for a final encounter)</small> See [Arc VIII — End of the Infanta](/history/arc-viii-end-of-the-infanta/).
 
 ## The Witch Queen of Myth Drannor
 

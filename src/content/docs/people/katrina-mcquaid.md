@@ -97,7 +97,7 @@ Katrina chose to recover the Demoncore over saving those people. She was a horiz
 
 Jim's memories were changed with a potion of modify memory after he last saw Katrina and Horgus, and any knowledge he gained of the Demoncore would probably be erased by OSR3G. <small>(Oral Histories: The Inevitables, 2024-03-16)</small>
 
-Katrina and Horgus were later aboard [the SSJ Stonecypher](/items/the-ssj-stonecypher/) when a [Demoncore](/items/the-demoncore/) was detonated on the ship by accident. They resisted the power that turned the rest of the crew into zombies, and were stranded on the ship for years until the crew of the Zanzibar found them. <small>(Dave and Nico, 2026-11-20)</small>
+Katrina and Horgus were later aboard :redacted[[the SSJ Stonecypher](/items/the-ssj-stonecypher/)]{label="The ship's name" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} when a [Demoncore](/items/the-demoncore/) was detonated on the ship by accident. They resisted the power that turned the rest of the crew into zombies, and were stranded on the ship for years until the crew of the Zanzibar found them. <small>(Dave and Nico, 2026-11-20)</small>
 
 ## The finale
 

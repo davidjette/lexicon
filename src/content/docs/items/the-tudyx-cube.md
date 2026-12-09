@@ -63,7 +63,7 @@ campaigns:
 
 *Also known as:* the Tudix Cube
 
-The **Tudyx Cube** is a puzzle box of a design invented in the first age of the [Infanta](/lore/the-infanta/) by Dae, the Infanta of Puzzles, and produced in quantity by Dae's adoptive mother, Queen [Alen Tudyx](/people/alen-tudyx/) of Cormanthor. The boxes became popular in Cormanthor and took the name of her house. One of them, a silver-filigreed box that [Kara](/people/kara/) took from the quarters of [Wainwright St. Cloud](/people/wainwright-st-cloud/) aboard the [Arielle](/items/the-arielle/), carried a perfect moonstone through about 65 million years and gave the party the Perfect Dark stone that lets [the Anachron](/items/the-anachron/) travel in time. Another, probably one of the originals, was given to [Heyu](/people/heyu/) in [Dead Man's Hand](/lore/dead-mans-hand/). <small>(Dave, sources/dave/2026-10-08-tudyx-cube-spine.md)</small>
+The **Tudyx Cube** is a puzzle box of a design invented in the first age of the [Infanta](/lore/the-infanta/) by Dae, the Infanta of Puzzles, and produced in quantity by Dae's adoptive mother, Queen [Alen Tudyx](/people/alen-tudyx/) of Cormanthor. The boxes became popular in Cormanthor and took the name of her house. One of them, a silver-filigreed box that [Kara](/people/kara/) took from the quarters of [Wainwright St. Cloud](/people/wainwright-st-cloud/) aboard the [Arielle](/items/the-arielle/), carried a perfect moonstone through about 65 million years and gave the party the Perfect Dark stone:redacted[ that lets [the Anachron](/items/the-anachron/) travel in time]{label="What the stone does" reason="Obliviated: the Anachron's full power" source="sources/dave/2026-12-08-the-forgetting-line.md"}. Another, probably one of the originals, was given to [Heyu](/people/heyu/) in [Dead Man's Hand](/lore/dead-mans-hand/). <small>(Dave, sources/dave/2026-10-08-tudyx-cube-spine.md)</small>
 
 ## Description
 
@@ -73,7 +73,7 @@ What is inside a Tudyx Cube cannot be reached from the outside by any means. Its
 
 In the first age of the Infanta, Peter Glans, who is the copper dragon [Tylerjinex](/people/tylerjinex/), and his wife Alen Tudyx adopted Dae, the Infanta of Puzzles, and raised them. Alen was queen of Cormanthor and [Myth Drannor](/places/myth-drannor/) and the sister of the Archmage [Valen](/people/valen/). Peter had bought a puzzle box in his past, and he showed it to Dae. Dae then invented a box that was more difficult and more surprising. The Queen had it produced in quantity, it became a popular item in Cormanthor, and it was known as a Tudyx cube after the name of her house. <small>(Dave, sources/dave/2026-10-08-tudyx-cube-spine.md)</small>
 
-[The Penteract](/places/the-penteract/) is a grander form of the same idea. Peter Glans and Dae made it as a five-dimensional demiplane encasing the [Mammon Machine](/items/the-mammon-machine/) and the [Soul Syphon](/items/the-soul-syphon/) at the heart of [Dis](/places/dis/), to keep the Infanta from reaching them and to end the wars over the power of Death. <small>(Dave, sources/dave/2026-10-08-tudyx-cube-spine.md)</small>
+[The Penteract](/places/the-penteract/) is a grander form of the same idea. Peter Glans and Dae made it as a five-dimensional demiplane encasing :redacted[the [Mammon Machine](/items/the-mammon-machine/) and]{label="What else the Penteract encases" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} the [Soul Syphon](/items/the-soul-syphon/) at the heart of [Dis](/places/dis/), to keep the Infanta from reaching them and to end the wars over the power of Death. <small>(Dave, sources/dave/2026-10-08-tudyx-cube-spine.md)</small>
 
 At [Brightmantle](/people/brightmantle/)'s funeral Tylerjinex counted the cube among what the party had done for him: they "left me with the greatest gift I'd ever received (the Tudix Cube)". <small>(Arc VII, Leviathan I.)</small> An earlier note says he named Kara his heir "after seeing her again and remembering her and having been obsessed with the TUDIX cube." <small>(Arc VI, Time of Troubles Part VII.)</small>
 
@@ -95,7 +95,7 @@ This was the box from the Arielle, at an earlier point in its own history. The p
 
 <small>— Dave. (Oral Histories: The Inevitables, 2021-12-03)</small>
 
-The Anachron needs a Perfect Dark moonstone to travel in time, and this was the stone that powered it. <small>(Oral Histories: The Inevitables, 2021-12-03; Dave, sources/dave/2026-09-14-dead-mans-hand-breakout.md)</small> See [moonstone](/lore/moonstone/).
+:redacted[The Anachron needs a Perfect Dark moonstone to travel in time, and this was the stone that powered it.]{label="What the stone was for" reason="Obliviated: the Anachron's full power" source="sources/dave/2026-12-08-the-forgetting-line.md"} <small>(Oral Histories: The Inevitables, 2021-12-03; Dave, sources/dave/2026-09-14-dead-mans-hand-breakout.md)</small> See [moonstone](/lore/moonstone/).
 
 ## Heyu's cube
 

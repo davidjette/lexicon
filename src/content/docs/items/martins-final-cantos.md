@@ -50,7 +50,7 @@ Among the art Dave shared for the pilgrimage in December 2023 was a portrait of 
 
 On 2024-04-19, in [the Time Tombs](/places/the-time-tombs/), verse was read aloud that began "The poet and the dreamer are distinct" and closed with "I was lost, but saved." and "I am a translator." <small>(Oral Histories: The Inevitables, 2024-04-19)</small> The full text of *Martin's Final Cantos* followed the next day. <small>(Oral Histories: The Inevitables, 2024-04-20)</small>
 
-A week later Dave ruled that the true nature and existence of Cthulhu and the origins of the eldritch machines, the Anachron and the Lexicon among them, were erased from memory, and are now cursed information "which only madmen and poets ever understand". <small>(Oral Histories: The Inevitables, 2024-04-27)</small> See [the Oblivia](/lore/the-oblivia/).
+A week later Dave ruled that :redacted[the true nature and existence of Cthulhu and ]{label="What else was erased" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}the origins of the eldritch machines, the Anachron and the Lexicon among them, were erased from memory, and are now cursed information "which only madmen and poets ever understand". <small>(Oral Histories: The Inevitables, 2024-04-27)</small> See [the Oblivia](/lore/the-oblivia/).
 
 ## Content
 

@@ -60,7 +60,7 @@ campaigns:
 
 *Also known as:* the von Lamps · Moth von Lamp <small>(JL's spelling)</small>
 
-**The Von Lampes** were a noble family of [Waterdeep](/places/waterdeep/), the owners of [Tiffany House](/places/tiffany-house/), bound by a pact with [Asmodeus](/people/asmodeus/). In the Age of the Infanta they worked with and against [Wainwright St. Cloud](/people/wainwright-st-cloud/) over the Infanta he held in Waterdeep, promising Asmodeus 999 souls and the Infanta, and fled the city after the attack on the boy emperor's parade. They went after the [Amulet of Kai Ryssdall](/items/the-amulet-of-kai-ryssdall/), the largest emerald in the world and a gem big enough to cast *Greater Gate*, and at its auction [Stonecypher](/people/stonecypher/) used the Vault Wand to void them. [Revan Darkcember](/people/revan-darkcember/) inherited Tiffany House and its old debt to Asmodeus after them. The Von Lampes were on the Lost Train at the end of the Infanta.
+**The Von Lampes** were a noble family of [Waterdeep](/places/waterdeep/), the owners of [Tiffany House](/places/tiffany-house/), bound by a pact with [Asmodeus](/people/asmodeus/). In the Age of the Infanta they worked with and against [Wainwright St. Cloud](/people/wainwright-st-cloud/) over the Infanta he held in Waterdeep, promising Asmodeus 999 souls and the Infanta, and fled the city after the attack on the boy emperor's parade. They went after the [Amulet of Kai Ryssdall](/items/the-amulet-of-kai-ryssdall/), the largest emerald in the world and a gem big enough to cast *Greater Gate*, and at its auction :redacted[[Stonecypher](/people/stonecypher/)]{label="Who used the wand" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} used the Vault Wand to void them. [Revan Darkcember](/people/revan-darkcember/) inherited Tiffany House and its old debt to Asmodeus after them. :redacted[The Von Lampes were on the Lost Train at the end of the Infanta.]{label="Where the Von Lampes ended" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## The family
 
@@ -106,7 +106,7 @@ The party went to the auction of the Amulet of Kai Ryssdall because St. Cloud wa
 
 While [Zebediah](/people/zebediah/) went through the vault below, the Von Lampes met their end upstairs:
 
-> In the auction above, Stonecypher used the Vault Wand from the train episode to create a temporary space in the bathroom, waited for the Von Lampes to enter, and then closed the space, voiding them.  They later end up on the train in the finale scene.
+> In the auction above, :redacted[Stonecypher]{label="Who used the wand" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} used the Vault Wand from the train episode to create a temporary space in the bathroom, waited for the Von Lampes to enter, and then closed the space, voiding them.  :redacted[They later end up on the train in the finale scene.]{label="Where the Von Lampes ended" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 <small>(Dave, sources/dave/2026-09-14-temple-holdings-rulings-c1-c10.md)</small>
 
@@ -116,7 +116,7 @@ At the table it was a laxative ambush. Dave: "Looking back I’m marveling that 
 
 ## The hotel room
 
-The party's next session opened with downtime "including investigations into the Von Lampes, Una and Carlysle St Clouds heart". <small>(Sic. Oral Histories: Temporal Holdings, 2019-05-02)</small> The Von Lampes had stayed in the penthouse of the Black Diamond, "an upscale lodging in the center of the city of Zenthil Keep". Their room had been stripped of valuables with care, and their bags held the hotel's own belongings, "they were stealing them, presumable because they are broke". <small>(Sic. Arc III Part XII.)</small>
+The party's next session opened with downtime "including investigations into the Von Lampes, Una:redacted[ and Carlysle St Clouds heart]{label="A third subject of the investigations" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}". <small>(Sic. Oral Histories: Temporal Holdings, 2019-05-02)</small> The Von Lampes had stayed in the penthouse of the Black Diamond, "an upscale lodging in the center of the city of Zenthil Keep". Their room had been stripped of valuables with care, and their bags held the hotel's own belongings, "they were stealing them, presumable because they are broke". <small>(Sic. Arc III Part XII.)</small>
 
 Illusion magic hid a door to the next room, which they had also rented. Inside was "a ritual room with black velvet, satanic symbols and statues, a large pentacle in the center of the room, a Supreme Scroll of Gate (Shadowfell), and an amulet-sized pedestal. The scroll calls for a 15,000g worth emerald, sapphire or ruby and a child sacrifice." In a wooden cage lay an unconscious young child who, if healed, said his sister had been turned into a devil. A minor devil appeared and attacked. <small>(Arc III Part XII.)</small>
 
@@ -132,11 +132,11 @@ Dave, on the Vault Wand:
 > …\
 > they are not in hell\
 > they clipped through the environment\
-> my guess is they're at the end of time, where you saw June and she made you god of time, for this go round
+> :redacted[my guess is they're at the end of time, where you saw June and she made you god of time, for this go round]{label="Where the Von Lampes went" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 <small>— Sic on "in stead" and "of your tail". (Oral Histories: The Inevitables, 2021-12-03)</small>
 
-The Vault Wand's non-room also swallowed a train. At Baldur's Gate Stonecypher used the wand on the railway gate, and the out-of-control steam engine careened into the void. That train is the Lost Train of the finale. <small>(Dave, sources/dave/2026-09-14-ages-rulings-a1-a30.md)</small> In the heart of the Egg a player finds themself in a luxurious car of it: "In a seat nearby, you see Moth and Tanning Von Lampe, they ignore you. They are sitting with two other people reading from a book as a group with some papers spread around the small table." <small>(Arc VIII, End of the Infanta, notes for a final encounter.)</small> Dave, in 2025: "They were on the train at the end". <small>(Oral Histories: The Inevitables, 2025-10-25)</small> See [Arc VIII: End of the Infanta](/history/arc-viii-end-of-the-infanta/).
+The Vault Wand's non-room also swallowed a train. At Baldur's Gate :redacted[Stonecypher]{label="Who used the wand" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} used the wand on the railway gate, and the out-of-control steam engine careened into the void. :redacted[That train is the Lost Train of the finale.]{label="What became of the train" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} <small>(Dave, sources/dave/2026-09-14-ages-rulings-a1-a30.md)</small> :redacted[In the heart of the Egg a player finds themself in a luxurious car of it: "In a seat nearby, you see Moth and Tanning Von Lampe, they ignore you. They are sitting with two other people reading from a book as a group with some papers spread around the small table." <small>(Arc VIII, End of the Infanta, notes for a final encounter.)</small> Dave, in 2025: "They were on the train at the end". <small>(Oral Histories: The Inevitables, 2025-10-25)</small>]{label="Where the Von Lampes ended" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} See [Arc VIII: End of the Infanta](/history/arc-viii-end-of-the-infanta/).
 
 ## Tiffany House after them
 
@@ -153,4 +153,4 @@ Dave on how the house passed to Revan:
 
 Revan's line is saddled with that debt forever. In the age of [Dead Man's Hand](/lore/dead-mans-hand/) it is carried by [Darius Klaxon](/people/darius-klaxon/). <small>(Dave, 2026-09-14)</small> Darius wanted to take the RUIN card to disinherit himself and so free himself of it; [Nicollo](/people/nicollo/), called Mach, talked him out of it, and had Darius taken it the house would have fallen to [Maverick](/people/maverick/). <small>(Dave, sources/dave/2026-09-14-inevitables-rulings-authority-factol-tiffany.md)</small> When Zanzibar was crowned King of Punis he gave Revan his hold, and Marsember became Darkcember. <small>(Dave, sources/dave/2026-09-14-temple-holdings-c30-coronation.md)</small>
 
-**Related:** [Tiffany House](/places/tiffany-house/) · [Asmodeus](/people/asmodeus/) · [Waterdeep](/places/waterdeep/) · [Stonecypher](/people/stonecypher/) · [Revan Darkcember](/people/revan-darkcember/) · [Griddy Champagne](/people/griddy-champagne/) · [Zebediah](/people/zebediah/)
+**Related:** [Tiffany House](/places/tiffany-house/) · [Asmodeus](/people/asmodeus/) · [Waterdeep](/places/waterdeep/) · :redacted[[Stonecypher](/people/stonecypher/) ·]{label="A related article" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} [Revan Darkcember](/people/revan-darkcember/) · [Griddy Champagne](/people/griddy-champagne/) · [Zebediah](/people/zebediah/)

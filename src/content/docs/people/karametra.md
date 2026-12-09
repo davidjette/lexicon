@@ -59,15 +59,15 @@ campaigns:
   - ages-of-the-infanta
 ---
 
-> We knew the moment we saw (the Egg) that sometime in the future I would break my promise and call him here. So she left me, to try and move the Moon.
+> We knew the moment we saw :redacted[(the Egg) that sometime in the future I would break my promise and call him here]{label="What she knew" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. So she left me, to try and move the Moon.
 
 <small>— the Traveler, on her Ally Card.</small>
 
-**Human sorcerer · An alternate loop of [Kara](/people/kara/) · Ally at the Egg · Fate not recorded**
+**Human sorcerer · An alternate loop of [Kara](/people/kara/):redacted[ · Ally at the Egg]{label="Her part in the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} · Fate not recorded**
 
 *Also known as:* Karametra · Kay · Ur-Kara · the abolethi courtesan
 
-Kara(metra) is a human sorcerer and [Kara](/people/kara/) from another loop of time. In her own loop she was in league with [Wainwright St. Cloud](/people/wainwright-st-cloud/) and came back in time with him; there they had a change of heart, and she married him and he gave up his quest. When she saw the Egg coming, the true **Evening Star**, she left him. She petitioned **Tiamat**, seduced **Bahamut**, and had the dragons build a platinum temple as a spell component to cast **Move Planet** and push the moon into the path of Cthulhu's egg. The party came back to the deep past to help her, and held the temple against a tarrasque, dragons and Tiamat herself while she cast it. St. Cloud imprisoned [Obi](/people/obi/) in an observatory atop Mount Waterdeep to chart the sky and find the date of that crossing, in order to prevent her from making the casting. She appears as an ally at [the Egg](/places/the-egg/).
+Kara(metra) is a human sorcerer and [Kara](/people/kara/) from another loop of time. In her own loop she was in league with [Wainwright St. Cloud](/people/wainwright-st-cloud/):redacted[ and came back in time with him; there]{label="Where they had a change of heart" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} they had a change of heart, and she married him and he gave up his quest. She left him:redacted[ when she saw the Egg coming, the true **Evening Star**]{label="Why she left him" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. She petitioned **Tiamat**, seduced **Bahamut**, and had the dragons build a platinum temple as a spell component to cast **Move Planet**:redacted[ and push the moon into the path of Cthulhu's egg]{label="What the casting was for" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. The party came back to the deep past to help her, and held the temple against a tarrasque, dragons and Tiamat herself while she cast it. St. Cloud imprisoned [Obi](/people/obi/) in an observatory atop Mount Waterdeep to chart the sky and find the date of that crossing, in order to prevent her from making the casting. She appears as an ally at [the Egg](/places/the-egg/).
 
 <small>Recovered from the Oblivia.</small>
 
@@ -121,6 +121,6 @@ He hid Obi in an observatory atop Mount Waterdeep and forced him to chart the sk
 Not recorded. Her card art is credited to Jenny Byrd, the only card in the set with a named artist.
 :::
 
-**Related:** [Kara](/people/kara/) · [Wainwright St. Cloud](/people/wainwright-st-cloud/) · [The Egg](/places/the-egg/) · [Chromatic Elder Dragons](/organizations/chromatic-elder-dragons/) · [Moonstone](/lore/moonstone/)
+**Related:** [Kara](/people/kara/) · [Wainwright St. Cloud](/people/wainwright-st-cloud/) · :redacted[[The Egg](/places/the-egg/) ·]{label="A related article" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} [Chromatic Elder Dragons](/organizations/chromatic-elder-dragons/) · [Moonstone](/lore/moonstone/)
 
-<small>**The Ally Cards.** Each ally in the final battle was a physical card with a repeatable **white** action and a **black** action that sacrificed them — and in fiction meant they died in spectacular fashion. Whether this ally's black action was used at the table is **not recorded**. See [The Ally Cards](/lore/the-ally-cards/) and [Arc VIII](/history/arc-viii-end-of-the-infanta/).</small>
+:redacted[<small>**The Ally Cards.** Each ally in the final battle was a physical card with a repeatable **white** action and a **black** action that sacrificed them — and in fiction meant they died in spectacular fashion. Whether this ally's black action was used at the table is **not recorded**. See [The Ally Cards](/lore/the-ally-cards/) and [Arc VIII](/history/arc-viii-end-of-the-infanta/).</small>]{label="A note on the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}

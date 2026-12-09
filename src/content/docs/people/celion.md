@@ -60,7 +60,7 @@ campaigns:
 
 <small>— Celion, on his Ally Card; the same words appear in Arc III, Parts IX–XI. Sic on "Ill" and "Youll", which are the card's own spelling.</small>
 
-**Human wizard · The Arcaneum · Lieutenant to Archmage Valen · Killed by the party, then a clone; ally at the Egg**
+**Human wizard · The Arcaneum · Lieutenant to Archmage Valen · Killed by the party, then a clone:redacted[; ally at the Egg]{label="His part in the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}**
 
 *Also known as:* Celion the Great · Celion the Broken Cocked <small>(the Heroes' Hill rhyme)</small>
 
@@ -112,13 +112,13 @@ Celion helped the party from inside the Arcaneum, in the tanks on the 10th level
 
 ## The testimony
 
-Celion states that St. Cloud gave the Anachron to the Arcaneum deliberately because he could not turn it on himself, and that the Arcaneum's own attempts to activate it had failed for years. He warns: "You have to stop them from activating the Anachron. They can useiti to break time and open a wound in the world so great that nothing will survive." <small>(Sic on "useiti.")</small>
+Celion states that St. Cloud gave the Anachron to the Arcaneum deliberately because he could not turn it on himself, and that the Arcaneum's own attempts to activate it had failed for years. He warns: "You have to stop them from activating the Anachron. They can useiti to :redacted[break time and]{label="What the Anachron could be used to do" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} open a wound in the world so great that nothing will survive." <small>(Sic on "useiti.")</small>
 
 He also supplies the reason Zanzibar was targeted: "Zanzibar sought to subvert the War Wizard's efforts to contain the Infanta, so naturally he had to die." <small>(Celion to Kara, quoted on Zanzibar's own Ally Card.)</small>
 
 ## How he became an ally
 
-Not recorded. He was Valen's lieutenant, then the party's enemy, then their informant against Valen from inside a vat — "I did everything I could to surveil and subvert him and those I suspected of collaborating with St. Cloud" — and he is on a card at the end.
+Not recorded. He was Valen's lieutenant, then the party's enemy, then their informant against Valen from inside a vat — "I did everything I could to surveil and subvert him and those I suspected of collaborating with St. Cloud":redacted[ — and he is on a card at the end]{label="How it ended" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 ## After Valen
 
@@ -130,9 +130,9 @@ Celion gave [Stonecypher](/people/stonecypher/) a ring. <small>(Oral Histories: 
 
 ## At the Egg
 
-**White — Abjure All:** "Cast Counterspell at 6th level. Use this as your reaction and skip your next Ally action."
+:redacted[**White — Abjure All:** "Cast Counterspell at 6th level. Use this as your reaction and skip your next Ally action."]{label="His Ally Card" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Pain of Regret:** "Cast Disintegrate at 9th Level."
+:redacted[**Black — Pain of Regret:** "Cast Disintegrate at 9th Level."]{label="His Ally Card" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## In the Heroes' Hill rhyme
 
@@ -149,4 +149,4 @@ Not recorded.
 
 **Related:** [Kara](/people/kara/) · [The Arcaneum](/lore/arcaneum-campaign/) · [The Anachron](/items/the-anachron/) · [The Palantir](/items/the-palantir/) · [Zanzibar](/people/zanzibar/) · [Wainwright St. Cloud](/people/wainwright-st-cloud/)
 
-<small>**The Ally Cards.** Each ally in the final battle was a physical card with a repeatable **white** action and a **black** action that sacrificed them — and in fiction meant they died in spectacular fashion. Whether this ally's black action was used at the table is **not recorded**. See [The Ally Cards](/lore/the-ally-cards/) and [Arc VIII](/history/arc-viii-end-of-the-infanta/).</small>
+:redacted[<small>**The Ally Cards.** Each ally in the final battle was a physical card with a repeatable **white** action and a **black** action that sacrificed them — and in fiction meant they died in spectacular fashion. Whether this ally's black action was used at the table is **not recorded**. See [The Ally Cards](/lore/the-ally-cards/) and [Arc VIII](/history/arc-viii-end-of-the-infanta/).</small>]{label="A note on the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}

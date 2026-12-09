@@ -47,7 +47,7 @@ campaigns:
 
 *Also known as:* Harlock
 
-**Harloch** is a walled town on the island of [Snowdown](/places/snowdown/), founded by Gregor Har and ruled by a Jarl. The party reached it at the end of [Arc I, Hope in Exile](/history/arc-i-hope-in-exile/), on the day of Har's Feast, when Commander [Carlysle St. Cloud](/people/carlysle-st-cloud/) arrived with an Imperial garrison. After the garrison marched out, the Jarl begged the party to make Harloch their home and offered them the Old Temple, and the party's company, [Temple Holdings LLC](/lore/temple-holdings-llc/), was based there. In later years the party owned half of the First Harloch Trust, and the [Bank of Harloch](/organizations/the-bank-of-harloch/) persisted well into the future, giving the Sovereign currency its nickname, "Harlochs".
+**Harloch** is a walled town on the island of [Snowdown](/places/snowdown/), founded by Gregor Har and ruled by a Jarl. The party reached it at the end of [Arc I, Hope in Exile](/history/arc-i-hope-in-exile/), on the day of Har's Feast:redacted[, when Commander [Carlysle St. Cloud](/people/carlysle-st-cloud/) arrived with an Imperial garrison]{label="Who arrived at Harloch" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. After the garrison marched out, the Jarl begged the party to make Harloch their home and offered them the Old Temple, and the party's company, [Temple Holdings LLC](/lore/temple-holdings-llc/), was based there. In later years the party owned half of the First Harloch Trust, and the [Bank of Harloch](/organizations/the-bank-of-harloch/) persisted well into the future, giving the Sovereign currency its nickname, "Harlochs".
 
 ## Founding
 
@@ -57,11 +57,11 @@ The town's patron is Gregor Har, "the founder of Harloch and patron of the city"
 
 A letter taken from an Imperial courier offered Thaddeus Shor a letter of credit for thirty thousand platinum gilders, "payable upon presentation of the deed to Leftfork Farm and all of its inhabitants to the Charter House in Harloch", and added: "We have a ship for you in Harloch." <small>(Hope in Exile, Part V.)</small>
 
-The party arrived at dusk on the day of Har's Feast. The East Gate was closed and "A huge section of the wall has recently collapsed." Carlysle St. Cloud addressed some thirty fresh troops before the Jarl's Longhouse, and Jarl Ricard Weftain made him the guest of honour, to dine in the founder's chair. At the toast St. Cloud told the hall that the Forsworn would return, "And Harloch’s walls can no longer save it", and offered the Company's credit to buy out any who would leave. Assassins then set upon the Commander and the Jarl. <small>(Hope in Exile, Part V.)</small> See [Arc I](/history/arc-i-hope-in-exile/).
+The party arrived at dusk on the day of Har's Feast. The East Gate was closed and "A huge section of the wall has recently collapsed." :redacted[Carlysle St. Cloud addressed some thirty fresh troops before the Jarl's Longhouse, and Jarl Ricard Weftain made him the guest of honour, to dine in the founder's chair. At the toast St. Cloud told the hall that the Forsworn would return, "And Harloch’s walls can no longer save it", and offered the Company's credit to buy out any who would leave. Assassins then set upon the Commander and the Jarl.]{label="What happened at the feast" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} <small>(Hope in Exile, Part V.)</small> See [Arc I](/history/arc-i-hope-in-exile/).
 
 ## Where the Hearth Is
 
-The garrison later marched out through the South Gate, leaving the town undefended. The Jarl, whom the party had already saved from St. Cloud, came to them:
+The garrison later marched out through the South Gate, leaving the town undefended. The Jarl, whom the party had already saved:redacted[ from St. Cloud]{label="From whom" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, came to them:
 
 > I implore you to make Harloch your home. Please, be our champions and protect us when you can.
 
@@ -71,7 +71,7 @@ At the close of the arc, "At Harloch, half of Temple Holdings, LLC tends to thei
 
 ## The Company's file
 
-The Sword Coast Trading Company's archive records what befell Carlysle St. Cloud there: "While investigating an earthquake in the town of Harloch, an incident occurred which led to his grievous wounding. His remains were sequestered by Special Projects." <small>(Arc IV, the SCTC Archives.)</small> See [the Sword Coast Trading Company](/organizations/sword-coast-trading-company/).
+:redacted[The Sword Coast Trading Company's archive records what befell Carlysle St. Cloud there: "While investigating an earthquake in the town of Harloch, an incident occurred which led to his grievous wounding. His remains were sequestered by Special Projects."]{label="What the Company's archive records" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} <small>(Arc IV, the SCTC Archives.)</small> See [the Sword Coast Trading Company](/organizations/sword-coast-trading-company/).
 
 ## The First Harloch Trust
 
@@ -97,4 +97,4 @@ The Bank of Harloch and its holding company, Temple Holdings, persist well into 
 
 <small>(Hope in Exile, Parts V and VI.)</small>
 
-**Related:** [Snowdown](/places/snowdown/) · [Arc I, Hope in Exile](/history/arc-i-hope-in-exile/) · [Temple Holdings LLC](/lore/temple-holdings-llc/) · [Carlysle St. Cloud](/people/carlysle-st-cloud/) · [The Lusmundii](/organizations/the-lusmundii/) · [Map of Harloch](/maps/15-harloch/)
+**Related:** [Snowdown](/places/snowdown/) · [Arc I, Hope in Exile](/history/arc-i-hope-in-exile/) · [Temple Holdings LLC](/lore/temple-holdings-llc/) · :redacted[[Carlysle St. Cloud](/people/carlysle-st-cloud/) ·]{label="A related article" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} [The Lusmundii](/organizations/the-lusmundii/) · [Map of Harloch](/maps/15-harloch/)

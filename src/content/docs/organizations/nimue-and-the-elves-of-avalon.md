@@ -57,9 +57,11 @@ Their card type is **Legendary Land Creature**.
 
 ## At the Egg
 
+:::redacted{label="The elves' part in the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 **White — Lady of the Lake: "Add 2d4 to a failed saving throw or missed attack roll this turn."**
 
 **Black — Weird Sisters: "Foresee the death of any creature w/i 120 ft. If it fails a DC 30 WIS Save, it dies at end of next round."**
+:::
 
 ## Status
 

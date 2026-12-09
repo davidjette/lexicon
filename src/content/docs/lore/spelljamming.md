@@ -95,7 +95,7 @@ The pilot of a spelljammer is "the pilot, the brain and power of the ship itself
 
 Caprica graduated first in her class at the Academy and was offered first or second Helm on almost any vessel. She chose the open helm of the Zanzibar, which was confined to Trafalmadorespace, or T-Space, because no one on its crew could operate its Major Helm. To meet it she spent two months of Jamtime aboard a scientific vessel bound for [Tralfamadore III](/places/tralfamadore-iii/). <small>(Oral Histories: The Inevitables, 2022-10-19)</small> On the crew roster she is "Lt. Caprica", First Arcanist and Spelljammer. <small>(crew roster)</small>
 
-An Orcish invocation calls on a helm in the name of [Cypher](/people/stonecypher/). It opens "Gorrukk nashok Cypher, urukk karok ghashra ug skarn", and its translation begins:
+An Orcish invocation calls on a helm in the name of Cypher. It opens "Gorrukk nashok Cypher, urukk karok ghashra ug skarn", and its translation begins:
 
 > By the eternal march of Cypher, master of time and space, I command the currents of the cosmos. Hear my words, oh helm of old, and carry us to our ordained place.
 

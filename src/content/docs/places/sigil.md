@@ -107,7 +107,7 @@ In the Time of Troubles the party crossed [Despondos](/places/despondos/), and "
 
 ## After the Oblivia
 
-When the Mammon Machine was undone at the end of the Ages, it warped the space around it, "sending Dis into the Hells and twisting the area around Sigil into a great Torus, the donut shape it has in planescape". <small>(Oral Histories: The Inevitables, 2023-12-02)</small> In the order that followed, Sigil was "remade into a torus and sealed off from airships, with the Lady of Pain reinstated to keep it a neutral zone". <small>(Oral Histories: The Inevitables, 2024-01-21)</small> See [the City of Dis](/places/dis/), [the Mammon Machine](/items/the-mammon-machine/) and [the Oblivia](/lore/the-oblivia/).
+When :redacted[the Mammon Machine was undone at the end of the Ages, it warped the space around it]{label="What remade Sigil and Dis" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, "sending Dis into the Hells and twisting the area around Sigil into a great Torus, the donut shape it has in planescape". <small>(Oral Histories: The Inevitables, 2023-12-02)</small> In the order that followed, Sigil was "remade into a torus and sealed off from airships, with the Lady of Pain reinstated to keep it a neutral zone". <small>(Oral Histories: The Inevitables, 2024-01-21)</small> See [the City of Dis](/places/dis/):redacted[, [the Mammon Machine](/items/the-mammon-machine/)]{label="A sealed record" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} and [the Oblivia](/lore/the-oblivia/).
 
 ## Five hundred years later
 

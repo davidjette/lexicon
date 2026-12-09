@@ -184,7 +184,7 @@ campaigns:
 
 *Also known as:* the ally minigame
 
-The **Ally Cards** are a set of 41 cards made in October 2023 for the final session of [Arc VIII: End of the Infanta](/history/arc-viii-end-of-the-infanta/), and the record of who stood with the party at [the Egg](/places/the-egg/). They cover **39 distinct allies** — Ella and Obi each have two variants — and each card names a person or a people, gives them two things they can do, and carries a quotation. Most of the allies pledged themselves at Brightmantle's funeral in Arc VII; others are the party's own dead, and one was made for Wainwright St. Cloud in case Kara turned him. The players drafted a hand of them, and every character gained an Ally Action each round of the final battle.
+The **Ally Cards** are a set of 41 cards made in October 2023 for the final session of [Arc VIII: End of the Infanta](/history/arc-viii-end-of-the-infanta/):redacted[, and the record of who stood with the party at [the Egg](/places/the-egg/)]{label="Where the allies stood" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}. They cover **39 distinct allies** — Ella and Obi each have two variants — and each card names a person or a people, gives them two things they can do, and carries a quotation. Most of the allies pledged themselves at Brightmantle's funeral in Arc VII; others are the party's own dead, and one was made for Wainwright St. Cloud in case Kara turned him. The players drafted a hand of them:redacted[, and every character gained an Ally Action each round of the final battle]{label="How the cards were played" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 ## The making of the cards
 
@@ -192,25 +192,25 @@ Dave built the ally minigame for the final-battle session. <small>(Oral Historie
 
 ## How they were used
 
-The players **drafted** a hand of allies. Then, for every round of the final battle, each character got an **Ally Action** in addition to their action, bonus action and move.
+The players **drafted** a hand of allies. :redacted[Then, for every round of the final battle, each character got an **Ally Action** in addition to their action, bonus action and move.]{label="How the cards were played" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 | Action | Cost | What it means in fiction |
 |---|---|---|
 | **White** | None — repeatable | The ally fights on |
 | **Black** | Sacrifices the ally; the card leaves the game permanently | **That ally dies in spectacular fashion** |
 
-Each card's black text is therefore that character's possible death scene. Wainwright St. Cloud's black action was played. **Which other black actions were played is not recorded.**
+Each card's black text is therefore that character's possible death scene. :redacted[Wainwright St. Cloud's black action was played.]{label="Which black action was played" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"} **Which other black actions were played is not recorded.**
 
-For the final battle Dave rented two 8-foot tables and put them together in his living room, with Cthulhu on a dark ocean base, ocean-print tablecloths, and tape measures for every distance. <small>(Oral Histories: The Inevitables, 2023-10-05)</small> His plan was to use the living room as the Egg, with Cthulhu in the middle, and to make miniatures for all the allies from printed pictures on little stands. <small>(Oral Histories: The Inevitables, 2023-09-12)</small>
+For the final battle Dave rented two 8-foot tables and put them together in his living room, with :redacted[Cthulhu on a dark ocean base,]{label="What stood on the table" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} ocean-print tablecloths, and tape measures for every distance. <small>(Oral Histories: The Inevitables, 2023-10-05)</small> His plan was to use the living room :redacted[as the Egg, with Cthulhu in the middle,]{label="What the living room stood for" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} and to make miniatures for all the allies from printed pictures on little stands. <small>(Oral Histories: The Inevitables, 2023-09-12)</small>
 
 ## The three epochs
 
-The allies were not all in the same place or the same century. The party had been scattered in Time at [Starfall](/history/arc-v-starfall/), and inside the Egg all Times converge, so they attacked it from three eras at once — each group driving an [Obliviator](/items/the-obliviator/) into a crack in the shell.
+The allies were not all in the same place or the same century. The party had been scattered in Time at [Starfall](/history/arc-v-starfall/):redacted[, and inside the Egg all Times converge, so they attacked it from three eras at once — each group driving an [Obliviator](/items/the-obliviator/) into a crack in the shell]{label="How the three eras met" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
-| Epoch | Where the Egg was | How they got in |
+| Epoch | :redacted[Where the Egg was]{label="Column heading" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} | How they got in |
 |---|---|---|
-| The deep past | In orbit of Toril, after the Egg struck the moon | The moon was in its path because [Karametra](/people/karametra/) moved it |
-| Antiquity | Flying above the Sea of Swords, raised by the Netherese and the Grey Sage | They stopped the Netherese merging the Egg with the [Mammon Machine](/items/the-mammon-machine/) and flew Netheril's own Obliviator into it instead |
+| The deep past | :redacted[In orbit of Toril, after the Egg struck the moon]{label="The deep-past location" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} | The moon was in its path because [Karametra](/people/karametra/) moved it |
+| Antiquity | Flying above the Sea of Swords, raised by the Netherese and the Grey Sage | :redacted[They stopped the Netherese merging the Egg with the [Mammon Machine](/items/the-mammon-machine/) and flew Netheril's own Obliviator into it instead]{label="How the Antiquity group got in" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"} |
 | The time of the quest | Far below Waterdeep | Past countless mindflayers, and the male Drow rebels who had taken [Undermountain](/places/undermountain/) and the Winking Depths |
 
 ## Where the allies came from
@@ -229,4 +229,4 @@ One card was made for [Wainwright St. Cloud](/people/wainwright-st-cloud/), in c
 
 Cypher reached the head of Cthulhu after he was below 0 hit points and cast **Wish** — to end the crisis, to erase Cthulhu and the Obliviator from memory, and to return the divine order to what it had been before. That is [the Oblivia](/lore/the-oblivia/). Afterwards the world remembers only the **Asmodean** part of the war: that Asmodeus came to kill the Infanta and take dominion over Toril, that St. Cloud betrayed him, and that the battle with Asmodeus was the crux of it. That battle was real, and it was the lead-up.
 
-**Related:** [Arc VIII: End of the Infanta](/history/arc-viii-end-of-the-infanta/) · [The Egg](/places/the-egg/) · [The Oblivia](/lore/the-oblivia/) · [The Leviathan](/lore/the-leviathan/) · [The Obliviator](/items/the-obliviator/)
+**Related:** [Arc VIII: End of the Infanta](/history/arc-viii-end-of-the-infanta/) :redacted[· [The Egg](/places/the-egg/) ]{label="A related article" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}· [The Oblivia](/lore/the-oblivia/) :redacted[· [The Leviathan](/lore/the-leviathan/) · [The Obliviator](/items/the-obliviator/)]{label="Related articles" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}

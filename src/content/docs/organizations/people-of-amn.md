@@ -37,15 +37,15 @@ campaigns:
 
 <small>— Emporer Jacob the day before his death, on the People of Amn Ally Card. Sic on "Emporer". The same words are spoken at the Council of Waterdeep in Arc III Part VI.</small>
 
-**Human commoners · Amn · Allies at the Egg**
+**Human commoners · Amn · Allies :redacted[at the Egg]{label="Where the allies stood with the party" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}**
 
-The **People of Amn** are the people **Emperor Jacob** set out to conquer, and allies at the Egg. Their card is labelled with his last recorded order, given the day before he died. Jacob is the **false** Infanta of Order, not [Obi](/people/obi/). The Empire mobilised "a force to invade Amn by sea and land" after the attack on Waterdeep. <small>(Arc III Part VII.)</small> Neither the campaign nor Jacob's death is narrated anywhere; the card's caption is the only statement of it, and the people it was aimed at stand with the party at the end.
+The **People of Amn** are the people **Emperor Jacob** set out to conquer, and allies:redacted[ at the Egg]{label="Where the allies stood with the party" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. Their card is labelled with his last recorded order, given the day before he died. Jacob is the **false** Infanta of Order, not [Obi](/people/obi/). The Empire mobilised "a force to invade Amn by sea and land" after the attack on Waterdeep. <small>(Arc III Part VII.)</small> Neither the campaign nor Jacob's death is narrated anywhere; the card's caption is the only statement of it, and the people it was aimed at stand with the party at the end.
 
 ## At the Egg
 
-**White — Rally: "Cast Lesser Restoration on up to 3 creatures within 30 ft."**
+:redacted[**White — Rally: "Cast Lesser Restoration on up to 3 creatures within 30 ft."**]{label="An ally's action in the final battle" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Flip of the Coin: "All rolls made by target creature within 60 ft. until the end of its next turn are now 1d2, where 1 is a failure."**
+:redacted[**Black — Flip of the Coin: "All rolls made by target creature within 60 ft. until the end of its next turn are now 1d2, where 1 is a failure."**]{label="An ally's action in the final battle" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 <small>Flip of the Coin reduces a target creature's every roll to 1d2 with a 50% failure rate.</small>
 

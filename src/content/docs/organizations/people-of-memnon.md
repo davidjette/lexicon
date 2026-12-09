@@ -57,9 +57,9 @@ The session of 2020-12-05 opened with the party "defending Memnon from Cyric’s
 
 ## At the Egg
 
-**White — People's Army: "A volley of crossbow and pikes do 10d6 piercing damage to a creature within 60 ft."**
+:redacted[**White — People's Army: "A volley of crossbow and pikes do 10d6 piercing damage to a creature within 60 ft."**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Folk Heroes: "All creatures of your choice within 300 ft receive 1d8 of bardic inspiration."**
+:redacted[**Black — Folk Heroes: "All creatures of your choice within 300 ft receive 1d8 of bardic inspiration."**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 

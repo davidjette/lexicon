@@ -47,11 +47,11 @@ campaigns:
   - ages-of-the-infanta
 ---
 
-**Infanta of Nature · Ally at the Egg · Fate not recorded**
+**Infanta of Nature:redacted[ · Ally at the Egg]{label="His part in the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} · Fate not recorded**
 
 *Also known as:* Tiko · Tico
 
-**Teo** is the Infanta of Nature and one of the allies at [the Egg](/places/the-egg/). "Teo" is short for Chauntea. The [War Wizards](/organizations/war-wizards/) held him at their magical stock farm in Suzail, and the party delivered him to Cormanthor and the elves of Myth Drannor. His Ally Card shows a laughing boy in a green coat up a tree, and the passage printed beneath it sets out what happens when an Infanta is killed. Divine magic in the world rises and falls with the living Infanta: when [Brightmantle](/people/brightmantle/) sickens, [Magnus](/people/brother-magnus/) is cut to third-level spells, and with the birth of the Elistrae infanta "9th level divine magic automatically fails" for everyone except worshippers of [Elistrae](/people/elistrae/). <small>(Arc VII Leviathan I; Arc III Interlude.)</small>
+**Teo** is the Infanta of Nature:redacted[ and one of the allies at [the Egg](/places/the-egg/)]{label="His part in the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. "Teo" is short for Chauntea. The [War Wizards](/organizations/war-wizards/) held him at their magical stock farm in Suzail, and the party delivered him to Cormanthor and the elves of Myth Drannor. His Ally Card shows a laughing boy in a green coat up a tree, and the passage printed beneath it sets out what happens when an Infanta is killed. Divine magic in the world rises and falls with the living Infanta: when [Brightmantle](/people/brightmantle/) sickens, [Magnus](/people/brother-magnus/) is cut to third-level spells, and with the birth of the Elistrae infanta "9th level divine magic automatically fails" for everyone except worshippers of [Elistrae](/people/elistrae/). <small>(Arc VII Leviathan I; Arc III Interlude.)</small>
 
 > …and as we have seen, killing an infanta has devastating local effects and ends their beneficially impact on clerics of their Word…
 
@@ -69,12 +69,12 @@ At [the Battle of the River Lis](/history/the-battle-of-the-river-lis/) Teo was 
 
 ## At the Egg
 
-**White — Thorn Barriers: "Reduce target creature within 30 ft. speed to 0 and deal 4d8 piercing."**
+:redacted[**White — Thorn Barriers: "Reduce target creature within 30 ft. speed to 0 and deal 4d8 piercing."**]{label="His Ally Card" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Nature's Reclamation: "Cast Blight at 8th level. You heal HP equal to the damage dealt."**
+:redacted[**Black — Nature's Reclamation: "Cast Blight at 8th level. You heal HP equal to the damage dealt."**]{label="His Ally Card" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 
 Not recorded.
 
-<small>**The Ally Cards.** Each ally in the final battle was a physical card with a repeatable **white** action and a **black** action that sacrificed them — and in fiction meant they died in spectacular fashion. Whether this ally's black action was used at the table is **not recorded**. See [The Ally Cards](/lore/the-ally-cards/) and [Arc VIII](/history/arc-viii-end-of-the-infanta/).</small>
+:redacted[<small>**The Ally Cards.** Each ally in the final battle was a physical card with a repeatable **white** action and a **black** action that sacrificed them — and in fiction meant they died in spectacular fashion. Whether this ally's black action was used at the table is **not recorded**. See [The Ally Cards](/lore/the-ally-cards/) and [Arc VIII](/history/arc-viii-end-of-the-infanta/).</small>]{label="A note on the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}

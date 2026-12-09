@@ -45,7 +45,7 @@ campaigns:
 
 **Star system · *Light of Xaryxis* · Crystal sphere shattered**
 
-**Doomspace** is a star system once enclosed by the primordials in a crystal sphere, which the gods shattered, and whose sun is gone, leaving a spiraling vortex called the Eye of Doom. The crew of [the SSJ Zanzibar](/items/the-ssj-zanzibar/) set out for Doomspace from [the Rock of Bral](/places/the-rock-of-bral/) in *[Light of Xaryxis](/history/light-of-xaryxis/)*. Before leaving the system they returned to the derelict [SSJ Stonecypher](/items/the-ssj-stonecypher/), whose crew had been turned undead by a breach in its Demoncore, to recover a helm for a thri-kreen captain.
+**Doomspace** is a star system once enclosed by the primordials in a crystal sphere, which the gods shattered, and whose sun is gone, leaving a spiraling vortex called the Eye of Doom. The crew of [the SSJ Zanzibar](/items/the-ssj-zanzibar/) set out for Doomspace from [the Rock of Bral](/places/the-rock-of-bral/) in *[Light of Xaryxis](/history/light-of-xaryxis/)*. Before leaving the system they returned to the derelict :redacted[[SSJ Stonecypher](/items/the-ssj-stonecypher/)]{label="The derelict's name" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, whose crew had been turned undead by a breach in its Demoncore, to recover a helm for a thri-kreen captain.
 
 ## History
 
@@ -57,9 +57,9 @@ What happened next is speculation. Some say the gods appeared before the leaders
 
 After their stay at Bral the crew of the Zanzibar set off for Doomspace. <small>(Oral Histories: The Inevitables, 2022-11-05)</small>
 
-In Doomspace lies the SSJ Stonecypher, a derelict full of undead. The crew had already been aboard once, meeting a hodgepodge of undead, among them vampiric mist, ogre zombies and zombies, and had not found everything on the ship. Before leaving Doomspace they went back to recover a helm for a thri-kreen captain, whose people would otherwise not come with the Zanzibar. [Hyperion Tidzan-Dassiya](/people/hyperion-tidzan-dassiya/) was given an armored spacesuit for the assault. <small>(Oral Histories: The Inevitables, 2023-05-19)</small>
+In Doomspace lies the SSJ :redacted[Stonecypher]{label="The derelict's name" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, a derelict full of undead. The crew had already been aboard once, meeting a hodgepodge of undead, among them vampiric mist, ogre zombies and zombies, and had not found everything on the ship. Before leaving Doomspace they went back to recover a helm for a thri-kreen captain, whose people would otherwise not come with the Zanzibar. [Hyperion Tidzan-Dassiya](/people/hyperion-tidzan-dassiya/) was given an armored spacesuit for the assault. <small>(Oral Histories: The Inevitables, 2023-05-19)</small>
 
-The ship's plight began with [the Demoncore](/items/the-demoncore/). That weapons system, first used in [the Beholder War](/history/the-beholder-war/), later went wrong on the Stonecypher, where a containment breach turned the entire crew undead. <small>(Oral Histories: The Inevitables, 2024-03-09)</small>
+The ship's plight began with [the Demoncore](/items/the-demoncore/). That weapons system, first used in [the Beholder War](/history/the-beholder-war/), later went wrong on the :redacted[Stonecypher]{label="The derelict's name" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, where a containment breach turned the entire crew undead. <small>(Oral Histories: The Inevitables, 2024-03-09)</small>
 
 At the end of the arc, in [the wreck of the Zanzibar](/history/the-wreck-of-the-zanzibar/), [Caprica](/people/caprica/) was left to fly the Zanzibar into the black hole of Doomspace. <small>(Dave, 2026-11-21)</small> The Company dossier of *The Starsong Awakens* has her last seen spelljamming the ship to the Eye of Doom during [the Battle of Tannhauser Gate](/history/the-battle-of-tannhauser-gate/). <small>(The Starsong Awakens site, Company dossier)</small> The wreck was found after the ship had been flown into the black hole, and what magic made that possible was part of the quest of *The Starsong Awakens*. <small>(Dave, 2026-11-21)</small>
 
@@ -68,4 +68,4 @@ At the end of the arc, in [the wreck of the Zanzibar](/history/the-wreck-of-the-
 - **The Eye of Doom:** the spiraling vortex left in place of the sun.
 - **Fyreen and Malas:** whose leaders, some say, refused the gods' demand for worship.
 - **The shard field:** crystalline shards as big as asteroids in the outermost region, the remains of the crystal sphere.
-- **The SSJ Stonecypher:** a derelict ship whose entire crew turned undead.
+- **The SSJ :redacted[Stonecypher]{label="The derelict's name" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}:** a derelict ship whose entire crew turned undead.

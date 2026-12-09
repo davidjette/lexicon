@@ -77,7 +77,7 @@ campaigns:
 
 **Campaign Arc · Temple Holdings LLC, Arc II · The crystal city beneath Snowy Mountain, Snowdown · Complete**
 
-*Opens at:* the moonstone machine under Snowy Mountain · *Ends at:* the Throne of Motherstone, ten years on · *Central artifice:* the [Lexicon](/items/the-lexicon/) and the [Obliviator](/items/the-obliviator/)
+*Opens at:* the moonstone machine under Snowy Mountain · *Ends at:* the Throne of Motherstone, ten years on · *Central artifice:* the [Lexicon](/items/the-lexicon/):redacted[ and the [Obliviator](/items/the-obliviator/)]{label="The other central artifice" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 *Follows:* [Arc I — Hope in Exile](/history/arc-i-hope-in-exile/) · *Leads into:* [Arc III — Age of the Infanta](/history/arc-iii-age-of-the-infanta/)
 
@@ -169,7 +169,7 @@ The way back to the surface runs through the **Eldergreen** — the heart of the
 
 > Names never fit me well. Some call me Yggdrasil, others call me the World Tree. Your people call me the Eldergreen. I grow through everything, but I am strongest where the cosmos touches the material. Here where the moon and earth are one, I am verdant… This place was meant to bring a peace, but it fell into blood. That it was forgotten was for the best. But now that you have remembered it, you must make it right.
 
-Through the tree's grace, **Fhastine Mageblood** reaches them from the distant Gildergreen: the Infanta is safe, but the [Sword Coast Trading Company](/organizations/sword-coast-trading-company/) has turned its mining on Snowy Mountain and is coming for the Motherstones. The Lexicon, restored to contact, delivers a worse warning — Flex's tampering has knocked the Obliviator out of stasis:
+Through the tree's grace, **Fhastine Mageblood** reaches them from the distant Gildergreen: the Infanta is safe, but the [Sword Coast Trading Company](/organizations/sword-coast-trading-company/) has turned its mining on Snowy Mountain and is coming for the Motherstones. The Lexicon, restored to contact, delivers a worse warning:redacted[ — Flex's tampering has knocked the Obliviator out of stasis]{label="The Lexicon's warning" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}:
 
 > The Obliviator could breech the Orb and swallow the city, possibly the entire island, wiping it from existence and from all living memory. There is a non-zero chance that it could reach a critical potential and swallow all of Faerûn and the Prime Material Plane. Every moment it becomes more likely.
 
@@ -247,19 +247,19 @@ A scholar's note in the journal corrects the other great misconception, too. The
 
 ## Part VII — Coronation
 
-Emerging from the phylactery, the party finds that **ten years have passed** inside the time-warp. They break out through the prison mines into open battle: Commander **Carlysle St. Cloud** leading a Company force of mechanical spiders, the city all but lost. And then the [Infanta](/lore/the-infanta/) arrives at the head of an invading army, riding an elephant: no longer an infant but a young **Empress**, retaking her capital at this very hour. She sweeps away the automatons, dismounts, and *remembers* the heroes who carried her across the Moonshae, embracing each of them while their allies look on in awe — and now regard the party as nearly divine themselves.
+Emerging from the phylactery, the party finds that **ten years have passed** inside the time-warp. They break out through the prison mines into open battle: :redacted[Commander **Carlysle St. Cloud** leading ]{label="Who led the Company force" reason="Obliviated: Carlysle St. Cloud" source="sources/dave/2026-12-08-the-forgetting-line.md"}a Company force of mechanical spiders, the city all but lost. And then the [Infanta](/lore/the-infanta/) arrives at the head of an invading army, riding an elephant: no longer an infant but a young **Empress**, retaking her capital at this very hour. She sweeps away the automatons, dismounts, and *remembers* the heroes who carried her across the Moonshae, embracing each of them while their allies look on in awe — and now regard the party as nearly divine themselves.
 
 In those ten years the [Company](/organizations/sword-coast-trading-company/) — which had only begun colonising Snowdown when the party went into the mountain — had found Motherstone and turned it into a massive moonstone mining operation. The obliviation of the city and its founder had made [St. Cloud](/people/wainwright-st-cloud/) forget it too; once it was remembered it became a centrepiece of his empire, and he did not know the party were below in slow time. The heroes started a rebellion among the workers that was doomed to fail — until the Infanta of the Moon, now ten years old, arrived riding an elephant at the head of a small army from around Snowdown. Together they pushed the Company out, and dealt St. Cloud his first real blow since the party sank his brother [Ysmir](/people/ysmir-st-cloud/)'s ship, the *Evening Star*.
 
 Then she introduces the advisor who made her victory possible: **Calix**.
 
-The arc's final movement is a race against a coronation. If the Infanta is crowned on the Throne of Motherstone, Calix's crown will lock her into a deadly trance and let her divine power be hijacked to destroy the entire island. The one thing that can wake her is the sound of a particular music box — *the Infanta's Dream* — and the only way to learn where it lies is to follow Calix into the Orb and pull the memory of its maker, [Brightmantle](/people/brightmantle/), back out of the Obliviator before he can erase it again.
+The arc's final movement is a race against a coronation. If the Infanta is crowned on the Throne of Motherstone, Calix's crown will lock her into a deadly trance and let her divine power be hijacked to destroy the entire island. The one thing that can wake her is the sound of a particular music box — *the Infanta's Dream* — and the only way to learn where it lies is to follow Calix into the Orb and pull the memory of its maker, [Brightmantle](/people/brightmantle/),:redacted[ back out of the Obliviator before he can erase it again]{label="Where the memory lay" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 In the arc's final session Brother Magnus posed as the Faceless Boy when talking to Calix. Afterwards Magnus became the prophet of that god, able to look for his reincarnation. Yoshi's lightsaber was lost in the same session. <small>(Oral Histories: Temporal Holdings, 2018-07-01)</small>
 
 ## Into the Age of the Infanta
 
-Motherstone ends with the first Infanta's heir enthroned in her recovered capital, the Company driven out of the city, the Leviathan still looming, and a young goddess-empress now openly ruling the Moonshae. The chronicle's third arc, [Age of the Infanta](/history/arc-iii-age-of-the-infanta/), opens from that throne.
+Motherstone ends with the first Infanta's heir enthroned in her recovered capital, the Company driven out of the city:redacted[, the Leviathan still looming]{label="What still loomed" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, and a young goddess-empress now openly ruling the Moonshae. The chronicle's third arc, [Age of the Infanta](/history/arc-iii-age-of-the-infanta/), opens from that throne.
 
 <small>Calix survived the vault. He is immortal: slain once before, on the beach with Eldamir, he had survived as a lich. After the time skip he reappears, conquers Motherstone with [Ella](/people/elistrae/), the young Infanta of the Moon, stands at her side as her advisor, puts her on the Throne to extract the memory of the city, reactivate the Lexicon and release his phylactery, and enters the Orb. The party woke her with the music box, which reminded her of Stone. <small>(Dave, sources/dave/2026-09-14-calix-throne-and-eldamir.md)</small></small>
 

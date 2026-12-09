@@ -36,15 +36,15 @@ campaigns:
 
 **Human shamans · A mountain people · Fate not recorded**
 
-The Bota People are a mountain people of human shamans who took the writings of **Vanderoos** as scripture, and one of the allies drafted for the final battle at the Egg. Nothing further about the Bota or about Vanderoos is recorded.
+The Bota People are a mountain people of human shamans who took the writings of **Vanderoos** as scripture, and one of the allies drafted for the final battle:redacted[ at the Egg]{label="Where the final battle was" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}. Nothing further about the Bota or about Vanderoos is recorded.
 
 Their white action, **Remembrance**, dispels Feeblemind by touch — the only ability in the set of 41 that restores a mind rather than damaging one.
 
 ## At the Egg
 
-**White — Remembrance: "Touch a creature to dispel effects of Feeblemind."**
+:redacted[**White — Remembrance: "Touch a creature to dispel effects of Feeblemind."**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Avalanche: "An avalanche sweeps enemies in 40 ft cube w/i 120 feet, dealing 50d10 cold and bludgeoning damage DEX 30 or half."**
+:redacted[**Black — Avalanche: "An avalanche sweeps enemies in 40 ft cube w/i 120 feet, dealing 50d10 cold and bludgeoning damage DEX 30 or half."**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 

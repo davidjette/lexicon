@@ -129,7 +129,7 @@ The Sororia are the keepers of the Lexicon of the High Courts, "a tremendously p
 
 Behind the scenes, the Church of Cypher, the Company and many others are trying to create more Lexicons, to copy the original, or to avoid domination by it.
 
-In the Starfall era the leadership of the Sovereignty is advised by the Lexicon, "whose main node is in Sigil, overseen by what emerged from the church of Cypher which, of course, saved the world from the Leviathan". <small>(Dave. Oral Histories: The Inevitables, 2023-02-03)</small> See [the Cypherian Pontificate](/organizations/the-cypherian-pontificate/).
+In the Starfall era the leadership of the Sovereignty is advised by the Lexicon, "whose main node is in Sigil, overseen by what emerged from the church of Cypher:redacted[ which, of course, saved the world from the Leviathan]{label="What the Church of Cypher saved the world from" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}". <small>(Dave. Oral Histories: The Inevitables, 2023-02-03)</small> See [the Cypherian Pontificate](/organizations/the-cypherian-pontificate/).
 
 ## The Factol
 

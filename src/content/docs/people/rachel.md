@@ -36,7 +36,7 @@ campaigns:
 
 *Also known as:* Rachel/cypher
 
-**Rachel** is the vessel in whom an [Infanta](/lore/the-infanta/) of [Cypher](/people/stonecypher/) was instantiated. Whenever [the Lexicon](/items/the-lexicon/) succeeds in recovering the truth about its own origin, it is possible that Cypher is remembered again too, and that is why a Cypher Infanta was instantiated in Rachel, and why in the distant future an avatar of Cypher existed as well and spoke to [Caprica](/people/caprica/) in [the Starsong](/lore/the-starsong/). <small>(Oral Histories: The Inevitables, 2024-12-22)</small> At the Shrike Palace on Necis, a vision of Rachel to which Captain Jim Smallberries submitted proved to be an avatar of Cypher, the three-fold goddess who is also Eloise and Istus.
+**Rachel** is the vessel in whom an [Infanta](/lore/the-infanta/) of Cypher was instantiated. Whenever [the Lexicon](/items/the-lexicon/) succeeds in recovering the truth about its own origin, it is possible that Cypher is remembered again too, and that is why a Cypher Infanta was instantiated in Rachel, and why in the distant future an avatar of Cypher existed as well and spoke to [Caprica](/people/caprica/) in [the Starsong](/lore/the-starsong/). <small>(Oral Histories: The Inevitables, 2024-12-22)</small> At the Shrike Palace on Necis, a vision of Rachel to which Captain Jim Smallberries submitted proved to be an avatar of Cypher, the three-fold goddess who is also Eloise and Istus.
 
 ## Light of Xaryxis
 

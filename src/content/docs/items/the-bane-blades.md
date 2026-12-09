@@ -145,7 +145,7 @@ By the end of the chronicle all five houses are represented in one party.
 
 Silverbane's item text reads:
 
-> Retrieved from the descrated sepulcher of his ancestor Daenan, Drefan Gallidan set off the final loop of the Leviathan Cycle by awakening Daenan's baelnorn, sinking the Evening Star and initiating the events that led to the discovery and rescue of the Forgotten Realms of Faerun.
+> Retrieved from the descrated sepulcher of his ancestor Daenan, Drefan Gallidan set off the final loop:redacted[ of the Leviathan Cycle]{label="Which final loop" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} by awakening Daenan's baelnorn, sinking the Evening Star and initiating the events that led to the discovery and rescue of the Forgotten Realms of Faerun.
 
 <small>(Sic on "descrated". Oral Histories: The Inevitables, 2023-01-15)</small>
 

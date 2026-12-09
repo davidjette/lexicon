@@ -87,13 +87,13 @@ While the players debated whether Zanzibar or Roseanne would rule, Dave set out 
 
 <small>— Dave. Oral Histories: Temporal Holdings, 2019-01-24</small>
 
-Kara's player Jenny asked, "Why do y'all think Zani would be king and not Roseanne queen? The queen of england's husband is a duke." <small>(Oral Histories: Temporal Holdings, 2019-01-24)</small> The wedding did not take place during the coup. After the crisis Stonecypher's player Nico proposed securing the Arcaneum first: "Once that's taken care of and the area is safe, if Roseanne and Zanzibar still want to get married we can have a wedding!!" <small>(Oral Histories: Temporal Holdings, 2019-01-30)</small>
+Kara's player Jenny asked, "Why do y'all think Zani would be king and not Roseanne queen? The queen of england's husband is a duke." <small>(Oral Histories: Temporal Holdings, 2019-01-24)</small> The wedding did not take place during the coup. After the crisis :redacted[Stonecypher's player ]{label="Whose player Nico was" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}Nico proposed securing the Arcaneum first: "Once that's taken care of and the area is safe, if Roseanne and Zanzibar still want to get married we can have a wedding!!" <small>(Oral Histories: Temporal Holdings, 2019-01-30)</small>
 
 Dave later summarised the plot: the party had used intelligence on breaking into Castle Danzig "to assassinate Valen and Celion and almost King Danzig himself, using a forced marriage for Zanzibar to assume the Cormyrean throne". <small>(Oral Histories: Temporal Holdings, 2021-08-11)</small>
 
 ## The king's offer
 
-When King Glenn Danzig was turned back from being a snail, he saw why Zanzibar had held the coup, appreciated his "rooting out the evil of Valen and his tainting by the Leviathan", and offered Roseanne's hand in marriage anyway. <small>(Dave, sources/dave/2026-09-14-zanzibar-punis-and-roseanne.md)</small> See [Valen](/people/valen/).
+When King Glenn Danzig was turned back from being a snail, he saw why Zanzibar had held the coup, appreciated his "rooting out the evil of Valen:redacted[ and his tainting by the Leviathan]{label="What else the king appreciated" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}", and offered Roseanne's hand in marriage anyway. <small>(Dave, sources/dave/2026-09-14-zanzibar-punis-and-roseanne.md)</small> See [Valen](/people/valen/).
 
 ## The River Lis
 

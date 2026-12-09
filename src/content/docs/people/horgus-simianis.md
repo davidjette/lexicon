@@ -88,7 +88,7 @@ Recovering the Demoncore took priority over saving the stranded group. Nico, who
 
 Dave described the divergence of Katrina and Horgus's story from Jim's as mirroring the divergence of Astral Command from its righteous path, and as the cause of Jim's disillusionment. <small>(Oral Histories: The Inevitables, 2024-03-16)</small>
 
-Horgus and Katrina were later aboard [the SSJ Stonecypher](/items/the-ssj-stonecypher/) when a [Demoncore](/items/the-demoncore/) was detonated on the ship by accident. They resisted the power that turned the rest of the crew into zombies, and were stranded on the ship for years until the crew of the Zanzibar found them. <small>(Dave and Nico, 2026-11-20)</small>
+Horgus and Katrina were later aboard :redacted[[the SSJ Stonecypher](/items/the-ssj-stonecypher/)]{label="Which ship" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} when a [Demoncore](/items/the-demoncore/) was detonated on the ship by accident. They resisted the power that turned the rest of the crew into zombies, and were stranded on the ship for years until the crew of the Zanzibar found them. <small>(Dave and Nico, 2026-11-20)</small>
 
 ### The finale
 

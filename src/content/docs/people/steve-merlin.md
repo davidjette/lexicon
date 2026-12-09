@@ -56,9 +56,9 @@ Sealed in an oak tree by a stream in a grove, by Morgana's spell. Kara travelled
 
 ## At the Egg
 
-**White — Merlin's Eye: "Reveal the next action of an enemy, granting advantage to attacks against it for one round"**
+:redacted[**White — Merlin's Eye: "Reveal the next action of an enemy, granting advantage to attacks against it for one round"**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — In the Coils of the Dragon: "Transform any creature into any other creature of CR 20 or below for one day."**
+:redacted[**Black — In the Coils of the Dragon: "Transform any creature into any other creature of CR 20 or below for one day."**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 

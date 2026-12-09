@@ -77,15 +77,15 @@ campaigns:
   - dead-mans-hand
 ---
 
-**Campaign Arc (finale) · Temple Holdings LLC, Arc VIII · Inside the Egg, where all Times converge · Complete**
+**Campaign Arc (finale) · Temple Holdings LLC, Arc VIII · :redacted[Inside the Egg, where all Times converge]{label="Where the arc was fought" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} · Complete**
 
-*The enemy:* Cthulhu, the Leviathan · *The act:* the Wish that becomes the Oblivia · *Follows:* [Arc VII — Leviathan](/history/arc-vii-leviathan/) · *Closes:* the [Ages of the Infanta](/lore/temple-holdings-llc/)
+:redacted[*The enemy:* Cthulhu, the Leviathan · *The act:* the Wish that becomes the Oblivia]{label="The enemy and the act of the arc" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} · *Follows:* [Arc VII — Leviathan](/history/arc-vii-leviathan/) · *Closes:* the [Ages of the Infanta](/lore/temple-holdings-llc/)
 
-**Arc VIII — End of the Infanta** is the final arc of the [Ages of the Infanta](/lore/temple-holdings-llc/), fought inside the [Egg](/places/the-egg/), where all Times converge. It runs from the assault through the Crack in the Egg's side, through the Lost Train and the battle against Cthulhu the Leviathan, to the **Wish** cast in the six seconds after an Obliviator touches the god's head. That Wish ends the Age of the Infanta and is the in-world origin of the [Oblivia](/lore/the-oblivia/).
+**Arc VIII — End of the Infanta** is the final arc of the [Ages of the Infanta](/lore/temple-holdings-llc/):redacted[, fought inside the [Egg](/places/the-egg/), where all Times converge]{label="Where the arc was fought" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. It runs from the assault through the Crack in the Egg's side, through the Lost Train and the battle against Cthulhu the Leviathan, to the **Wish** cast in the six seconds after an Obliviator touches the god's head. :redacted[That Wish ends the Age of the Infanta and is the in-world origin of the [Oblivia](/lore/the-oblivia/).]{label="How the arc ended" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Into the breach
 
-Before the assault, **[Una](/people/una/)**, who had invaded [Undermountain](/places/undermountain/) with the Spiderbros, summoned **[Asmodeus](/people/asmodeus/)** to [Waterdeep](/places/waterdeep/) before the party killed her, a portal was used for him to step down toward the Egg, and the party defeated him at the threshold of the portal from the tavern to the crack in the Egg, which they were defending to keep Una and any other Infanta out, since all the Infanta are drawn to the Egg to merge with Cthulhu and bring about the end, as [St. Cloud](/people/wainwright-st-cloud/) designed. Because the Egg and the final battle were obliviated, the world remembers instead that troops on the surface led by [Zanzibar](/people/zanzibar/) and the [Purple Dragons](/organizations/the-purple-dragons/) chiefly defeated the archdevil and sent him back, killing St. Cloud and ending [the Infanta Crisis](/lore/the-infanta-crisis/).
+Before the assault, **[Una](/people/una/)**, who had invaded [Undermountain](/places/undermountain/) with the Spiderbros, summoned **[Asmodeus](/people/asmodeus/)** to [Waterdeep](/places/waterdeep/) before the party killed her:redacted[, a portal was used for him to step down toward the Egg, and the party defeated him at the threshold of the portal from the tavern to the crack in the Egg, which they were defending to keep Una and any other Infanta out, since all the Infanta are drawn to the Egg to merge with Cthulhu and bring about the end, as [St. Cloud](/people/wainwright-st-cloud/) designed]{label="Where Asmodeus was defeated, and why" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. The world remembers instead that troops on the surface led by [Zanzibar](/people/zanzibar/) and the [Purple Dragons](/organizations/the-purple-dragons/) chiefly defeated the archdevil and sent him back, killing St. Cloud and ending [the Infanta Crisis](/lore/the-infanta-crisis/):redacted[, because the Egg and the final battle were obliviated]{label="Why the world remembers it so" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 Asmodeus also set a trap for the party, which they escaped, and offered [Revan](/people/revan-darkcember/) and Zanzibar "everything they ever wanted"; both turned him down. <small>(Oral Histories: Temporal Holdings, 2023-04-23)</small> In the same session [Elistrae](/people/elistrae/) kissed [Drefan](/people/drefan/).
 
@@ -99,21 +99,21 @@ The party fought a "middle encounter" with mind flayers, which Dave set as a pre
 
 <small>— Dave. (Oral Histories: Temporal Holdings, 2023-06-04)</small>
 
-At the **Crack** in the Egg's side, the assembled host of every age — present from every era because the party was scattered in Time at [Starfall](/history/arc-v-starfall/) and June's instruction was that "Inside the Egg all Times converge" — files into the wound, group by group, each shielded in a bubble of magic — the Purple Dragons under Lord Krapsmere, the naked druids of [Myth Drannor](/places/myth-drannor/), Untari's Bladesingers, the Watch of Waterdeep and the armies of Amn, blessed by priests of Obus and Tyr — down into "the acid meat of the egg and into the darkness." And as the **[Arielle](/items/the-arielle/)** turns toward the fold:
+At the **Crack** in the Egg's side, the assembled host of every age — present from every era because the party was scattered in Time at [Starfall](/history/arc-v-starfall/) and June's instruction was that "Inside the Egg all Times converge" — files into the wound, group by group, each shielded in a bubble of magic — the Purple Dragons under Lord Krapsmere, the naked druids of [Myth Drannor](/places/myth-drannor/), Untari's Bladesingers, the Watch of Waterdeep and the armies of Amn, blessed by priests of Obus and Tyr — down into "the acid meat of the egg and into the darkness." :redacted[And as the **[Arielle](/items/the-arielle/)** turns toward the fold:]{label="Where the scene below takes place" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 > Immediately following, the severed head of Asmodeus levitates a resplendent twelve-foot-tall masked woman covered in a symmetrical pattern of gold and silver blades, thick wet with the blood and bile of devils. On her shoulder rides a slight, pale and dark-haired child, and on their shoulder, a jet black raven.
 
 The **Lady of Pain** and her sister [Marcus, the Raven Queen](/people/marcus/), have slain Asmodeus and reclaimed the rule of Death — and bring with them the fallen, returned from the land of the dead: Obi, Jeggings, Holden Tudyx, "the Orcs who served the [Chronicle](/items/the-chronicle/)," and a sheepish **Flex Gimble**, "his face long since replaced by a bronze mask and his limbs replaced with six mechanical multiarticulated prosthesis," bowing in welcome. <small>(End of the Infanta, notes for a final encounter. The ally cards name the orcs "Cypheric Orcs" (Ally Print).)</small>
 
-The host at the Egg was recruited from across time: the party went back in time and brought allies to the Egg, some of whom had been allies, and some enemies, in their own timeline's "future". The Saharel sisters were present twice, as Marcus and the [Lady of Pain](/people/the-lady-of-pain/) from the "present", and as the [Saharel twins](/people/aurora-and-astra-saharel/), young women of [Netheril](/places/netheril/), from Antiquity in the second loop.
+The host at the Egg was recruited from across time: the party went back in time and brought allies to the Egg, some of whom had been allies, and some enemies, in their own timeline's "future". :redacted[The Saharel sisters were present twice, as Marcus and the [Lady of Pain](/people/the-lady-of-pain/) from the "present", and as the [Saharel twins](/people/aurora-and-astra-saharel/), young women of [Netheril](/places/netheril/), from Antiquity in the second loop.]{label="How the Saharel sisters were present" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 Three Infantas — [Elistrae](/people/elistrae/), Eloise and Tymora — part the final fold, and the ship presses into a womb that spasms to reject it, the god's chant swelling from a whisper to a deafening presence: *Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn.*
 
 ## The Lost Train
 
-Before the god, a chosen hero is pulled out of the world entirely, into a luxurious night train — the train to Baldur's Gate where they once met Una — to sit across from a man who wears whichever face they expect: St. Cloud, Brightmantle, the storyteller himself. It offers a game.
+:redacted[Before the god, a chosen hero is pulled out of the world entirely, into a luxurious night train — the train to Baldur's Gate where they once met Una — to sit across from a man who wears whichever face they expect: St. Cloud, Brightmantle, the storyteller himself. It offers a game.]{label="What happens on the Lost Train" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-The Lost Train and the Baldur's Gate train are the same train. At Baldur's Gate [Stonecypher](/people/stonecypher/) used the Vault Wand on the railway gate, and the out-of-control steam engine careened into the void instead of into the station. The train that appears at the end is the one that disappeared into the Vault Wand's non-room. The **Von Lampes**, whom Stonecypher voided with the same wand at the auction where Excalibur was taken, are on the train in the finale scene.
+:redacted[The Lost Train and the Baldur's Gate train are the same train. At Baldur's Gate [Stonecypher](/people/stonecypher/) used the Vault Wand on the railway gate, and the out-of-control steam engine careened into the void instead of into the station. The train that appears at the end is the one that disappeared into the Vault Wand's non-room. The **Von Lampes**, whom Stonecypher voided with the same wand at the auction where Excalibur was taken, are on the train in the finale scene.]{label="What the Lost Train is" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ### The game on the Lost Train
 
@@ -131,9 +131,9 @@ Refuse it, and "now you die, but not before suffering an eternity in pain."
 
 ## Cthulhu, the Leviathan
 
-The god is fought in pieces — a thousand-foot horror of Head, Claws, Tentacles and Wings, each tracked as its own creature, each regenerating, the air around him bending space so that distance halves and halves again as you close. The Egg permits no escape: no teleport, no plane shift, no astral projection, no way out at all while the god lives. To even stand near him is to risk permanent madness under his **Unspeakable Presence**. He cannot be killed by force; one act ends him.
+:redacted[The god is fought in pieces — a thousand-foot horror of Head, Claws, Tentacles and Wings, each tracked as its own creature, each regenerating, the air around him bending space so that distance halves and halves again as you close. The Egg permits no escape: no teleport, no plane shift, no astral projection, no way out at all while the god lives. To even stand near him is to risk permanent madness under his **Unspeakable Presence**. He cannot be killed by force; one act ends him.]{label="The enemy of the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-In the Egg [Kara](/people/kara/) freed [Wainwright St. Cloud](/people/wainwright-st-cloud/) from the crystal and used his black power, and St. Cloud died in the Egg for Kara. [Brownsleeves](/people/brownsleeves/), the Short King of [the moon](/places/the-moon/), died in the final round of the fight against Cthulhu.
+In the Egg [Kara](/people/kara/) freed [Wainwright St. Cloud](/people/wainwright-st-cloud/) from the crystal and used his black power, and St. Cloud died in the Egg for Kara. [Brownsleeves](/people/brownsleeves/), the Short King of [the moon](/places/the-moon/), died:redacted[ in the final round of the fight against Cthulhu]{label="How Brownsleeves died" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 ### The End of the Infanta — the Wish that becomes the Oblivia
 
@@ -155,10 +155,10 @@ Among what is removed from memory is the [Lexicon](/items/the-lexicon/)'s knowle
 
 How the world wakes depends on the final breath of the conflagration:
 
-- **If the contents of the Egg are forgotten**, the surface is left confused and leaderless — armies drop their weapons and drift home, the Infantas gone from every memory, the driders retreating to the Underdark. This is the world of the Oblivia.
-- **If the heroes spend their Wish to preserve the memory** instead, they emerge to absolute reverence — and more: the Final Wish "unlocked centuries of Obliviation, revealing untold plethora of knowledge once hidden from thought," and broadcast their story "into tens of thousands of sentient minds throughout the Realms… they now know your story, and many will remember it, and make legends from it."
+- :redacted[**If the contents of the Egg are forgotten**]{label="One way the world could wake" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, the surface is left confused and leaderless — armies drop their weapons and drift home, the Infantas gone from every memory, the driders retreating to the Underdark. This is the world of the Oblivia.
+- :redacted[**If the heroes spend their Wish to preserve the memory** instead, they emerge to absolute reverence — and more: the Final Wish "unlocked centuries of Obliviation, revealing untold plethora of knowledge once hidden from thought," and broadcast their story "into tens of thousands of sentient minds throughout the Realms… they now know your story, and many will remember it, and make legends from it."]{label="The other way the world could wake" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-Either way, the Age of the Infanta is over, the gods are loosed from their reborn children, and the Leviathan is unwritten. What survives of it is myth and relic. The Ages of the Infanta ends here. What followed was, in Dave's words, "an all new status quo where the cosmos are orderly in the great wheel model". <small>(Oral Histories: The Inevitables, 2024-01-18)</small>
+Either way, the Age of the Infanta is over, the gods are loosed from their reborn children:redacted[, and the Leviathan is unwritten]{label="What else the finale ended" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. What survives of it is myth and relic. The Ages of the Infanta ends here. What followed was, in Dave's words, "an all new status quo where the cosmos are orderly in the great wheel model". <small>(Oral Histories: The Inevitables, 2024-01-18)</small>
 
 ## The Bank of Harloch
 
@@ -168,7 +168,7 @@ The heroes are forgotten in all but the vaguest terms. The **[Bank of Harloch](/
 
 ## Dave's epilogue
 
-Two days after the finale Dave posted a joking epilogue in the players' chat, in which "Temple Holdings steps in to prop up the economy with venture capital and a universal basic income tied to data collection and private management of govt subsidy, the societal rot from over consolidation and monopsony leads to a populist revolution where drefan leads an ecoterrorist group to revive the leviathan and return the world to nature". <small>(Oral Histories: Temporal Holdings, 2023-10-16)</small> See [Drefan](/people/drefan/).
+Two days after the finale Dave posted a joking epilogue in the players' chat, in which "Temple Holdings steps in to prop up the economy with venture capital and a universal basic income tied to data collection and private management of govt subsidy, the societal rot from over consolidation and monopsony leads to a populist revolution where drefan leads an ecoterrorist group to :redacted[revive the leviathan and]{label="What Drefan's group sets out to do" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} return the world to nature". <small>(Oral Histories: Temporal Holdings, 2023-10-16)</small> See [Drefan](/people/drefan/).
 
 ## Sessions
 
@@ -176,4 +176,4 @@ Two days after the finale Dave posted a joking epilogue in the players' chat, in
 - **2023-04-22** — The party escapes Asmodeus's trap; Revan and Zanzibar refuse the devil.
 - **2023-06-03** — The mind flayer "middle encounter".
 - **2023-06-24** — The "final room".
-- **2023-10-14** — The final battle, fought with [the Ally Cards](/lore/the-ally-cards/).
+- **2023-10-14** — The final battle:redacted[, fought with [the Ally Cards](/lore/the-ally-cards/)]{label="How the final battle was played" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.

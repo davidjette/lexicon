@@ -33,17 +33,19 @@ campaigns:
 
 <small>— Tami's Ally Card is the only Infanta card in the set with no quotation printed on it.</small>
 
-**Infanta of Luck · Ally at the Egg · Fate not recorded**
+**Infanta of Luck · Ally :redacted[at the Egg]{label="Where Tami fought" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} · Fate not recorded**
 
-**Tami** is the **Infanta of Luck**, and one of the allies drafted as a card for the final battle at the Egg. Her card is one of two in the set of 41 with no flavour text. Nothing else about her is recorded, and she appears under this name in no session document.
+**Tami** is the **Infanta of Luck**, and one of the allies drafted as a card for the final battle :redacted[at the Egg]{label="Where the final battle was fought" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. Her card is one of two in the set of 41 with no flavour text. Nothing else about her is recorded, and she appears under this name in no session document.
 
 The record does establish an **Infanta of Fortune**, who leads the Calimshites and holds Memnon at the time of Arc VI. <small>([Zebulon](/people/zebulon/), Arc VI Part IX: "Memnon was under the control of the Calimshites, who are led by the Infanta of Fortune.")</small> Whether Tami and the Infanta of Fortune are the same person is **not stated anywhere**.
 
 ## At the Egg
 
+:::redacted{label="Tami's part in the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 **White — Luck Manipulation: "Cast Silvery Barbs as a reaction once per round, but it does not consume your reaction."**
 
 **Black — Twist Fate: "Target creature who died this round regains half its hit points, another creature you choose takes that damage (necrotic)."**
+:::
 
 ## Status
 

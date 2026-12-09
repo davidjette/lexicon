@@ -50,7 +50,7 @@ campaigns:
 
 *Also known as:* the Cypherian Pontifex (its head) · the Cypherian Hegemony
 
-**The Cypherian Pontificate** is the Church of Cypher of the Starfall era, the successor to [the Sororia](/organizations/the-sororia/), led by the Cypherian Pontifex from [Sigil](/places/sigil/). The Church of Cypher saved the world from [the Leviathan](/lore/the-leviathan/), and the Church and the Leviathan crisis are held to be founding events of the civilisation of [the Sovereignty of Realms](/organizations/the-sovereignty-of-realms/). The Pontificate oversees the main node of [the Lexicon](/items/the-lexicon/) in Sigil, and has its own hand in [Astral Command](/organizations/astral-command/).
+**The Cypherian Pontificate** is the Church of Cypher of the Starfall era, the successor to [the Sororia](/organizations/the-sororia/), led by the Cypherian Pontifex from [Sigil](/places/sigil/). :redacted[The Church of Cypher saved the world from [the Leviathan](/lore/the-leviathan/), and]{label="What the Church of Cypher saved the world from" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} the Church and :redacted[the Leviathan crisis]{label="A founding event of the Sovereignty" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} are held to be founding events of the civilisation of [the Sovereignty of Realms](/organizations/the-sovereignty-of-realms/). The Pontificate oversees the main node of [the Lexicon](/items/the-lexicon/) in Sigil, and has its own hand in [Astral Command](/organizations/astral-command/).
 
 ## History
 
@@ -58,7 +58,7 @@ In the Dead Man's Hand era the Church of Cypher in Sigil is the Sororia, which k
 
 Dave's 2022 description of the polity of the era had it led mostly from Sigil by distant descendants of the major powers of the Forgotten Realms, among them the Nimbus Company and the Cypherian Pontifex. Cypher's legacy continues into that distant future, and her church has its own hand in Astral Command. <small>(Oral Histories: The Inevitables, 2022-10-09)</small> Styling itself the Cypherian Hegemony, the Pontificate claims to rule Realmspace. <small>(Oral Histories: The Inevitables, 2022-10-09)</small>
 
-The leadership of the Sovereignty is heavily advised by the Lexicon, whose main node is in Sigil and is overseen by what emerged from the Church of Cypher. <small>(Oral Histories: The Inevitables, 2023-02-03)</small> Because the Church of Cypher and the Leviathan crisis are the founding events of the civilisation, changing time and constructing human gods would be anathema to it, and Astral Command's proposed prime directives rest on that premise. <small>(Oral Histories: The Inevitables, 2023-02-16)</small>
+The leadership of the Sovereignty is heavily advised by the Lexicon, whose main node is in Sigil and is overseen by what emerged from the Church of Cypher. <small>(Oral Histories: The Inevitables, 2023-02-03)</small> Because the Church of Cypher :redacted[and the Leviathan crisis]{label="A founding event of the Sovereignty" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} are the founding events of the civilisation, changing time and constructing human gods would be anathema to it, and Astral Command's proposed prime directives rest on that premise. <small>(Oral Histories: The Inevitables, 2023-02-16)</small>
 
 ## Faith
 

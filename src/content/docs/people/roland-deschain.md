@@ -136,9 +136,9 @@ campaigns:
 
 *Also known as:* Roland · the Gunslinger
 
-**Roland Deschain** is a human ranger and Knight of the Order, and the son of a Sigilese gunsmith who was murdered. His stated purpose in the chronicle is to kill all three [St. Cloud brothers](/lore/the-three-brothers/) in revenge for that murder. He is also an accomplished artificer, and one of the two people who built the [Lexicon](/items/the-lexicon/)'s later workings with [Brother Magnus](/people/brother-magnus/). He carries twin revolvers cast from [Ironbane](/items/the-bane-blades/), the sword Excalibur, which he drew from its stone in the vault below an auction and later melted down and recast at Motherstone. [Zanzibar](/people/zanzibar/), crowned King of [Punis](/places/punis/), named him a Thane and gave him a hold. At the Second Battle of Motherstone [Wainwright St. Cloud](/people/wainwright-st-cloud/) mind-controlled him through the [Palantir](/items/the-palantir/), and he destroyed the Lexicon and let the Company into the city. The party captured Carlysle St. Cloud in [Roland's Cube](/items/rolands-cube/) and threw him and the Palantir into the Obliviator; Motherstone, remembering only that Roland had betrayed it, tried him before three Infanta, who spared him. In the deep past he shot and killed **the Traveler**, the St. Cloud of that age.
+**Roland Deschain** is a human ranger and Knight of the Order, and the son of a Sigilese gunsmith who was murdered. His stated purpose in the chronicle is to kill :redacted[all three [St. Cloud brothers](/lore/the-three-brothers/)]{label="Whom Roland swore to kill" reason="Obliviated with Carlysle St. Cloud" source="sources/dave/2026-12-08-the-forgetting-line.md"} in revenge for that murder. He is also an accomplished artificer, and one of the two people who built the [Lexicon](/items/the-lexicon/)'s later workings with [Brother Magnus](/people/brother-magnus/). He carries twin revolvers cast from [Ironbane](/items/the-bane-blades/), the sword Excalibur, which he drew from its stone in the vault below an auction and later melted down and recast at Motherstone. [Zanzibar](/people/zanzibar/), crowned King of [Punis](/places/punis/), named him a Thane and gave him a hold. At the Second Battle of Motherstone [Wainwright St. Cloud](/people/wainwright-st-cloud/) mind-controlled him through the [Palantir](/items/the-palantir/), and he destroyed the Lexicon and let the Company into the city. :redacted[The party captured Carlysle St. Cloud in [Roland's Cube](/items/rolands-cube/) and threw him and the Palantir into the Obliviator;]{label="What the party did after the Second Battle of Motherstone" reason="Obliviated with Carlysle St. Cloud" source="sources/dave/2026-12-08-the-forgetting-line.md"} Motherstone, remembering only that Roland had betrayed it, tried him before three Infanta, who spared him. In the deep past he shot and killed **the Traveler**, the St. Cloud of that age.
 
-The record's first private word to him, after the wreck of the *Evening Star*: "Ysmir St. Cloud is finally dead. But he is only the first on the list. His brother, Carlysle St. Cloud, still breathes." <small>(Arc I, Hope in Exile, Part III.)</small>
+The record's first private word to him, after the wreck of the *Evening Star*: "Ysmir St. Cloud is finally dead. But he is only the first on the list. :redacted[His brother, Carlysle St. Cloud, still breathes.]{label="The record's next words" reason="Obliviated with Carlysle St. Cloud" source="sources/dave/2026-12-08-the-forgetting-line.md"}" <small>(Arc I, Hope in Exile, Part III.)</small>
 
 ## Appearance
 
@@ -154,7 +154,7 @@ His mother **Gabrielle** was an **archaeologist** and a long descendant of the *
 
 The party went to the auction because something St. Cloud was looking for was for sale there: the **[Amulet of Kai Ryssdall](/items/the-amulet-of-kai-ryssdall/)**, a gem big enough to cast *Greater Gate*, and a key part of his plan to summon [Asmodeus](/people/asmodeus/) into the heart of Waterdeep. They attended in finery as guests. The **Von Lampes**, owners of [Tiffany House](/places/tiffany-house/) and bound by a pact with Asmodeus, were there to get the Amulet as well. The objects in the auction room were illusions; the real treasures were in a vault below.
 
-The party was told to break **Zebediah**, Zanzibar's twin, out of jail. He had got himself arrested on purpose, because his cell had a way through the cellars to below the vault, and his memorisation of a floor pattern took him past the vault's deadly traps to the Amulet, Excalibur and more. Upstairs, [Stonecypher](/people/stonecypher/) used the Vault Wand to make a temporary space in the bathroom, waited for the Von Lampes to enter, and closed the space, voiding them.
+The party was told to break **Zebediah**, Zanzibar's twin, out of jail. He had got himself arrested on purpose, because his cell had a way through the cellars to below the vault, and his memorisation of a floor pattern took him past the vault's deadly traps to the Amulet, Excalibur and more. Upstairs, :redacted[[Stonecypher](/people/stonecypher/)]{label="Who voided the Von Lampes" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} used the Vault Wand to make a temporary space in the bathroom, waited for the Von Lampes to enter, and closed the space, voiding them.
 
 The record carries three related details:
 
@@ -204,9 +204,9 @@ The party and Motherstone won the battle: "they destroyed two of the ships and s
 
 ## The Obliviator
 
-The party captured Carlysle in [Roland's Cube](/items/rolands-cube/). Before the heart went in, Roland used the Palantir to contact Wainwright and take credit for an act that both of them would forget. Carlysle and the Palantir were then thrown together into the [Obliviator](/items/the-obliviator/), erasing Carlysle, and the Palantir's part in the battle, from memory: "No the Palantir went in so everyone forgets that happened". <small>(Oral Histories: Temporal Holdings, 2019-05-25)</small>
+The party captured Carlysle in [Roland's Cube](/items/rolands-cube/). :redacted[Before the heart went in, Roland used the Palantir to contact Wainwright and take credit for an act that both of them would forget.]{label="What Roland told Wainwright" reason="Obliviated with Carlysle St. Cloud" source="sources/dave/2026-12-08-the-forgetting-line.md"} Carlysle and the Palantir were then thrown together into the [Obliviator](/items/the-obliviator/), erasing Carlysle, and the Palantir's part in the battle, from memory: "No the Palantir went in so everyone forgets that happened". <small>(Oral Histories: Temporal Holdings, 2019-05-25)</small>
 
-> I’m about to obliviate the heart of your brother, you’ll never even know he existed.
+> :redacted[I’m about to obliviate the heart of your brother, you’ll never even know he existed.]{label="What Roland told Wainwright" reason="Obliviated with Carlysle St. Cloud" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 <small>— Roland to Wainwright, over the Palantir, as Joseph, who played Roland, reported it the same evening. (Oral Histories: Temporal Holdings, 2019-05-25)</small>
 
@@ -214,7 +214,7 @@ In the aftermath nobody in Motherstone remembered Carlysle or the Palantir. **Wh
 
 ## The trial
 
-Because Motherstone remembered only his betrayal, Roland was put on trial for it. The fanatic druids of Motherstone demanded his execution by Obliviator, and the city almost threw him in, but Magnus convinced them to hold a trial.
+Because Motherstone remembered only his betrayal, Roland was put on trial for it. The fanatic druids of Motherstone demanded his execution :redacted[by Obliviator, and the city almost threw him in]{label="How the druids wanted Roland executed" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, but Magnus convinced them to hold a trial.
 
 | Role | Who |
 |---|---|
@@ -274,15 +274,15 @@ Roland reached the twenty-first level <small>(Oral Histories: Temporal Holdings,
 
 <small>— Joseph, who played Roland, on the Leviathan. (Oral Histories: Temporal Holdings, 2021-06-21)</small>
 
-In the battle in which the party stole St. Cloud's ship, Roland was trapped inside his own Cube. <small>(Oral Histories: Temporal Holdings, 2022-04-09)</small> At the climax of the Time of Troubles, as [Zeal](/places/zeal/) rose into orbit to meet the Egg, "Roland’s Cube is in hand, though broken", and Dave wrote: "How to recover Roland from the Cube and what do with St Cloud remains to be decided." <small>(Sic. Oral Histories: Temporal Holdings, 2022-07-17)</small>
+In the battle in which the party stole St. Cloud's ship, Roland was trapped inside his own Cube. <small>(Oral Histories: Temporal Holdings, 2022-04-09)</small> At the climax of the Time of Troubles, :redacted[as [Zeal](/places/zeal/) rose into orbit to meet the Egg,]{label="Where Zeal went at the climax" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} "Roland’s Cube is in hand, though broken", and Dave wrote: "How to recover Roland from the Cube and what do with St Cloud remains to be decided." <small>(Sic. Oral Histories: Temporal Holdings, 2022-07-17)</small>
 
 ## Signature capability — the hunt
 
-Wainwright St. Cloud is a changeling collective with a dozen faces and a private plane: he can be chased across Caer Westphal's rooftops and turn out to be **Dox**, chased into Sigil and turn out to be a tower full of men wearing his face, chased into the deep past and strike from two directions at once.
+Wainwright St. Cloud is a changeling collective with a dozen faces and a private plane: he can be chased across Caer Westphal's rooftops and turn out to be **Dox**, chased into Sigil and turn out to be a tower full of men wearing his face:redacted[, chased into the deep past and strike from two directions at once]{label="Where else St. Cloud can be chased" reason="Obliviated: St. Cloud's flight into the past" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 ## Right now
 
-Roland marches with the muster toward [Netheril](/places/netheril/) and the Egg. The Lady of Pain has told the company what they are for — "It's their destiny to destroy the Traveler" — and the Traveler is Wainwright St. Cloud. <small>(Arc IV Part V.)</small>
+Roland marches with the muster toward [Netheril](/places/netheril/):redacted[ and the Egg]{label="Where else the muster marches" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. The Lady of Pain has told the company what they are for — "It's their destiny to destroy the Traveler" — and the Traveler is Wainwright St. Cloud. <small>(Arc IV Part V.)</small>
 
 **Organizations / Groups:** Temple Holdings LLC · the Knights of the Order
 
@@ -294,8 +294,8 @@ Roland marches with the muster toward [Netheril](/places/netheril/) and the Egg.
 
 **Contacts & Relations:**
 
-- **Wainwright St. Cloud** — the last of the three brothers, and the one still alive. Roland took credit for Carlysle's erasure to his face, over the Palantir, in a conversation neither of them can remember.
-- **Carlysle St. Cloud** — the second brother. Killed at Motherstone; his heart returned, was captured in Roland's Cube, and was thrown with the Palantir into the Obliviator. Obliviated.
+- **Wainwright St. Cloud** — :redacted[the last of the three brothers, and]{label="Wainwright among his brothers" reason="Obliviated with Carlysle St. Cloud" source="sources/dave/2026-12-08-the-forgetting-line.md"} the one still alive. Roland took credit for Carlysle's erasure to his face, over the Palantir, in a conversation neither of them can remember.
+- :redacted[**Carlysle St. Cloud** — the second brother. Killed at Motherstone; his heart returned, was captured in Roland's Cube, and was thrown with the Palantir into the Obliviator. Obliviated.]{label="A relation of Roland's" reason="Obliviated with Carlysle St. Cloud" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 - **Ysmir St. Cloud** — the slaver captain of the *Evening Star*, dead in the wreck of his ship in Arc I. The first of the three.
 - **Roland's father** — the gunsmith of Deschain & Son, murdered. The Company records him as "also found murdered."
 - **Gabrielle** — his mother, who disappeared; her journal turned up on the table beside him in Sigil. Roland rescued her in Sigil.
@@ -306,4 +306,4 @@ Roland marches with the muster toward [Netheril](/places/netheril/) and the Egg.
 
 **Hobbies & Pets:** the pan flute · an albatross named Albert. <small>(Named by Joseph, who played Roland. Oral Histories: Temporal Holdings, 2017-07-13)</small>
 
-**Related:** [Carlysle St. Cloud](/people/carlysle-st-cloud/) · [Wainwright St. Cloud](/people/wainwright-st-cloud/) · [The Three Brothers](/lore/the-three-brothers/) · [The Lexicon](/items/the-lexicon/) · [The Anachron](/items/the-anachron/) · [The Obliviator](/items/the-obliviator/) · [The Palantir](/items/the-palantir/) · [Roland's Cube](/items/rolands-cube/) · [Brother Magnus](/people/brother-magnus/)
+**Related:** :redacted[[Carlysle St. Cloud](/people/carlysle-st-cloud/)]{label="A related record" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} · [Wainwright St. Cloud](/people/wainwright-st-cloud/) · :redacted[[The Three Brothers](/lore/the-three-brothers/)]{label="A related record" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} · [The Lexicon](/items/the-lexicon/) · [The Anachron](/items/the-anachron/) · :redacted[[The Obliviator](/items/the-obliviator/)]{label="A related record" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} · [The Palantir](/items/the-palantir/) · [Roland's Cube](/items/rolands-cube/) · [Brother Magnus](/people/brother-magnus/)

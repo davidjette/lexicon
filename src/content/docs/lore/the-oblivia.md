@@ -57,7 +57,7 @@ The **Oblivia** — the **Forgetting** — is the erasure of knowledge from *mem
 
 ## How it works
 
-Oblivia is produced by the [Obliviator](/items/the-obliviator/), the engine above [Motherstone](/places/motherstone/): "any information that passed within its arcane horizon would be destroyed, not just in that instance, but in the minds of everyone who ever lived." It is believed to be the cause of "the forgetting of Motherstone and the dwarf king that built it" — a city that "went from the capital of the world to entirely forgotten in a day" — the event called **the Betrayal**, planned by **Calix**. The erasure itself was [Stone](/people/stone-infanta-of-discovery/)'s: the Brightmantle Infanta threw himself into the Obliviator so that his wife [Elistrada](/people/elistrae/) would forget him, and that made everything about Motherstone cursed and obliviated knowledge.
+Oblivia is :redacted[produced by the [Obliviator](/items/the-obliviator/), the engine above [Motherstone](/places/motherstone/)]{label="What produces it" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}: "any information that passed within its arcane horizon would be destroyed, not just in that instance, but in the minds of everyone who ever lived." It is believed to be the cause of "the forgetting of Motherstone and the dwarf king that built it" — a city that "went from the capital of the world to entirely forgotten in a day" — the event called **the Betrayal**, planned by **Calix**. The erasure itself was [Stone](/people/stone-infanta-of-discovery/)'s: the Brightmantle Infanta :redacted[threw himself into the Obliviator so that]{label="What Stone did" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} his wife [Elistrada](/people/elistrae/) would forget him, and that made everything about Motherstone cursed and obliviated knowledge.
 
 Mara Mageblood's journal names it inside a lullaby:
 
@@ -71,7 +71,7 @@ An Oblivia is detected by the shape of what is left rather than by anything reme
 
 ## Time is the Obliviator
 
-<small>At the end of time the goddess June states that the gods "created Time itself, to hide those things from him that happen not all at once… **Time is the Obliviator.**" — "him" being her father, the [Leviathan](/lore/the-leviathan/). Consciousness, a self that exists in sequence and forgets as it goes, is by her account the one place the blind devouring god cannot see.</small>
+:redacted[<small>At the end of time the goddess June states that the gods "created Time itself, to hide those things from him that happen not all at once… **Time is the Obliviator.**" — "him" being her father, the [Leviathan](/lore/the-leviathan/). Consciousness, a self that exists in sequence and forgets as it goes, is by her account the one place the blind devouring god cannot see.</small>]{label="What June said of Time" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## The last Obliviation
 

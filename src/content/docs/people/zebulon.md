@@ -75,7 +75,7 @@ Then: "after the queens of Netheril demanded that we open our archives to their 
 
 ## Curtis Washington
 
-Zebulon's master, **Curtis Washington**, was one of the handful of archivists and prophets who knew of the most dangerous devices in the archive. It is from Washington's salvaged notes and readings that Zebulon knows of the great orb that produced an "Obliviation" field — the [Obliviator](/items/the-obliviator/), described by a researcher who never learned its name.
+Zebulon's master, **Curtis Washington**, was one of the handful of archivists and prophets who knew of the most dangerous devices in the archive. It is from Washington's salvaged notes and readings that Zebulon knows :redacted[of the great orb that produced an "Obliviation" field — the [Obliviator](/items/the-obliviator/), described by a researcher who never learned its name]{label="What Zebulon knows of" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 Washington himself has been erased:
 
@@ -109,4 +109,4 @@ On the politics of the region: to the best of Zebulon's knowledge, Memnon was un
 
 Alive as of Arc VI. **The Orcs who served the Chronicle** appear among the allies the Raven Queen brings out of the land of the Dead at the final battle. <small>(End of the Infanta, notes for a final encounter. The record names the group, not Zebulon individually.)</small>
 
-**Related:** [The Chronicle](/items/the-chronicle/) · [The Anachron](/items/the-anachron/) · [The Obliviator](/items/the-obliviator/) · [The Oblivia](/lore/the-oblivia/) · [Arc VI: Time of Troubles](/history/arc-vi-time-of-troubles/)
+**Related:** [The Chronicle](/items/the-chronicle/) · [The Anachron](/items/the-anachron/) · :redacted[[The Obliviator](/items/the-obliviator/) ·]{label="A related article" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} [The Oblivia](/lore/the-oblivia/) · [Arc VI: Time of Troubles](/history/arc-vi-time-of-troubles/)

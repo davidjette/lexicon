@@ -44,11 +44,11 @@ King Arthur and his Knights are an alliance of Arc VI: the human king **Arthur E
 
 ## At the Egg
 
-Their black action is **True Resurrection** cast in a single action: the party can bring one person all the way back, at the cost of Arthur and every knight with him.
+:redacted[Their black action is **True Resurrection** cast in a single action: the party can bring one person all the way back, at the cost of Arthur and every knight with him.]{label="Their black action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**White — Sword of Power: "Deal 30 magical slashing and 10 radiant to target creature within 30 ft."**
+:redacted[**White — Sword of Power: "Deal 30 magical slashing and 10 radiant to target creature within 30 ft."**]{label="Their white action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Land and King: "Cast True Ressurection with a casting time of 1 action." <small>(Sic on "Ressurection".)</small>**
+:redacted[**Black — Land and King: "Cast True Ressurection with a casting time of 1 action." <small>(Sic on "Ressurection".)</small>**]{label="Their black action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 

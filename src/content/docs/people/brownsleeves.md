@@ -61,7 +61,7 @@ campaigns:
 
 *Also known as:* Francois Jean Pedro Brownsleeves · the Short King · Brownsleevesmetra
 
-**Brownsleeves** is a halfling passenger of the *Evening Star* and JL's character in the first session of the [Ages of the Infanta](/lore/temple-holdings-llc/). He died in the hold as the ship went down, trying to free more of the caged slaves kept there. A Brownsleeves from another loop of time came to the Moon in the deep past, ruled part of it as the Short King and taught its people science, and met the party there in [Arc V](/history/arc-v-starfall/). When the party came back to the deep past a second time, the Short King had been seduced by Drefanmetra, [the Waning One](/people/the-waning-one/), and had become his warlock. He joined the party, JL played him in the finale, and he died in the final round of the fight against Cthulhu. The Starfall era has a resort on Selune, the moon of Toril, called [Brownsleeve City](/places/brownsleeve-city/).
+**Brownsleeves** is a halfling passenger of the *Evening Star* and JL's character in the first session of the [Ages of the Infanta](/lore/temple-holdings-llc/). He died in the hold as the ship went down, trying to free more of the caged slaves kept there. A Brownsleeves from another loop of time came to the Moon in the deep past, ruled part of it as the Short King and taught its people science, and met the party there in [Arc V](/history/arc-v-starfall/). When the party came back to the deep past a second time, the Short King had been seduced by Drefanmetra, [the Waning One](/people/the-waning-one/), and had become his warlock. He joined the party, JL played him in the finale, and he died:redacted[ in the final round of the fight against Cthulhu]{label="How he died" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. The Starfall era has a resort on Selune, the moon of Toril, called [Brownsleeve City](/places/brownsleeve-city/).
 
 ## The Evening Star
 
@@ -88,7 +88,7 @@ In the deep past, before the Starfall, the party reached [the Moon](/places/the-
 
 He told them that his own gang had split up when they arrived in the past:
 
-- [Kara](/people/kara/), [Roland](/people/roland-deschain/), [Revan](/people/revan-darkcember/), Stump and [Zanzibar](/people/zanzibar/) went "to steal the power to move the moon into the path of the Leviathan and deflect it back into space";
+- [Kara](/people/kara/), [Roland](/people/roland-deschain/), [Revan](/people/revan-darkcember/), Stump and [Zanzibar](/people/zanzibar/) went "to steal the power to move the moon:redacted[ into the path of the Leviathan and deflect it back into space]{label="Why they would move the moon" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}";
 - [Magnus](/people/brother-magnus/), Cypher, [Yoshi](/people/yoshi/) and [Stoth](/people/stoth-youngglade/) went to find the Aboleth city and stop St. Cloud;
 - [Drefan](/people/drefan/) and Brownsleeves came to warn the moon people to relocate. When Drefan saw what would be destroyed he refused, and left to stop Kara and the others who meant to move the moon. None of them ever returned. Brownsleeves stayed, since the Earth would be destroyed by the blast and he might have a better chance to survive on the Moon.
 
@@ -114,7 +114,7 @@ His pact weapon is **Pewterthorn**. Asked whether Brownsleeves had "a bodega ver
 
 ## Death
 
-JL played Brownsleeves in the finale at [the Egg](/places/the-egg/), and he died in the final round of the fight against Cthulhu. See [Arc VIII — End of the Infanta](/history/arc-viii-end-of-the-infanta/).
+JL played Brownsleeves in the finale:redacted[ at [the Egg](/places/the-egg/)]{label="Where the finale was" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, and he died:redacted[ in the final round of the fight against Cthulhu]{label="How he died" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. See [Arc VIII — End of the Infanta](/history/arc-viii-end-of-the-infanta/).
 
 ## Brownsleeve City
 

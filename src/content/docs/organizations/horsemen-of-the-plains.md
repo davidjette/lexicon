@@ -41,15 +41,15 @@ campaigns:
 
 **Centaur cavalry · The Horsemen Clans · Allies from Arc VI**
 
-The Horsemen of the Plains are the centaur cavalry of the **Horsemen Clans**, allied to the party from Arc VI and present as allies at [the Egg](/places/the-egg/). They allied with the party after it killed **Cyric, the God of Murder**: the party found Memnon massacred and purged by Cyric's Death Knights, "and there is no sound of survivors," and rather than move on, "Party decided to seek revenge on Cyric, teleported to his lair and slayed him! Made allies with the Horsemen of the Dale." <small>(Arc VI, Time of Troubles Part IX.)</small>
+The Horsemen of the Plains are the centaur cavalry of the **Horsemen Clans**, allied to the party from Arc VI and present as allies:redacted[ at [the Egg](/places/the-egg/)]{label="Where the allies stood with the party" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. They allied with the party after it killed **Cyric, the God of Murder**: the party found Memnon massacred and purged by Cyric's Death Knights, "and there is no sound of survivors," and rather than move on, "Party decided to seek revenge on Cyric, teleported to his lair and slayed him! Made allies with the Horsemen of the Dale." <small>(Arc VI, Time of Troubles Part IX.)</small>
 
 The card types them as **Centaur Cavalry**. Their pledge is recorded at Brightmantle's impromptu funeral, where the allies of that era stepped forward one by one with the armies of the world already gathering for the invasion of Netheril. <small>(Arc VII, Leviathan I, "The Throne of Tears.")</small>
 
 ## At the Egg
 
-**White — Rain of Arrows: "A hail of arrows falls, dealing 10d8 piercing to all enemies in a 60 ft radius"**
+:redacted[**White — Rain of Arrows: "A hail of arrows falls, dealing 10d8 piercing to all enemies in a 60 ft radius"**]{label="An ally's action in the final battle" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Thunder Rolls: "Deal 60d10 bludgeoning damage to all creatures in a 60 ft. cone., CON Save 20 or take half"**
+:redacted[**Black — Thunder Rolls: "Deal 60d10 bludgeoning damage to all creatures in a 60 ft. cone., CON Save 20 or take half"**]{label="An ally's action in the final battle" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 

@@ -57,11 +57,11 @@ campaigns:
 
 *Also known as:* the Soul Syphon at Whitehorn
 
-**The Soul Syphon** is one of [the Infernal Machines](/lore/the-infernal-machines/), a device that entraps souls and can carry them into other bodies. Many exist. In the deep past the Grey Sage and the twin queens of Netheril found one and used it to capture and drain the god of death, and later carried it to [Sigil](/places/sigil/); it came to rest at the heart of [the Penteract](/places/the-penteract/) in [Despondos](/places/despondos/), where it drew the souls of the dead to be judged. In the present age the Old Man used a Soul Syphon to trade souls with [Wainwright St. Cloud](/people/wainwright-st-cloud/), and St. Cloud used one to trap the Raven Queen. [Temple Holdings LLC](/lore/temple-holdings-llc/) extracted a Soul Syphon from the tomb at [Whitehorn](/places/whitehorn/) in Arc III, and at [R'lyeh](/places/rlyeh/) the party found thousands of them on the sea floor. When Cypher obliviated the Eldritch Machines and Cthulhu, the Soul Syphon was destroyed.
+**The Soul Syphon** is one of [the Infernal Machines](/lore/the-infernal-machines/), a device that entraps souls and can carry them into other bodies. Many exist. In the deep past the Grey Sage and the twin queens of Netheril found one and used it to capture and drain the god of death, and later carried it to [Sigil](/places/sigil/); it came to rest at the heart of [the Penteract](/places/the-penteract/) in [Despondos](/places/despondos/), where it drew the souls of the dead to be judged. In the present age the Old Man used a Soul Syphon to trade souls with [Wainwright St. Cloud](/people/wainwright-st-cloud/), and St. Cloud used one to trap the Raven Queen. [Temple Holdings LLC](/lore/temple-holdings-llc/) extracted a Soul Syphon from the tomb at [Whitehorn](/places/whitehorn/) in Arc III:redacted[, and at [R'lyeh](/places/rlyeh/) the party found thousands of them on the sea floor]{label="Where the party found more" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. :redacted[When Cypher obliviated the Eldritch Machines and Cthulhu, ]{label="How the Soul Syphon came to be destroyed" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}the Soul Syphon was destroyed.
 
 ## Origin
 
-The Infernal Machines are parts of Zoth's craft and of R'lyeh, scattered over deep time, and their origin is told many ways. <small>(Dave, sources/dave/2026-09-14-temple-holdings-rulings-c1-c10.md)</small> After the raid on Whitehorn Dave told the party: "you did discover the eldritch origin of the soul syphon, some combination of water elemental magick and magic from the far realm (deep)". <small>(Oral Histories: Temporal Holdings, 2018-11-11)</small> The Company's file on the machines holds that they were "built by beings who traveled the border between the Deep Realms of the Astral Sea and the Elemental Plane of Water." <small>(Arc IV, SCTC Archives.)</small>
+The origin of the Infernal Machines is told many ways:redacted[; they are parts of Zoth's craft and of R'lyeh, scattered over deep time]{label="What the Infernal Machines are" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. <small>(Dave, sources/dave/2026-09-14-temple-holdings-rulings-c1-c10.md)</small> After the raid on Whitehorn Dave told the party: "you did discover the eldritch origin of the soul syphon, some combination of water elemental magick and magic from the far realm (deep)". <small>(Oral Histories: Temporal Holdings, 2018-11-11)</small> The Company's file on the machines holds that they were "built by beings who traveled the border between the Deep Realms of the Astral Sea and the Elemental Plane of Water." <small>(Arc IV, SCTC Archives.)</small>
 
 ## Netheril and the god of death
 
@@ -73,7 +73,7 @@ Dave's handwritten Infanta Timeline records the Grey Sage promising the twin que
 
 Dave on what it did there:
 
-> It used to be that the Mammon Machine and the Soul Syphon were are the heart of the Penteract, located at Sigil/Dis inside Despondos, a great labyrinth in the Shadowfell
+> It used to be that :redacted[the Mammon Machine and ]{label="A second machine at the heart of the Penteract" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}the Soul Syphon were are the heart of the Penteract, located at Sigil/Dis inside Despondos, a great labyrinth in the Shadowfell
 
 > It’s power drew apostolic souls from the dead through the maze and into the syphon, where Thanatos (and later the Raven Queen) divided them into their heavens and hells
 
@@ -81,7 +81,7 @@ Dave on what it did there:
 
 ## St. Cloud and the Raven Queen
 
-Three steps in the Infanta Timeline's column for the present age turn on the machine: "Old Man uses Soul Syphon to trade souls w/ WSC"; "Use Revan's father to get other soul syphon + anachron"; and "Use SS to trap Raven Queen." <small>(The Infanta Timeline, in Dave's hand.)</small> In the first, the Old Man is the previous loop's St. Cloud; in the last, the Raven Queen was trapped in a mortal child. See [the Three Brothers](/lore/the-three-brothers/), [House Nimbus](/organizations/house-nimbus/) and [Marcus](/people/marcus/).
+Three steps in the Infanta Timeline's column for the present age turn on the machine: "Old Man uses Soul Syphon to trade souls w/ WSC"; "Use Revan's father to get other soul syphon + anachron"; and "Use SS to trap Raven Queen." <small>(The Infanta Timeline, in Dave's hand.)</small> In the first, the Old Man is the previous loop's St. Cloud; in the last, the Raven Queen was trapped in a mortal child. See :redacted[[the Three Brothers](/lore/the-three-brothers/),]{label="A related article" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} [House Nimbus](/organizations/house-nimbus/) and [Marcus](/people/marcus/).
 
 The players pieced part of this together in Arc III. JL, who played Zanzibar: "We know St Cloud used one underground beneath Anorak Mts (I think?) to suck the Goddess of Death’s soul out of the heavens and into the body of a human." Dave: "Yes that’s one". <small>(Oral Histories: Temporal Holdings, 2019-03-03)</small>
 
@@ -97,7 +97,7 @@ The party attacked Whitehorn, "fought a Horned Devil, a Chain Devil (cast planar
 
 <small>(Oral Histories: Temporal Holdings, 2018-11-11)</small>
 
-At [Motherstone](/places/motherstone/), when the Anachron arrived, "Pim has spent much of his time studying the new device, comparing it with the Soul Syphon and the Obliviator. They are absolutely made by the same people with the same magics." <small>(Arc III Part XII.)</small> See [Pim](/people/pim/).
+At [Motherstone](/places/motherstone/), when the Anachron arrived, "Pim has spent much of his time studying the new device, comparing it with the Soul Syphon:redacted[ and the Obliviator]{label="A second device Pim compared" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. They are absolutely made by the same people with the same magics." <small>(Arc III Part XII.)</small> See [Pim](/people/pim/).
 
 ## The Company's file
 
@@ -112,12 +112,14 @@ See [the Sword Coast Trading Company](/organizations/sword-coast-trading-company
 
 ## R'lyeh
 
+:::redacted{label="What the party found on the sea floor" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 At [Starfall](/history/arc-v-starfall/) the party flew into a whirlpool in the deep past. On the sea floor were glowing pods, "each with a bear, or giant lizard, or rodent, or cat, and boring through a hole in their brain stem, a needle attached to the end of a Soul Syphon. Thousands upon thousands are arrayed across the ocean floor, incapacitated and penetrated by this eldritch contraption. At the ends of a handful of them, you see the carcasses of dead Aboleths, killed in the act of transferring their consciousness into the body of a primitive mammal or reptile." A chain of explosions had destroyed hundreds of the Syphons, and a handful of the animals swam free. <small>(Arc V, Starfall Part V.)</small>
 
 Inside the ship at R'lyeh, "Conspicuous are giant Soul Syphon apparatus with ape-like creatures plugged in through their brains." St. Cloud, found there with the Anachron, told the party: "I’ve freed the races enslaved by the abominations. They will go on to form every mortal race, except for yours, young Gallidan." <small>(Arc V, Starfall Part V.)</small>
+:::
 
 ## Destroyed
 
-When Cypher obliviated the Eldritch Machines and Cthulhu at the end of the Infanta, the mechanisms of death were remade. Dave: "Souls would now be free to roam more along the lines of natural forces, and the influence of the eldritch machines disappear". <small>(Oral Histories: The Inevitables, 2023-12-02)</small> In the order that followed there was "no obliviator in existence and with the soul siphon and mammon machine destroyed, the natural convection of apostolic souls create balance between the gods and devils", with the Raven Queen "disbursing souls according to their allegiances". <small>(Oral Histories: The Inevitables, 2024-01-21)</small>
+:redacted[When Cypher obliviated the Eldritch Machines and Cthulhu at the end of the Infanta, ]{label="Why the mechanisms of death were remade" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}the mechanisms of death were remade. Dave: "Souls would now be free to roam more along the lines of natural forces, and the influence of the eldritch machines disappear". <small>(Oral Histories: The Inevitables, 2023-12-02)</small> In the order that followed there was ":redacted[no obliviator in existence and with the soul siphon and mammon machine destroyed, ]{label="What was gone" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}the natural convection of apostolic souls create balance between the gods and devils", with the Raven Queen "disbursing souls according to their allegiances". <small>(Oral Histories: The Inevitables, 2024-01-21)</small>
 
-**Related:** [The Infernal Machines](/lore/the-infernal-machines/) · [Whitehorn](/places/whitehorn/) · [The Penteract](/places/the-penteract/) · [Despondos](/places/despondos/) · [The Mammon Machine](/items/the-mammon-machine/) · [The Obliviator](/items/the-obliviator/) · [The Anachron](/items/the-anachron/)
+**Related:** [The Infernal Machines](/lore/the-infernal-machines/) · [Whitehorn](/places/whitehorn/) · [The Penteract](/places/the-penteract/) · [Despondos](/places/despondos/) · :redacted[[The Mammon Machine](/items/the-mammon-machine/) · [The Obliviator](/items/the-obliviator/) ·]{label="Related articles" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} [The Anachron](/items/the-anachron/)

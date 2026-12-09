@@ -49,11 +49,11 @@ campaigns:
 
 *Also known as:* Carl's Jr. and the Drow
 
-**Carls Jr and the Drow** are what is left of the Carls, a drow noble house reduced to its hardiest survivors in the Underdark, and an allied people of the final battle at the Egg. The line was once numerous enough to fill a tower and was worn away over generations in far-flung planes, foolish quests and botched robberies, until the survivors hid themselves away underground. **Carls Jr** leads them. At [Brightmantle](/people/brightmantle/)'s funeral the house pledged itself to the rightful heir of **Onyxbane**.
+**Carls Jr and the Drow** are what is left of the Carls, a drow noble house reduced to its hardiest survivors in the Underdark, and an allied people of the final battle:redacted[ at the Egg]{label="Where the final battle was" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}. The line was once numerous enough to fill a tower and was worn away over generations in far-flung planes, foolish quests and botched robberies, until the survivors hid themselves away underground. **Carls Jr** leads them. At [Brightmantle](/people/brightmantle/)'s funeral the house pledged itself to the rightful heir of **Onyxbane**.
 
 ## The decline of the house
 
-The family's decline is told twice over. The card gives the long attrition — a tower full of them, then isolation in far-flung planes, foolish quests and botched robberies. [Marcus](/people/marcus/) supplies a closer view of one of them: "Carls III probably died 300 years ago. Her ghost is still as racist as ever." <small>(Arc IV, The Infernal Machines, Part V, on a lich's phylactery in Stonecypher's trunk.)</small>
+The family's decline is told twice over. The card gives the long attrition — a tower full of them, then isolation in far-flung planes, foolish quests and botched robberies. [Marcus](/people/marcus/) supplies a closer view of one of them: "Carls III probably died 300 years ago. Her ghost is still as racist as ever." :redacted[<small>(Arc IV, The Infernal Machines, Part V, on a lich's phylactery in Stonecypher's trunk.)</small>]{label="Source of Marcus's remark" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 > The whole tower was full of them, but one by one the family found itself isolated in far flung planes, dying in foolish quests, botched robberies, you name it. The heartiest hid away in the Underdark.
 
@@ -95,9 +95,9 @@ The house's pledge is recorded at [Brightmantle](/people/brightmantle/)'s improm
 
 ## At the Egg
 
-**White — Light of the Dark: "Cast Darkness without concentration. You can see through this Darkness."**
+:redacted[**White — Light of the Dark: "Cast Darkness without concentration. You can see through this Darkness."**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Spider Queens Venom: "Creature w/i 120 ft. makes DC 30 Con save or takes 20d8 poison damage and is poisoned, blinded, and paralyzed for 1 min."**
+:redacted[**Black — Spider Queens Venom: "Creature w/i 120 ft. makes DC 30 Con save or takes 20d8 poison damage and is poisoned, blinded, and paralyzed for 1 min."**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 

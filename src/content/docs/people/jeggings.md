@@ -43,9 +43,9 @@ campaigns:
 
 <small>— Jeggings' Ally Card, condensing his debrief in Arc III, The Age of the Infanta, Part IV. Sic on "Aunuroch", the spelling used there for Anauroch.</small>
 
-**Human sailor · Boatswain and Chief Engineer of the *Arielle* · Died; ally at the Egg as undead**
+**Human sailor · Boatswain and Chief Engineer of the *Arielle* · Died; ally:redacted[ at the Egg]{label="Where he fought" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} as undead**
 
-Jeggings is a human sailor, Boatswain and Chief Engineer of the **Arielle**. He served aboard [Wainwright St. Cloud](/people/wainwright-st-cloud/)'s personal vessel and stayed with the ship when the party took it and renamed it, and his debrief gave the party their first account of St. Cloud's movements — the hunt for the child in the horse valley, the low cruises over the Aunuroch Desert, and the failed rescue on the Dragon Coast. He died, and returned out of the land of the Dead as an undead ally at the Egg.
+Jeggings is a human sailor, Boatswain and Chief Engineer of the **Arielle**. He served aboard [Wainwright St. Cloud](/people/wainwright-st-cloud/)'s personal vessel and stayed with the ship when the party took it and renamed it, and his debrief gave the party their first account of St. Cloud's movements — the hunt for the child in the horse valley, the low cruises over the Aunuroch Desert, and the failed rescue on the Dragon Coast. He died, and returned out of the land of the Dead as an undead ally:redacted[ at the Egg]{label="Where he fought" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 ## How the party encountered him
 
@@ -67,11 +67,11 @@ He returns out of the land of the Dead at the final battle, second of the named 
 
 ## At the Egg
 
-**White — Stab:** "Deal 5 piercing to a cr. in melee range."
+:redacted[**White — Stab:** "Deal 5 piercing to a cr. in melee range."]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Scramble the Core:** "Four elementals appear momentarily and deal 10d8 each of fire, cold, lightning and bludgeoning damage to all creatures within 90 ft."
+:redacted[**Black — Scramble the Core:** "Four elementals appear momentarily and deal 10d8 each of fire, cold, lightning and bludgeoning damage to all creatures within 90 ft."]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-<small>His white action is the weakest in the set and his black action one of the strongest. St. Cloud scrambled the core of the [Anachron](/items/the-anachron/) at Starfall.</small>
+:redacted[<small>His white action is the weakest in the set and his black action one of the strongest. St. Cloud scrambled the core of the [Anachron](/items/the-anachron/) at Starfall.</small>]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 

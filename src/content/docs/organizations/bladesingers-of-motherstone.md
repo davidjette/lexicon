@@ -45,11 +45,11 @@ The **Bladesingers of Motherstone** are the warrior order of the **Lusmundii** �
 
 ## At the Egg
 
-**White — Enchant Weapon: "+3 to attack/damage of a weapon until end of your next turn."**
+:redacted[**White — Enchant Weapon: "+3 to attack/damage of a weapon until end of your next turn."**]{label="An ally's action in the final battle" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Wrath of the Gildergreen: "A giant tree appears w/i 120 feet, restrains a creature, STR 30/turn."**
+:redacted[**Black — Wrath of the Gildergreen: "A giant tree appears w/i 120 feet, restrains a creature, STR 30/turn."**]{label="An ally's action in the final battle" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-<small>The black action calls up the Gildergreen, the mythal-tree of the elves that shelters the Infanta in Arc I.</small>
+:redacted[<small>The black action calls up the Gildergreen, the mythal-tree of the elves that shelters the Infanta in Arc I.</small>]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 

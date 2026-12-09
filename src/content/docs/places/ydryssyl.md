@@ -53,8 +53,8 @@ campaigns:
 1. **Ydryssyl** grows from the godseed. The [Moon](/lore/moonstone/) forms from crystalized starlight in orbit with it.
 2. **Dragons evolve here as native creatures.** They are the only ones who are from here. <small>(Which is what the [Metallic Elder Dragons](/organizations/metallic-elder-dragons/) mean: "Dragons were the rulers of the material plane. Even after the Aboleth arrived, they could only hold the seas. The skies belonged to Bahamut.")</small>
 3. Fae evolve on Ydryssyl and the Moon. The **Banefae** hunt Changelings and cross into Ydryssyl.
-4. **The Aboleth and Zoth arrive through a portal through the plane of water**, fleeing [Cthulhu](/lore/the-leviathan/) in the deep realm. They are refugees.
-5. The Aboleth **inject Elemental Magic into apes and creatures, forming the mortal races**, and build [R'lyeh](/places/rlyeh/) around the dormant Zoth and his ship.
+4. **The Aboleth :redacted[and Zoth]{label="Who came with the Aboleth" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} arrive through a portal through the plane of water**:redacted[, fleeing [Cthulhu](/lore/the-leviathan/) in the deep realm]{label="What the Aboleth fled" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. They are refugees.
+5. The Aboleth **inject Elemental Magic into apes and creatures, forming the mortal races**, and build [R'lyeh](/places/rlyeh/):redacted[ around the dormant Zoth and his ship]{label="What R'lyeh was built around" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 6. **Cthulhu follows.**
 
 ## The death of the tree
@@ -69,6 +69,6 @@ The [timeline](/lore/the-infanta-timeline/) records what the impact left behind:
 
 The gods of the realm are "the split soul of the Star Child, whose name was Zoth-Ommog," and so are mortal souls. Everything living on the corpse of the tree is a fragment of the passenger who was fleeing the thing that killed it. <small>(Arc V Part VI.)</small>
 
-At the end of time, Chronocypher sees it whole: "the craft around you falls away, revealing the immense and graceful curve of Ydryssl, its branches arching into space." <small>(Sic. Arc V, Starfall Part VI.)</small>
+At the end of time, :redacted[Chronocypher]{label="Who saw the tree whole" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} sees it whole: "the craft around you falls away, revealing the immense and graceful curve of Ydryssl, its branches arching into space." <small>(Sic. Arc V, Starfall Part VI.)</small>
 
-**Related:** [The Egg](/places/the-egg/) · [The Leviathan](/lore/the-leviathan/) · [R'lyeh](/places/rlyeh/) · [Sigil](/places/sigil/) · [The Infanta Timeline](/lore/the-infanta-timeline/) · [Metallic Elder Dragons](/organizations/metallic-elder-dragons/)
+**Related:** :redacted[[The Egg](/places/the-egg/)]{label="A related record" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} · :redacted[[The Leviathan](/lore/the-leviathan/)]{label="A related record" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} · [R'lyeh](/places/rlyeh/) · [Sigil](/places/sigil/) · [The Infanta Timeline](/lore/the-infanta-timeline/) · [Metallic Elder Dragons](/organizations/metallic-elder-dragons/)

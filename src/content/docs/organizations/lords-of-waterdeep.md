@@ -51,9 +51,9 @@ campaigns:
 
 <small>— the Lords of Waterdeep Ally Card, which prints both halves of the exchange. Sic on "dont"; WSC is Wainwright St. Cloud.</small>
 
-**Masked nobles · The city of Waterdeep · Allies at the Egg**
+**Masked nobles · The city of Waterdeep · Allies :redacted[at the Egg]{label="Where the allies stood with the party" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}**
 
-The Lords of Waterdeep are the masked nobility of the city of Waterdeep, and allies of the party at [the Egg](/places/the-egg/). Their card preserves the exchange in which they told [St. Cloud](/people/wainwright-st-cloud/) that the law binds gods too, and his reply.
+The Lords of Waterdeep are the masked nobility of the city of Waterdeep, and allies of the party:redacted[ at [the Egg](/places/the-egg/)]{label="Where the allies stood with the party" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. Their card preserves the exchange in which they told [St. Cloud](/people/wainwright-st-cloud/) that the law binds gods too, and his reply.
 
 "The unmasked Lord of Waterdeep allows for free trade," Dave told the party in Arc III. <small>(Oral Histories: Temporal Holdings, 2018-10-15)</small>
 
@@ -69,9 +69,9 @@ Their card type is **Land Creature — Masked Nobles**.
 
 ## At the Egg
 
-**White — Siege Attack: "Deal 10d10 bludgeoning split among up to 5 creatures within 120 ft."**
+:redacted[**White — Siege Attack: "Deal 10d10 bludgeoning split among up to 5 creatures within 120 ft."**]{label="An ally's action in the final battle" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — City of Splendor: "Create five Griffon mounts for allies within 120 ft. The griffons are permanent."**
+:redacted[**Black — City of Splendor: "Create five Griffon mounts for allies within 120 ft. The griffons are permanent."**]{label="An ally's action in the final battle" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Dead Man's Hand
 

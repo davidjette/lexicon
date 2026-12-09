@@ -66,7 +66,7 @@ campaigns:
   - ages-of-the-infanta
 ---
 
-> You traveled back in time countless times, you saved me and my entire race as a child with Time Bending magic, saved the planet by moving the moon into the path of the Evening Star, left me with the greatest gift I'd ever received (the Tudix Cube), hunted the Traveler across the epochs, sacrificed yourself in multiple lifetimes, tracked me down to reignite my desire to destroy the greatest evil, solved my greatest dungeon, defeated my mortal enemies, and you are the mother of my Egg. I am with you to the end.
+> You traveled back in time countless times, you saved me and my entire race as a child with Time Bending magic, saved the planet by moving the moon:redacted[ into the path of the Evening Star]{label="Where the moon was moved" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, left me with the greatest gift I'd ever received (the Tudix Cube), hunted the Traveler across the epochs, sacrificed yourself in multiple lifetimes, tracked me down to reignite my desire to destroy the greatest evil, solved my greatest dungeon, defeated my mortal enemies, and you are the mother of my Egg. I am with you to the end.
 
 <small>— Tylerjynex's pledge at [Brightmantle](/people/brightmantle/)'s funeral, Arc VII, Leviathan I. The longest pledge any ally gives. "Solved my greatest dungeon" is [the Penteract](/places/the-penteract/).</small>
 
@@ -82,7 +82,7 @@ Tylerjynex is the great Copper Dragon of the Snowy Mountain and the lord of [Mot
 
 In antiquity he built the Penteract with **the god of puzzles**: an impossible labyrinth around the fragment at the Heart of Dis, to keep the **Banefae** and the **Netherese** from taking the Seat of Death. It lets the dead through, because they have an eternity, and stops everyone else.
 
-His partner in that work was Dae, the Infanta of Puzzles, whom he and his wife [Alen Tudyx](/people/alen-tudyx/) had adopted and raised. As Peter Glans he had bought a puzzle box in his past, and he showed it to Dae. Dae answered with a harder and more surprising box, which the Queen had made in quantity and which Cormanthor came to call the [Tudyx Cube](/items/the-tudyx-cube/). The Penteract is a grander form of the same idea: a five-dimensional demiplane that he and Dae made to encase the Mammon Machine and the Soul Syphon, to keep the Infanta from reaching them and to end the wars over the power of Death. <small>(Dave, sources/dave/2026-10-08-tudyx-cube-spine.md)</small>
+His partner in that work was Dae, the Infanta of Puzzles, whom he and his wife [Alen Tudyx](/people/alen-tudyx/) had adopted and raised. As Peter Glans he had bought a puzzle box in his past, and he showed it to Dae. Dae answered with a harder and more surprising box, which the Queen had made in quantity and which Cormanthor came to call the [Tudyx Cube](/items/the-tudyx-cube/). The Penteract is a grander form of the same idea: a five-dimensional demiplane that he and Dae made to encase :redacted[the Mammon Machine and ]{label="What else the Penteract encases" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}the Soul Syphon, to keep the Infanta from reaching them and to end the wars over the power of Death. <small>(Dave, sources/dave/2026-10-08-tudyx-cube-spine.md)</small>
 
 ## Motherstone was his
 

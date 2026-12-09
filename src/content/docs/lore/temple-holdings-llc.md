@@ -77,7 +77,7 @@ campaigns:
 
 *Played as:* **Ages of the Infanta** · *Also known as:* Temple Holdings · the Temple Holdings chronicle, after the party's company, Temple Holdings LLC · Temporal Holdings, the company's name after the end of the game
 
-**Temple Holdings LLC** is the founding campaign of the [Infantaverse](/lore/the-infantaverse/), played as **Ages of the Infanta** and named for the holding company the party formed when they bought the derelict Old Temple at [Harloch](/places/harloch/). Over eight arcs between 1481 and 1492 DR it follows a band of shipwreck survivors who become the guardians of a reborn goddess, and are carried by that charge across the world, into the deep past, and at last into the heart of a waking god — ending the Age of the Infanta with the act of forgetting the setting calls the [Oblivia](/lore/the-oblivia/).
+**Temple Holdings LLC** is the founding campaign of the [Infantaverse](/lore/the-infantaverse/), played as **Ages of the Infanta** and named for the holding company the party formed when they bought the derelict Old Temple at [Harloch](/places/harloch/). Over eight arcs between 1481 and 1492 DR it follows a band of shipwreck survivors who become the guardians of a reborn goddess, and are carried by that charge across the world:redacted[, into the deep past, and at last into the heart of a waking god]{label="Where the charge carried them" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} — ending the Age of the Infanta with the act of forgetting the setting calls the [Oblivia](/lore/the-oblivia/).
 
 ## Where the name comes from
 
@@ -85,7 +85,7 @@ The name comes from a property purchase. Midway through the first arc, the garri
 
 ## The company
 
-The founders are shipwreck survivors rather than a fellowship. Knighted together at Leftfork as the **Lusmundi, the light of the world**, and the **Champions of the Evening Star**, the roll of honour reads: [Kara](/people/kara/), [Roland](/people/roland-deschain/), [Yoshi](/people/yoshi/), **Denver**, [Fulori](/people/fulori-splitheel/), [Drefan](/people/drefan/), [Viceroy Couch](/people/cuthbert-couch/) and [Brother Magnus](/people/brother-magnus/). Later arcs bring in [Zanzibar](/people/zanzibar/) of Cormyr, the rogue [Stoth Youngglade](/people/stoth-youngglade/), the [traveling healer](/people/the-traveling-healer/) who found the mountain, Revan, Chronocypher, [Brownsleeves](/people/brownsleeves/) and Stonecypher.
+The founders are shipwreck survivors rather than a fellowship. Knighted together at Leftfork as the **Lusmundi, the light of the world**, and the **Champions of the Evening Star**, the roll of honour reads: [Kara](/people/kara/), [Roland](/people/roland-deschain/), [Yoshi](/people/yoshi/), **Denver**, [Fulori](/people/fulori-splitheel/), [Drefan](/people/drefan/), [Viceroy Couch](/people/cuthbert-couch/) and [Brother Magnus](/people/brother-magnus/). Later arcs bring in [Zanzibar](/people/zanzibar/) of Cormyr, the rogue [Stoth Youngglade](/people/stoth-youngglade/), the [traveling healer](/people/the-traveling-healer/) who found the mountain, Revan, :redacted[Chronocypher, ]{label="A later member" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}[Brownsleeves](/people/brownsleeves/):redacted[ and Stonecypher]{label="A later member" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 After the party took the airship, Jenny, who played Kara, proposed merging their marine and aeronautical companies as "HAM LLC", and Dave ruled: "If Temple Holdings makes the loan to HAM, LLC it can have recourse to the assets of HAM and interest". The crew's insurance came from the **First Harloch Trust**, "started by the girl you guys saved from the brothel". Dave reminded the table: "please remember that you are effectively 50% owners of the First Harloch Trust which you bankrolled with 1/2 of your holdings, so you are major shareholders in the second of two banks in the whole world", and "You already have a monopoly on Moonstone". He added: "boats are a money sink in all realities". <small>(Oral Histories: Temporal Holdings, 2018-10-15)</small>
 
@@ -98,13 +98,13 @@ During a week-long downtime in the sixth arc, Magnus and Kara "invested in a cas
 ## The eight arcs
 
 1. [**Hope in Exile**](/history/arc-i-hope-in-exile/) — shipwreck on the Moonshae, the infant goddess, and the long road home.
-2. [**Motherstone**](/history/arc-ii-motherstone/) — the buried crystal city, the Lexicon and the Obliviator, and the betrayal that erased a kingdom.
+2. [**Motherstone**](/history/arc-ii-motherstone/) — the buried crystal city, the Lexicon:redacted[ and the Obliviator]{label="What else lay under Motherstone" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, and the betrayal that erased a kingdom.
 3. [**Age of the Infanta**](/history/arc-iii-age-of-the-infanta/) — a goddess enthroned, a moonstone empire, and the race to seize the god-children awakening across Faerûn.
 4. [**The Infernal Machines**](/history/arc-iv-the-infernal-machines/) — into Sigil to break the Company, and the truth of what Wainwright St. Cloud is.
-5. [**Starfall**](/history/arc-v-starfall/) — the deep past and the end of time, and the secret that Time itself is the Obliviator.
+5. [**Starfall**](/history/arc-v-starfall/) — :redacted[the deep past and the end of time, and the secret that Time itself is the Obliviator]{label="What the fifth arc is about" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 6. [**Time of Troubles**](/history/arc-vi-time-of-troubles/) — a rewritten past, the legends of Camelot and Avalon, and the moonblades remembering.
 7. [**Leviathan**](/history/arc-vii-leviathan/) — a god's death, the muster of every ally across every age, and the march on [Netheril](/places/netheril/).
-8. [**End of the Infanta**](/history/arc-viii-end-of-the-infanta/) — the last battle inside the Egg, and the Wish that becomes the Oblivia.
+8. [**End of the Infanta**](/history/arc-viii-end-of-the-infanta/) — :redacted[the last battle inside the Egg, and the Wish that becomes the Oblivia]{label="What the eighth arc is about" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 Of the first arc Dave said: "we get to free slaves and fight fantasy racists, I think its apt" <small>(Oral Histories: Temporal Holdings, 2017-08-15)</small>, and "I'm basically doing Wishbone with swords" <small>(Oral Histories: Temporal Holdings, 2017-09-07)</small>.
 
@@ -120,21 +120,21 @@ The first page of a missing explorer's journal states:
 
 <small>— [Mara Mageblood's](/people/mara-mageblood/) Journal</small>
 
-What the campaign uncovers follows from that missing piece: a machine that deletes information from every mind that ever held it, a mage who buried a kingdom's memory to hide from a blind god, a Company that reverse-engineered the machine into consumer goods, and — at the end of time — the revelation that Time itself is the same device on a cosmic scale, invented by a fragmented god-child to hide its consciousness from a father who devours by remembering.
+:redacted[What the campaign uncovers follows from that missing piece: a machine that deletes information from every mind that ever held it, a mage who buried a kingdom's memory to hide from a blind god, a Company that reverse-engineered the machine into consumer goods, and — at the end of time — the revelation that Time itself is the same device on a cosmic scale, invented by a fragmented god-child to hide its consciousness from a father who devours by remembering.]{label="What the campaign uncovers" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## The antagonists
 
-**Adversaries:** [Wainwright St. Cloud](/people/wainwright-st-cloud/) and the Sword Coast Trading Company · [Calix the Betrayer](/people/calix/) · Queen Maab and the Forsworn · Ayror and the machines of [Motherstone](/places/motherstone/) · Flex Gimble · Mannemarco, the King of Worms · Morgana La Fay and Mordred · the Netherese queens · and behind all of them, **Cthulhu, the [Leviathan](/lore/the-leviathan/)**.
+**Adversaries:** [Wainwright St. Cloud](/people/wainwright-st-cloud/) and the Sword Coast Trading Company · [Calix the Betrayer](/people/calix/) · Queen Maab and the Forsworn · Ayror and the machines of [Motherstone](/places/motherstone/) · Flex Gimble · Mannemarco, the King of Worms · Morgana La Fay and Mordred · the Netherese queens:redacted[ · and behind all of them, **Cthulhu, the [Leviathan](/lore/the-leviathan/)**]{label="Who stood behind them all" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 Mannemarco, the King of Worms, whom the party defeated in the Underglow in the second arc <small>(Oral Histories: Temporal Holdings, 2018-05-12)</small>, and **Peter Glans** of the sixth arc, "the King of the Wyrms from Kara’s latest vision" <small>(Oral Histories: Temporal Holdings, 2021-05-27)</small>, are two different people with two different titles.
 
 ## The auction
 
-When St. Cloud fled the "present" into the past, the assets of the St. Cloud Trading Company, the Company he left behind in [Sigil](/places/sigil/), went up for auction. The party made a group bid, but [Revan Darkcember](/people/revan-darkcember/) bid in secret and beat it: Temple Holdings LLC lost the auction to [Nimbus Corp](/organizations/nimbus-corp/), which was "the Company" from then on, and the Company of [Dead Man's Hand](/lore/dead-mans-hand/).
+:redacted[When St. Cloud fled the "present" into the past, ]{label="When the auction was held" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}the assets of the St. Cloud Trading Company, the Company he left behind in [Sigil](/places/sigil/), went up for auction. The party made a group bid, but [Revan Darkcember](/people/revan-darkcember/) bid in secret and beat it: Temple Holdings LLC lost the auction to [Nimbus Corp](/organizations/nimbus-corp/), which was "the Company" from then on, and the Company of [Dead Man's Hand](/lore/dead-mans-hand/).
 
 ## How it ends
 
-It ends by deleting itself. The heroes beat the god's head to nothing, touch it with an Obliviator, and spend a final Wish in the six seconds before the negation shockwave — choosing what the world forgets, on the condition that they themselves are forgotten "in all but the vaguest terms." Whether the party keeps the memory or spends it, the Age of the Infanta is over and the Leviathan is unwritten. Every later campaign in the Infantaverse takes place in the hole this one left.
+It ends by deleting itself. The heroes beat the god's head to nothing, touch it with an Obliviator, and spend a final Wish in the six seconds before the negation shockwave — choosing what the world forgets, on the condition that they themselves are forgotten "in all but the vaguest terms." :redacted[Whether the party keeps the memory or spends it, ]{label="What the party chose" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}the Age of the Infanta is over:redacted[ and the Leviathan is unwritten]{label="What else ended" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. Every later campaign in the Infantaverse takes place in the hole this one left.
 
 ## The Bank of Harloch and Temporal Holdings
 

@@ -43,11 +43,11 @@ campaigns:
   - ages-of-the-infanta
 ---
 
-**Elf wizard · Headmaster of Abjuration, Grand-Magus of the Arcaneum · Died at the Arcaneum; ally at the Egg as undead**
+**Elf wizard · Headmaster of Abjuration, Grand-Magus of the Arcaneum · Died at the Arcaneum; ally:redacted[ at the Egg]{label="Where he stood as an ally" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"} as undead**
 
 *Also known as:* Holden Tudiks · Grand-Magus Tudiks
 
-**Holden Tudyx** was an elf wizard, Headmaster of Abjuration and Grand-Magus of the [Arcaneum](/lore/arcaneum-campaign/). He and his team were ambushed by the Doomers during their seizure of the school, and the party reached him gravely cursed and dying in the middle of a war-wizard battle, where he named five Sephiroth and warned that they were trying to turn [the Anachron](/items/the-anachron/) on. He travelled with the party through Parts IX and X, and died as collateral in the finale at the Arcaneum. He returned out of the land of the Dead at the final battle as the third of the named dead the Raven Queen brought, and stood as an ally at the Egg.
+**Holden Tudyx** was an elf wizard, Headmaster of Abjuration and Grand-Magus of the [Arcaneum](/lore/arcaneum-campaign/). He and his team were ambushed by the Doomers during their seizure of the school, and the party reached him gravely cursed and dying in the middle of a war-wizard battle, where he named five Sephiroth and warned that they were trying to turn [the Anachron](/items/the-anachron/) on. He travelled with the party through Parts IX and X, and died as collateral in the finale at the Arcaneum. He returned out of the land of the Dead at the final battle as the third of the named dead the Raven Queen brought, and stood as an ally:redacted[ at the Egg]{label="Where he stood as an ally" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 > Hod, Tipheret, Hesed, Binah, Keter. Theyre trying to turn it on. Gods help us all.
 
@@ -65,7 +65,7 @@ Holden survived the encounter and travelled with the party, still cursed, throug
 
 ## What he was warning about
 
-The Anachron. The same sequence carries [Celion](/people/celion/)'s message to Kara — "You have to stop them from activating the Anachron. They can useiti to break time and open a wound in the world so great that nothing will survive" <small>(sic on "useiti")</small> — and Archmage Valen's own statement that "We've tried everything to try and turn it on." <small>(The five names he gives — Hod, Tipheret, Hesed, Binah, Keter — are Sephiroth of the Kabbalistic Tree of Life. What they refer to is not explained.)</small>
+The Anachron. The same sequence carries [Celion](/people/celion/)'s message to Kara — "You have to stop them from activating the Anachron.:redacted[ They can useiti to break time and open a wound in the world so great that nothing will survive]{label="What Celion warned of" reason="Obliviated: the Anachron's lost power" source="sources/dave/2026-12-08-the-forgetting-line.md"}" <small>(sic on "useiti")</small> — and Archmage Valen's own statement that "We've tried everything to try and turn it on." <small>(The five names he gives — Hod, Tipheret, Hesed, Binah, Keter — are Sephiroth of the Kabbalistic Tree of Life. What they refer to is not explained.)</small>
 
 ## The Tudix family
 
@@ -77,9 +77,9 @@ He returns out of the land of the Dead at the final battle, third of the named d
 
 ## At the Egg
 
-**White — Nature's Healing:** "Heal up to 4d10+40 HP among any number of creatures w/i 90 ft"
+:redacted[**White — Nature's Healing:** "Heal up to 4d10+40 HP among any number of creatures w/i 90 ft"]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Forget the Balls:** "Cast Feeblemind as a reaction."
+:redacted[**Black — Forget the Balls:** "Cast Feeblemind as a reaction."]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 

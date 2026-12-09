@@ -42,9 +42,9 @@ campaigns:
   - ages-of-the-infanta
 ---
 
-**Human · Captain of the *Evening Star* · Slaver · The youngest of the three brothers · Dead (Arc I)**
+**Human · Captain of the *Evening Star* · Slaver · :redacted[The youngest of the three brothers ·]{label="His place among his brothers" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} Dead (Arc I)**
 
-**Ysmir St. Cloud** was a human ship's captain and slaver, the youngest of the [three brothers](/lore/the-three-brothers/) and the first of them to die. Under the terms of the Black Book he "wished to be the greatest ship captain in the realm, and so the book gave him a magical sextant that granted him that renown." He captained the *Evening Star* on a celebrated thirty-year record of safe passage worked by an enslaved dark-elf Navigator and the sextant, carried wood-elf slaves and the sarcophagus of Daenan Gallidann in Deep Storage, and died in the wreck of his own ship in Arc I.
+**Ysmir St. Cloud** was a human ship's captain and slaver:redacted[, the youngest of the [three brothers](/lore/the-three-brothers/) and the first of them to die]{label="His place among his brothers" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. :redacted[Under the terms of the Black Book he "wished to be the greatest ship captain in the realm, and so the book gave him a magical sextant that granted him that renown."]{label="Where his sextant came from" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} He captained the *Evening Star* on a celebrated thirty-year record of safe passage worked by an enslaved dark-elf Navigator and the sextant, carried wood-elf slaves and the sarcophagus of Daenan Gallidann in Deep Storage, and died in the wreck of his own ship in Arc I.
 
 <small>The instrument is called the **Silver Sextant**, and in the Arc I session text the **Quicksilver Sextant**. Both names are on the record.</small>
 
@@ -58,7 +58,7 @@ Below the cargo, in Deep Storage, he was carrying forty starving wood-elf slaves
 
 ## Death
 
-He died in the wreck of his own ship in Arc I. The news reached [Roland Deschain](/people/roland-deschain/) as the opening of a list: "Ysmir St. Cloud is finally dead. But he is only the first on the list. His brother, [Carlysle St. Cloud](/people/carlysle-st-cloud/), still breathes." <small>(Arc I, Part III.)</small>
+He died in the wreck of his own ship in Arc I. The news reached [Roland Deschain](/people/roland-deschain/) as the opening of a list: "Ysmir St. Cloud is finally dead. But he is only the first on the list. :redacted[His brother, [Carlysle St. Cloud](/people/carlysle-st-cloud/), still breathes.]{label="Who was next on the list" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}" <small>(Arc I, Part III.)</small>
 
 The [War Wizards](/organizations/war-wizards/)' report on the party dates the disappearance of [Brother Magnus](/people/brother-magnus/) to "the sinking of the Evening Star, the same incident that took the life of Ysmir St. Cloud." <small>(Oral Histories: Temporal Holdings, 2019-01-28)</small> Ysmir's body went down with the ship, together with [Brownsleeves](/people/brownsleeves/). <small>(Oral Histories: Temporal Holdings, 2019-04-05)</small>
 
@@ -66,6 +66,6 @@ The [War Wizards](/organizations/war-wizards/)' report on the party dates the di
 
 The name outlives him. In Arc III a "**Ysmir St. Cloud**, who captained the Evening Star" is described as now living "as High Counselor to the Emperor." <small>(Arc III, The Age of the Infanta.)</small>
 
-The name of the *Evening Star* outlives the ship as well. It is what [Karametra](/people/karametra/) saw in the ancient sky, which changed her mind, and it is the name the Egg carries on its approach — "You witness the Evening Star, the Egg, approach the Earth at an incredible rate." <small>(Arc V, Starfall Part VI.)</small>
+The name of the *Evening Star* outlives the ship as well. It is what [Karametra](/people/karametra/) saw in the ancient sky, which changed her mind:redacted[, and it is the name the Egg carries on its approach — "You witness the Evening Star, the Egg, approach the Earth at an incredible rate."]{label="What else carries the name" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} <small>(Arc V, Starfall Part VI.)</small>
 
-**Related:** [The Three Brothers](/lore/the-three-brothers/) · [Carlysle St. Cloud](/people/carlysle-st-cloud/) · [Wainwright St. Cloud](/people/wainwright-st-cloud/) · [Roland Deschain](/people/roland-deschain/) · [Arc I: Hope in Exile](/history/arc-i-hope-in-exile/)
+**Related:** :redacted[[The Three Brothers](/lore/the-three-brothers/) · [Carlysle St. Cloud](/people/carlysle-st-cloud/) ·]{label="Related articles" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} [Wainwright St. Cloud](/people/wainwright-st-cloud/) · [Roland Deschain](/people/roland-deschain/) · [Arc I: Hope in Exile](/history/arc-i-hope-in-exile/)

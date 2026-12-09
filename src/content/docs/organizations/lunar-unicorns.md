@@ -39,7 +39,7 @@ campaigns:
 
 **Fae unicorns · The Moon · Hunted by the Banefae**
 
-The **Lunar Unicorns** are fae unicorns of the Moon, hunted by the **Banefae**, and one of the allies drafted for the final battle at the Egg. The party came over a rise on the Moon and found the Banefae "consuming a dead unicorn," covered in silvery blood. <small>(Arc V, Starfall Part IV.)</small>
+The **Lunar Unicorns** are fae unicorns of the Moon, hunted by the **Banefae**, and one of the allies drafted for the final battle:redacted[ at the Egg]{label="Where the battle was fought" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. The party came over a rise on the Moon and found the Banefae "consuming a dead unicorn," covered in silvery blood. <small>(Arc V, Starfall Part IV.)</small>
 
 The Banefae are the people [the Saharel sisters](/people/aurora-and-astra-saharel/) cast into Despondos, "where all of them perished" — after taking their home while they "were feeding our people into oblivion." Whether the hunt on the Moon precedes that reckoning or shows that some survived it is not recorded.
 
@@ -47,9 +47,9 @@ Their black action, **The Last Unicorn**, resurrects anyone dead within a year w
 
 ## At the Egg
 
-**White — Healing Aura: "Heals all creatures you choose within 60 ft by 10d4 hit points."**
+:redacted[**White — Healing Aura: "Heals all creatures you choose within 60 ft by 10d4 hit points."**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — The Last Unicorn: "Ressurrect any creature who died within a year, you do not need their body, they appear Prone in a space up to 30 ft away." <small>(Sic on "Ressurrect".)</small>**
+:redacted[**Black — The Last Unicorn: "Ressurrect any creature who died within a year, you do not need their body, they appear Prone in a space up to 30 ft away." <small>(Sic on "Ressurrect".)</small>**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 

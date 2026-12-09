@@ -73,7 +73,7 @@ In [Arc III](/history/arc-iii-age-of-the-infanta/) the "St. Cloud" the party cha
 
 ## Chief executive
 
-St. Cloud's memos in the Company archives record the handover. On 15th Hearthfire, 1468 DR: "All executive business is to be conducted through Dox Prime. I will be focusing on Special Projects going forward." On 10th Evening Star, 1491 DR, after the Company "almost certainly lost a major operative to the Obliviator", he resigned as Chief Executive Officer of St. Cloud Trading Partners, LLP: "Until further notice, Dox Prime is chief executive and has the full faith of the board." <small>(Arc IV, SCTC Archives.)</small> See [Carlysle St. Cloud](/people/carlysle-st-cloud/).
+St. Cloud's memos in the Company archives record the handover. On 15th Hearthfire, 1468 DR: "All executive business is to be conducted through Dox Prime. I will be focusing on Special Projects going forward." On 10th Evening Star, 1491 DR, :redacted[after the Company "almost certainly lost a major operative to the Obliviator",]{label="Why St. Cloud resigned" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} he resigned as Chief Executive Officer of St. Cloud Trading Partners, LLP: "Until further notice, Dox Prime is chief executive and has the full faith of the board." <small>(Arc IV, SCTC Archives.)</small> See [Carlysle St. Cloud](/people/carlysle-st-cloud/).
 
 ## St. Cloud Tower
 
@@ -95,7 +95,7 @@ Dave posted the undelivered scene afterwards, "the part where the villain didn't
 
 > Dox Prime is here with 1d6 Doxes. He claims to be the man himself. When defeated he admits he’s not.
 >
-> “You’re too late. He’s already gone. One of the gods will reach the egg, and then it will all be over.”
+> “You’re too late. He’s already gone. :redacted[One of the gods will reach the egg, and then it will all be over.]{label="What Dox Prime said was coming" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}”
 
 <small>(Oral Histories: Temporal Holdings, 2019-11-15; Arc IV Part V.)</small>
 
@@ -105,11 +105,11 @@ JL asked "Is St Cloud’s base vaporized???" Dave: "Yeah I’ll flashback the de
 
 ## The captured Dox
 
-The party held one Dox in the brig. Dave: "the Dox you have in the brig will trade information for his life, now that the Company is defeated". LaMont, who played [Revan](/people/revan-darkcember/), added that "Gritty champagne was just torturing him", and Dave answered: "I guess he’ll make a deal with Gritty for his life to serve Asmodeus and Darkcember", "He’s convinced Asmodeus has the best chance to reach the egg first so serving him will have the same outcome as serving Cthulhu himself, since they will become one". <small>(Oral Histories: Temporal Holdings, 2019-11-11)</small> Gritty is [Griddy](/people/griddy-champagne/).
+The party held one Dox in the brig. Dave: "the Dox you have in the brig will trade information for his life, now that the Company is defeated". LaMont, who played [Revan](/people/revan-darkcember/), added that "Gritty champagne was just torturing him", and Dave answered: "I guess he’ll make a deal with Gritty for his life to serve Asmodeus and Darkcember":redacted[, "He’s convinced Asmodeus has the best chance to reach the egg first so serving him will have the same outcome as serving Cthulhu himself, since they will become one"]{label="What the captured Dox believed" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. <small>(Oral Histories: Temporal Holdings, 2019-11-11)</small> Gritty is [Griddy](/people/griddy-champagne/).
 
 Dave then posted the rest of Dox Prime's scene, "because you successfully tortured the dox you captured":
 
-> If intimidated/persuaded (DC 25) he reveals “When he activates the Mammon Machine, every one of those will broadcast the good news to the world.” He points to the St. Cloud manufactured rings of Send /Spell storing. “ Soon every one across the planes will know the cosmic oblivion that beats at the heart of the universe. Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn. Leviathan is coming. May it know that I helped it come to be.”
+> If intimidated/persuaded (DC 25) he reveals :redacted[“When he activates the Mammon Machine, every one of those will broadcast the good news to the world.”]{label="What the Dox revealed" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} He points to the St. Cloud manufactured rings of Send /Spell storing. :redacted[“ Soon every one across the planes will know the cosmic oblivion that beats at the heart of the universe. Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn. Leviathan is coming. May it know that I helped it come to be.”]{label="What the Dox revealed" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 <small>(Oral Histories: Temporal Holdings, 2019-11-15; Arc IV Part V.)</small> See [the Mammon Machine](/items/the-mammon-machine/) and [the Leviathan](/lore/the-leviathan/).
 

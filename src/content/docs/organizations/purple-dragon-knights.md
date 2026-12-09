@@ -38,17 +38,17 @@ campaigns:
 
 <small>— the Purple Dragon Knights Ally Card.</small>
 
-**Human paladins · Cormyr · Allies at the Egg**
+**Human paladins · Cormyr · Allies:redacted[ at the Egg]{label="Where they were allies" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}**
 
-The **Purple Dragon Knights** are the paladins of Cormyr and allies of the party at the Egg. Their card records a war that was declared with much pomp and then did not happen for four months. Cormyr is where the party was — Zanzibar's arc, and the attempt to separate the Arcaneum's wizards from Archmage Valen — while Carlysle's heart was digging its way toward the [Lexicon](/items/the-lexicon/).
+The **Purple Dragon Knights** are the paladins of Cormyr and allies of the party:redacted[ at the Egg]{label="Where they were allies" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. Their card records a war that was declared with much pomp and then did not happen for four months. Cormyr is where the party was — Zanzibar's arc, and the attempt to separate the Arcaneum's wizards from Archmage Valen :redacted[— while Carlysle's heart was digging its way toward the [Lexicon](/items/the-lexicon/)]{label="What was happening elsewhere" reason="Obliviated: Carlysle St. Cloud" source="sources/dave/2026-12-08-the-forgetting-line.md"}.
 
 Cormyr's alignment is uneasy: "Cormyr is a close ally of the Empire, though independent," and Zanzibar "must decide his loyalties." That Cormyr and the Purple Dragons, "their former enemies," secured the elves' Infanta "is a shock and they are still processing." <small>(Arc III, Interlude, and Arc III Parts IX–XI.)</small>
 
 ## At the Egg
 
-**White — Defensive Formation: "Grant +5 AC to a creature until end of your next turn."**
+:redacted[**White — Defensive Formation: "Grant +5 AC to a creature until end of your next turn."**]{label="Their white action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Final Charge: "Deal 20d10 each of bludgeoning, slashing and radiant to all in 40 ft. cube, w/i 120 ft"**
+:redacted[**Black — Final Charge: "Deal 20d10 each of bludgeoning, slashing and radiant to all in 40 ft. cube, w/i 120 ft"**]{label="Their black action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 ## Status
 

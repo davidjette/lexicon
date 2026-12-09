@@ -94,7 +94,7 @@ At the fall of Caer Westphal it is Stoth who watches the colony break: the colon
 
 At [Whitehorn](/places/whitehorn/), when [Revan](/people/revan-darkcember/)'s wounds turned him into a zombie, Stoth subdued him, tied him up and ran for help. <small>(Oral Histories: Temporal Holdings, 2018-10-21)</small>
 
-At Sigil he goes in with the assault: "Revan, Roland, Stonecypher, Drefan and Stoth approach the House of Nimbus, ready for an assault on those inside."
+At Sigil he goes in with the assault: "Revan, Roland, :redacted[Stonecypher, ]{label="Another member of the team" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}Drefan and Stoth approach the House of Nimbus, ready for an assault on those inside."
 
 **Organizations / Groups:** Temple Holdings LLC, by contract rather than oath
 
@@ -108,7 +108,7 @@ He believes chains are meant to be broken, as are those who would forge them. He
 
 ## The vision, and the disappearance
 
-In the shared prophetic dream before Starfall, each hero is given one image. Stoth's is *"a vision of the stars, and all the constellations coming together to form a word."* The word is not recorded. In [Arc III](/history/arc-iii-age-of-the-infanta/) the word that opens a door is [Leviathan](/lore/the-leviathan/), spoken in Deep Speech.
+In the shared prophetic dream before Starfall, each hero is given one image. Stoth's is *"a vision of the stars, and all the constellations coming together to form a word."* The word is not recorded. In [Arc III](/history/arc-iii-age-of-the-infanta/) the word that opens a door is :redacted[[Leviathan](/lore/the-leviathan/)]{label="The word" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, spoken in Deep Speech.
 
 Then the party scatters through time, and the recap of the split is blunt about how it went:
 
@@ -142,7 +142,7 @@ Stoth came back from the deep past. The loot is still buried in a tomb in Westph
 
 - **A generous benefactor** — unnamed; owed an old debt he is still trying to pay.
 - **Drefan** — his opposite number on the Excelsior job: one man visible on the dock, one invisible in the hold.
-- **Roland**, **Revan** and **Stonecypher** — the House of Nimbus assault team.
+- **Roland**, **Revan**:redacted[ and **Stonecypher**]{label="Another member of the team" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} — the House of Nimbus assault team.
 - **Brother Magnus**, **Yoshi** and **Cypher** — the party he went into the deep past with, to find the Aboleth city.
 - **The party** — a client relationship that outlasted several of the people who signed it.
 

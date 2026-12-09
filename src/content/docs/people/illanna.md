@@ -47,7 +47,7 @@ campaigns:
 
 *Also known as:* Ilana <small>(the spelling used in Arc III and Arc IV)</small>
 
-**Illanna** is an elf, head of the guard of [Elistrae](/people/elistrae/) and a member of the Council of Forgetting. She appears from the first arc, escorting the heroes through the mythal and into the longhouse; at the Council she sat with Kara, Magnus, Drefan, Roland, Yoshi, Untari, Crookshanks, Chad, Bridgett and the Lexicon on the question of whether to hide Motherstone from the world or open it; and in Arc IV she and Untari urged the queen to abandon Motherstone and retreat to the Gildergreen. She prosecuted [Roland Deschain](/people/roland-deschain/) at the trial that could have ended with his execution by [Obliviator](/items/the-obliviator/), and lost.
+**Illanna** is an elf, head of the guard of [Elistrae](/people/elistrae/) and a member of the Council of Forgetting. She appears from the first arc, escorting the heroes through the mythal and into the longhouse; at the Council she sat with Kara, Magnus, Drefan, Roland, Yoshi, Untari, Crookshanks, Chad, Bridgett and the Lexicon on the question of whether to hide Motherstone from the world or open it; and in Arc IV she and Untari urged the queen to abandon Motherstone and retreat to the Gildergreen. She prosecuted [Roland Deschain](/people/roland-deschain/) at the trial that could have ended with his execution:redacted[ by [Obliviator](/items/the-obliviator/)]{label="How Roland would have been executed" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}, and lost.
 
 <small>On the name: the record carries **Illanna**, **Ilana** in Arc III and Arc IV, and **ILLANNA** in Arc I. All three spellings stand.</small>
 
@@ -55,7 +55,7 @@ campaigns:
 
 She is there from the first arc: "Illanna escorts the heroes through the mythal and into the longhouse." <small>(Arc I, Hope in Exile, Part VII.)</small>
 
-She sits on the **Council of Forgetting**, the council that had to decide whether to tune the Obliviator to hide Motherstone and Snowdown from the world entirely or open the city — alongside Kara, Magnus, Drefan, Roland, Yoshi, Untari, Crookshanks, Chad, Bridgett and the Lexicon. The session notes summarise her in two words: **"Ilana – strong forgotten."** <small>(Arc III, Interlude.)</small>
+She sits on the **Council of Forgetting**, the council that had to decide whether :redacted[to tune the Obliviator]{label="How Motherstone would be hidden" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} to hide Motherstone and Snowdown from the world entirely or open the city — alongside Kara, Magnus, Drefan, Roland, Yoshi, Untari, Crookshanks, Chad, Bridgett and the Lexicon. The session notes summarise her in two words: **"Ilana – strong forgotten."** <small>(Arc III, Interlude.)</small>
 
 The same notes record that "Ilana has been radicalized by the Forsworn and Calix, but is still the…" — the line is cut off in the surviving document. <small>(Arc III, Interlude.)</small>
 

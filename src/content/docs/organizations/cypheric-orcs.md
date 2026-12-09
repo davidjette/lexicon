@@ -67,9 +67,9 @@ Their history is at [Zebulon the Meek](/people/zebulon/), the last of them: fore
 
 <small>— [Zebulon the Meek](/people/zebulon/), on the Cypheric Orcs Ally Card. The same words are in Arc VI, Time of Troubles, Part IX.</small>
 
-Lex was the centrepiece of their faith in Cypher, which was centred on "archiving the past, collecting magic items, keeping them away from bad guys, and Obliviating whatever led to knowledge of the Leviathan and the desire to find and trigger the egg". <small>(Oral Histories: The Inevitables, 2021-10-21)</small> The orcs studied the nature of the Crystal Spheres. <small>(Oral Histories: The Inevitables, 2021-10-23)</small>
+Lex was the centrepiece of their faith in Cypher, which was centred on "archiving the past, collecting magic items, keeping them away from bad guys:redacted[, and Obliviating whatever led to knowledge of the Leviathan and the desire to find and trigger the egg]{label="The last tenet of their faith" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}". <small>(Oral Histories: The Inevitables, 2021-10-21)</small> The orcs studied the nature of the Crystal Spheres. <small>(Oral Histories: The Inevitables, 2021-10-23)</small>
 
-By Dave's account [Wainwright St. Cloud](/people/wainwright-st-cloud/), as the Grey Sage, taught the Netherese about the Leviathan and led them into a prolonged war against the orcs. The Netherese won, took the [Obliviator](/items/the-obliviator/) and other critical Eldritch artifacts, and fed the orcish urban population and intelligentsia, "men women and children", into the Obliviator. They erased the orcish civilization as far as they could, but could not access the Chronicle. Dave judged it likely that [Brightmantle](/people/brightmantle/) and the [Banefae](/organizations/the-banefae/), who invade Netheril, got the idea of obliviation from the Netherese, "who in a way got it from the Cypherene Orcs". <small>(Oral Histories: The Inevitables, 2021-10-21)</small> Of St. Cloud, Dave said: "he’s the enemy the whole Orcish civilization worked against". <small>(Oral Histories: The Inevitables, 2022-02-09)</small>
+By Dave's account [Wainwright St. Cloud](/people/wainwright-st-cloud/), as the Grey Sage, :redacted[taught the Netherese about the Leviathan and ]{label="What the Grey Sage taught" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}led them into a prolonged war against the orcs. The Netherese won:redacted[, took the [Obliviator](/items/the-obliviator/) and other critical Eldritch artifacts, and fed the orcish urban population and intelligentsia, "men women and children", into the Obliviator]{label="What the Netherese did with their victory" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. They erased the orcish civilization as far as they could, but could not access the Chronicle. Dave judged it likely that [Brightmantle](/people/brightmantle/) and the [Banefae](/organizations/the-banefae/), who invade Netheril, got the idea of obliviation from the Netherese, "who in a way got it from the Cypherene Orcs". <small>(Oral Histories: The Inevitables, 2021-10-21)</small> Of St. Cloud, Dave said: "he’s the enemy the whole Orcish civilization worked against". <small>(Oral Histories: The Inevitables, 2022-02-09)</small>
 
 ## How they became allies
 
@@ -77,13 +77,13 @@ They come back out of the land of the Dead at the final battle, named in the rec
 
 ## At the Egg
 
-**White — Slow Time: "Cast Slow at a 3rd level with duration of 1 round."**
+:redacted[**White — Slow Time: "Cast Slow at a 3rd level with duration of 1 round."**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Time Rupture: "Target creature w/i 30 ft makes a WIS Save 30 or skips their next turn."**
+:redacted[**Black — Time Rupture: "Target creature w/i 30 ft makes a WIS Save 30 or skips their next turn."**]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 <small>Both of their card's abilities are time effects, which no other people-card in the set has.</small>
 
-Asked whether the cypher orcs board the Lost Train if they die, Dave answered: "The train is a metaphor, but no unless you’re erasing them from almost all memory". <small>(Oral Histories: The Inevitables, 2023-10-15)</small> See [Arc VIII](/history/arc-viii-end-of-the-infanta/).
+:redacted[Asked whether the cypher orcs board the Lost Train if they die, Dave answered: "The train is a metaphor, but no unless you’re erasing them from almost all memory".]{label="A ruling on the orcs at the end" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} <small>(Oral Histories: The Inevitables, 2023-10-15)</small> See [Arc VIII](/history/arc-viii-end-of-the-infanta/).
 
 ## The helm invocation
 

@@ -52,7 +52,7 @@ campaigns:
   - ages-of-the-infanta
 ---
 
-**Rock gnome · Artificer · Betrayed the party, then returned as an ally at the Egg**
+**Rock gnome · Artificer · Betrayed the party, then returned as an ally:redacted[ at the Egg]{label="Where he returned" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}**
 
 *Also known as:* Third Grade Master Artificer, Sword Coast Guild of Alchemists
 
@@ -70,7 +70,7 @@ He introduces himself at length: "Flex Gimble, engineer, inventor and entreprene
 
 On why he came: "I came here chasing tales of spectacular technology and arcane science the likes of which I'd never imagined. When I got here it was impressive, but nothing worked. Then — boom! — today it turns on and I see things you wouldn't believe!"
 
-No designs for the [Obliviator](/items/the-obliviator/) have ever been found. Since the "awakening" of Motherstone, "scholars like Pim and Gimble theorized the machine was already built, and the city and its unique moonstone formations were merely the perfect place to turn it on". [Pim](/people/pim/) and Gimble place the Infernal Machines "as originating before any other knows artifacts and long before the creation date believed in most faiths". <small>(Sic on "knows". Dave. Oral Histories: Temporal Holdings, 2019-03-03)</small>
+No designs for the [Obliviator](/items/the-obliviator/) have ever been found. :redacted[Since the "awakening" of Motherstone, "scholars like Pim and Gimble theorized the machine was already built, and the city and its unique moonstone formations were merely the perfect place to turn it on".]{label="What the scholars theorized" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} [Pim](/people/pim/) and Gimble place the Infernal Machines "as originating before any other knows artifacts and long before the creation date believed in most faiths". <small>(Sic on "knows". Dave. Oral Histories: Temporal Holdings, 2019-03-03)</small>
 
 ## The Betrayal
 
@@ -100,11 +100,11 @@ The card art matches: a gnome riding a mechanical spider body.
 
 ## At the Egg
 
-**White — Clockwork Orange:** "Deal 5d8 acid to all creatures in a 15 ft. cube within 60 ft."
+:redacted[**White — Clockwork Orange:** "Deal 5d8 acid to all creatures in a 15 ft. cube within 60 ft."]{label="His white action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-**Black — Honey, I Shrunk Cthulhu:** "Target creature makes a DC 30 Con save or size is reduced by 3 sizes till end of its turn."
+:redacted[**Black — Honey, I Shrunk Cthulhu:** "Target creature makes a DC 30 Con save or size is reduced by 3 sizes till end of its turn."]{label="An Ally Action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
-<small>The black action is the same trick he used on the party at Motherstone, turned on a god.</small>
+:redacted[<small>The black action is the same trick he used on the party at Motherstone, turned on a god.</small>]{label="A note on his black action" reason="Obliviated: the final confrontation" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 
 The St. Cloud the party chased at Caer Westphal crossed a plaza to his ship on a mechanical jetpack similar in design to Flex's machines. Flex had worked for the Company. <small>(Dave, sources/dave/2026-10-08-tudyx-cube-spine.md)</small>
 
@@ -112,6 +112,6 @@ The St. Cloud the party chased at Caer Westphal crossed a plaza to his ship on a
 
 Not recorded. He is one of the few allies whose card is **not** Legendary — the type line reads simply "Creature — Gnome Artificer."
 
-**Related:** [Motherstone](/places/motherstone/) · [The Lexicon](/items/the-lexicon/) · [The Obliviator](/items/the-obliviator/) · [Marcus](/people/marcus/) · [Arc II: Motherstone](/history/arc-ii-motherstone/)
+**Related:** [Motherstone](/places/motherstone/) · [The Lexicon](/items/the-lexicon/) · :redacted[[The Obliviator](/items/the-obliviator/) ·]{label="A related article" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"} [Marcus](/people/marcus/) · [Arc II: Motherstone](/history/arc-ii-motherstone/)
 
 <small>**The Ally Cards.** Each ally in the final battle was a physical card with a repeatable **white** action and a **black** action that sacrificed them — and in fiction meant they died in spectacular fashion. Whether this ally's black action was used at the table is **not recorded**. See [The Ally Cards](/lore/the-ally-cards/) and [Arc VIII](/history/arc-viii-end-of-the-infanta/).</small>

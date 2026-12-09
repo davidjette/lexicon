@@ -59,13 +59,13 @@ campaigns:
 
 <small>— the War Wizards Ally Card. Sic on "Thats". The speaker is the bartender of the Shadowhigh Inn, in Arc III Parts IX–XI.</small>
 
-**Wizard knights · Cormyr · Allies at the Egg**
+**Wizard knights · Cormyr · Allies :redacted[at the Egg]{label="Where the War Wizards fought" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}**
 
-The War Wizards are Cormyr's order of wizard knights, and allies of the party at [the Egg](/places/the-egg/). Their card records a bartender of the Shadowhigh Inn describing how the order recruits.
+The War Wizards are Cormyr's order of wizard knights, and allies of the party :redacted[at [the Egg](/places/the-egg/)]{label="Where the War Wizards fought" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. Their card records a bartender of the Shadowhigh Inn describing how the order recruits.
 
 The girl he speaks of is **Una**, the miller's daughter. The full account: "They caught the little girl stealing grain and brought her to the constable. When they put her in shackles to teach her a lesson, poof, she vaporized the lot of them. Fourteen dead." There is "a small altar to a handful of people killed by Una many years ago" in the inn, with "small reminders of her parents… visible." <small>(Arc III Parts IX–XI, the Shadowhigh Inn.)</small>
 
-Una is one girl, and she is the Infanta of War, **Tempus**. The child of the Shadowhigh Inn is the same Una who, in Arc III Part XII, is enticed away and captured by Carlysle in robot form. The War Wizards' own report to the archmagi calls her "Una, the infanta of War." <small>(Oral Histories: Temporal Holdings, 2019-01-28)</small>
+Una is one girl, and she is the Infanta of War, **Tempus**. The child of the Shadowhigh Inn is the same Una who, in Arc III Part XII, is enticed away and captured :redacted[by Carlysle in robot form]{label="Who captured Una" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}. The War Wizards' own report to the archmagi calls her "Una, the infanta of War." <small>(Oral Histories: Temporal Holdings, 2019-01-28)</small>
 
 The War Wizards also held [Teo](/people/teo-infanta-of-nature/), the Infanta of Nature, at their magical stock farm in Suzail, until the party delivered him to Cormanthor and Myth Drannor. <small>(Oral Histories: Temporal Holdings, 2019-01-27, 2019-01-28)</small>
 
@@ -87,9 +87,11 @@ At [the Battle of the River Lis](/history/the-battle-of-the-river-lis/) the War 
 
 ## At the Egg
 
+:::redacted{label="The War Wizards' part in the final battle" reason="Obliviated by Stonecypher's Wish" source="sources/dave/2026-12-08-the-forgetting-line.md"}
 **White — Arcane Battery: "Cast Magic Missile as a 5th Level spell."**
 
 **Black — Arcane Barrier: "Cast Wall of Force without concentration."**
+:::
 
 ## Status
 
