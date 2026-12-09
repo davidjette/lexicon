@@ -1,6 +1,6 @@
 // Machine-readable index of every article, for models and scripts that edit the Lexicon.
 import type { APIRoute } from 'astro';
-import { getArticles, sortArticles, KINDS, type Kind } from '../lib/articles';
+import { getArticles, sortArticles, blurb, KINDS, type Kind } from '../lib/articles';
 
 const SITE = 'https://davidjette.github.io';
 const RAW = 'https://raw.githubusercontent.com/davidjette/lexicon/main';
@@ -16,7 +16,7 @@ export const GET: APIRoute = async () => {
 			path,
 			url: `${SITE}${base}/${e.id}/`,
 			raw: `${RAW}/${path}`,
-			description: e.data.redacted ? e.data.redacted.label : e.data.description,
+			description: blurb(e),
 			sealed: !!e.data.redacted,
 			tags: e.data.tags,
 			image: e.data.image?.src,

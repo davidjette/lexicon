@@ -8,7 +8,8 @@ import { sealedArticles, hrefKey, nameRegex } from '../lib/sealed.mjs';
 const TIP = 'Obliviated. Click to reveal';
 // a sentence ends at . ! or ?, optionally followed by closing quotes or brackets, then whitespace
 // (which may be the end of a text node, when the next sentence opens on bold text or a link)
-const BOUNDARY = /(?<=[.!?]["'”’)\]]*)\s+(?=\S|$)/g;
+// "St. Cloud", "Mt. Silicon", "Capt. McQuaid": a title's full stop is not the end of a sentence
+const BOUNDARY = /(?<=[.!?]["'”’)\]]*)(?<!(?:^|[^\w])(?:St|Mt|Ft|Dr|Mr|Mrs|Ms|Capt|Lt|Sgt|Gen|Adm|Cmdr|Col|Jr|Sr|vs|No)\.)\s+(?=\S|$)/g;
 
 export default function remarkSealedRefs(options = {}) {
 	return (tree, file) => {
