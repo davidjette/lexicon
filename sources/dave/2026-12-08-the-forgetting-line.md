@@ -36,3 +36,23 @@ https://davidjette.github.io/lexicon/organizations/the-sovereignty-of-realms/ "t
   with the nature of Cypher and with its own creation, in which the Obliviator was involved. Over
   eons this drives it to create the Shrike, to collect all mortal experience and uncover what it is
   missing.
+
+## Follow-up 1 (2026-12-08)
+
+Asked whether the Mammon Machine and the Anachron should be sealed whole, given CANON's note that
+the Wish took "the premise and existence of time travel using the Anachron", and whether the Church
+of Cypher's secret should go on any article. Dave, verbatim:
+
+---
+
+1. you're right, though the lexicon (which is housed in the lexicon) still exists so it isn't forgotten entirely, and this aspect of its creation is the key element that intrigues the lexicon to continue looking forever.  the existance of the mammon machine and Zoth entirely should probably be obliviated. 2. this is secret, so no.
+
+---
+
+### What this establishes
+
+- **The Anachron** (read as "the anachron, which is housed in the Lexicon") still exists, so it is
+  not forgotten entirely. Its time-travel premise is obliviated, and that missing part of its
+  creation is what keeps the Lexicon looking, forever.
+- **The Mammon Machine and Zoth** (Zoth-Ommog, the Star Child) are obliviated entirely.
+- **The Church of Cypher's secret** stays off the site.

@@ -38,6 +38,17 @@ image:
   caption: "Lexical rendering of a sunken city of faintly glowing green stone with impossible angles and indistinct forms in its shadows."
 campaigns:
   - ages-of-the-infanta
+redacted:
+  names:
+    - "Zoth"
+    - "Zoth-Ommog"
+    - "the Star Child"
+    - "The Star Child"
+    - "Star Children"
+    - "star children"
+  label: "A people erased from memory with their father"
+  reason: "Obliviated by Stonecypher's Wish"
+  source: sources/dave/2026-12-08-the-forgetting-line.md
 ---
 
 **Spawn of Cthulhu · Builders of Ry'leh in Revan's vision · Depicted throughout the city**

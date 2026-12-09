@@ -62,6 +62,15 @@ wa:
 campaigns:
   - ages-of-the-infanta
   - starfall-tng
+redacted:
+  names:
+    - "Mammon Machine"
+    - "mammon machine"
+    - "Mammon machine"
+    - "mammon-obliviator-anachron"
+  label: "An Infernal Machine erased by the Wish at the End of the Infanta"
+  reason: "Obliviated by Stonecypher's Wish"
+  source: sources/dave/2026-12-08-the-forgetting-line.md
 ---
 
 The **Mammon Machine** — **Zoth's Vessel** — is "the greatest treasure of (doomed Netheril)": an energy collection and amplification device with which the Netherese "claimed to have slain the god of death and captured his essence in the machine's heart." One of the **[Infernal Machines](/lore/the-infernal-machines/)**, kin to the [Lexicon](/items/the-lexicon/) and the [Obliviator](/items/the-obliviator/). It is half of the vessel of Zoth-Ommog, salvaged from the ocean floor beneath [R'lyeh](/places/rlyeh/) and carried forward in time by [Wainwright St. Cloud](/people/wainwright-st-cloud/); the Netherese powered their empire from it, and in the last loop [Brightmantle](/people/brightmantle/)'s collapse sent it into the desert. It now lies several miles deep in the Anauroch Desert, where St. Cloud hunts it for the [Sword Coast Trading Company](/organizations/sword-coast-trading-company/).
