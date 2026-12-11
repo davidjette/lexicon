@@ -311,7 +311,7 @@ The kalashtar shared their memories at Mt. Silicon, and those memories lie burie
 
 ![Shony in a doorway at night, watch in hand](/images/album/siberys-concept-shony-tail.webp)
 
-Dave's changeling rogue of the Inquisitive kind, with one level of wizard that lets him fly a spelljammer and work a scroller. Shony is short for Shona. He is a Company investigator from the Foundry who presents as an astral elf, attached to the Grey Cloaks as a private contractor, "a Pinkerton", and paid by the hour. He comes from the servant class that copies the manners of the Company's ruling families, "kind of like butlers of England." He is lawful and wants wealth and station.
+Dave's changeling rogue of the Inquisitive kind, with one level of wizard that lets him fly a spelljammer and work a scroller. Shony is short for Shonough, said "sho' nuff." He is a Company investigator from the Foundry who presents as an astral elf, attached to the Grey Cloaks as a private contractor, "a Pinkerton", and paid by the hour. He comes from the servant class that copies the manners of the Company's ruling families, "kind of like butlers of England." He is lawful and wants wealth and station.
 
 He wears a coat and tie and no hat, with an earring, a Company-issue knife and a hand crossbow dressed as a pistol. His scroller is a brass pocket watch. In a fight he stays back and is precise. When Dave runs the game, Shony is the Sherlock a step ahead of the other two. His purpose is the question the campaign begins with: who is Archimedes, and why does no one know where he is?
 

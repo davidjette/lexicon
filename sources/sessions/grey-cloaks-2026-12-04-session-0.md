@@ -1724,8 +1724,8 @@ Status key: CONSENSUS / RIFFED / FLOATED / REJECTED / OPEN.
 
 ### 25. Shony Hemlock's name
 - **Timestamps:** 5:02:11, 5:02:47
-- **Ideas floated:** "Shony Hemlock. Apparently it's short for Shona. Shona. Yeah, it's good."
-- **Where it landed:** Shony is short for Shona. Status: CONSENSUS.
+- **Ideas floated:** "Shony Hemlock. Apparently it's short for Shonough. Shonough. Yeah, it's good."
+- **Where it landed:** Shony is short for Shonough ("sho' nuff"). Status: CONSENSUS.
 
 ---
 
@@ -1787,7 +1787,7 @@ Status key: CONSENSUS / RIFFED / FLOATED / REJECTED / OPEN.
 | Star Song Awakens | Earlier campaign |
 | Rhea Ward; Delphine | Nico's character; her mother |
 | Zigmund | Jeff's character, "a warlock of the Lexicon" (first misremembered as "Zilspar") |
-| Shony (Shona) Hemlock | Dave's character, rogue wizard |
+| Shony (Shonough) Hemlock | Dave's character, rogue wizard |
 | Scroller | Company device, in Shony's compass, doubling as spellbook |
 | Lexical terminal | Where Word of Recall is anchored in the later game |
 | Lehman Brothers | "the financial wizards" who raised Eric |
