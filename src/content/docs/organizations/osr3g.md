@@ -43,7 +43,7 @@ sources:
 - "JL's DM notes: Starfall Awakens Notes"
 - sources/dave/2026-12-10-osr3g-uniforms.md
 image:
-  src: /images/generated/osr3g.webp
+  src: /images/generated/osr3g-2.webp
   alt: "Over the shoulder of an officer in a red Astral Command uniform, looking through a half-closed starship door at a hooded grey cloak standing before a seated, uncloaked officer at a lamplit desk"
   caption: "Lexical rendering of an Astral Command officer peering through a half-closed door at a grey cloak taking orders from a seated officer in shadowy quarters."
 campaigns:
