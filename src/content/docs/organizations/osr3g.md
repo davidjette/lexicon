@@ -41,10 +41,11 @@ sources:
 - "Oral Histories: The Inevitables, 2024-06-02"
 - "The Starsong Awakens site (JL Byrd): Company dossier"
 - "JL's DM notes: Starfall Awakens Notes"
+- sources/dave/2026-12-10-osr3g-uniforms.md
 image:
   src: /images/generated/osr3g.webp
-  alt: "OSR3G, the grey cloaks"
-  caption: "Lexical rendering of hooded figures in grey cloaks standing guard outside a sealed cell that holds a one-eyed floating prisoner."
+  alt: "Three OSR3G agents, an elf, a tabaxi and a human, in navy Astral Command uniforms under hooded grey cloaks, guarding a cell door whose porthole shows a beholder"
+  caption: "Lexical rendering of three grey cloaks in Astral Command uniform standing guard outside a sealed cell that holds a beholder."
 campaigns:
   - starfall-tng
 ---
@@ -53,17 +54,21 @@ campaigns:
 
 *Also known as:* the grey cloaks · the Office of Special Regiments for Intergalactic Intelligence and Information Gathering · OSRIIIG
 
-**OSR3G** is the secret intelligence corps of [Astral Command](/organizations/astral-command/), formally the Office of Special Regiments for Intergalactic Intelligence and Information Gathering and known as the grey cloaks. In *Light of Xaryxis* the grey cloaks may have been involved in the Lexicon's concealment of [the Shrike](/lore/the-shrike/), and the corps probably erased Jim Smallberries's knowledge of the Demoncore program of the Beholder War. In the last weeks of that arc Admiral [Andromeda Starweaver](/people/andromeda-starweaver/) drew the grey cloaks off while the crew of the SSJ Zanzibar escaped Sigil. A replacement crew of grey cloaks manned the Zanzibar after the ship was decommissioned in its captain's absence and outfitted with the Demoncore, and the Demoncore leaked into that crew. After the betrayal of the Lexicon was revealed the corps was disbanded and replaced by [the Bureau of Compliance](/organizations/the-bureau-of-compliance/).
+**OSR3G** is the secret intelligence corps of [Astral Command](/organizations/astral-command/), formally the Office of Special Regiments for Intergalactic Intelligence and Information Gathering and known as the grey cloaks. Its agents wear Astral Command uniform under grey cloaks. In *Light of Xaryxis* the grey cloaks may have been involved in the Lexicon's concealment of [the Shrike](/lore/the-shrike/), and the corps probably erased Jim Smallberries's knowledge of the Demoncore program of the Beholder War. In the last weeks of that arc Admiral [Andromeda Starweaver](/people/andromeda-starweaver/) drew the grey cloaks off while the crew of the SSJ Zanzibar escaped Sigil. A replacement crew of grey cloaks manned the Zanzibar after the ship was decommissioned in its captain's absence and outfitted with the Demoncore, and the Demoncore leaked into that crew. After the betrayal of the Lexicon was revealed the corps was disbanded and replaced by [the Bureau of Compliance](/organizations/the-bureau-of-compliance/).
 
 ## Name
 
 The corps is known as the grey cloaks. Its formal name, the Office of Special Regiments for Intergalactic Intelligence and Information Gathering, abbreviates to OSRIIIG, which Dave shortened to **OSR3G**. <small>(Oral Histories: The Inevitables, 2024-03-08)</small> The spelling OSRIIG also occurs. <small>(character sheet)</small>
 
+## Uniform
+
+Grey cloaks wear the uniform of [Astral Command](/organizations/astral-command/), a force whose departments are told apart by the colour of their uniforms, with a grey cloak over it. <small>(Dave, 2026-12-10; Oral Histories: The Inevitables, 2022-09-26)</small>
+
 ## Light of Xaryxis
 
 In November 2023 the crew of the SSJ Zanzibar learned that parts of [the Lexicon](/items/the-lexicon/), evolved into a hidden society of conflicting magical AIs, were conspiring to hide the reality of the Shrike from mortals, and that elements of Astral Command, the grey cloaks, might also be involved. <small>(Oral Histories: The Inevitables, 2023-11-18)</small>
 
-[Katrina McQuaid](/people/katrina-mcquaid/), a tabaxi horizon walker, is a grey cloak of OSR3G. In the flashback to [the Beholder War](/history/the-beholder-war/), she and [Horgus Simianis](/people/horgus-simianis/) served a secret program, used only once, and she chose recovering [the Demoncore](/items/the-demoncore/) over saving the civilians stranded with Jim Smallberries on Negroni Prime. <small>(Oral Histories: The Inevitables, 2024-03-09; 2024-03-16)</small> Any knowledge [Jim Smallberries](/people/captain-jim-smallberries/) gained of the Demoncore was probably erased from his mind by OSR3G, according to Dave. <small>(Oral Histories: The Inevitables, 2024-03-16)</small> Katrina's player called the level-10 character "Grey Cloak Catrina". <small>(Oral Histories: The Inevitables, 2024-05-03)</small>
+[Katrina McQuaid](/people/katrina-mcquaid/), a tabaxi horizon walker, is a grey cloak of OSR3G. In the flashback to [the Beholder War](/history/the-beholder-war/), she and [Horgus Simianis](/people/horgus-simianis/) served a secret program, used only once, and she chose recovering [the Demoncore](/items/the-demoncore/) over saving the civilians stranded with Jim Smallberries on Negroni Prime. <small>(Oral Histories: The Inevitables, 2024-03-09; 2024-03-16)</small> Any knowledge [Jim Smallberries](/people/captain-jim-smallberries/) gained of the Demoncore was probably erased from his mind by OSR3G. <small>(Oral Histories: The Inevitables, 2024-03-16)</small> Katrina's player called the level-10 character "Grey Cloak Catrina". <small>(Oral Histories: The Inevitables, 2024-05-03)</small>
 
 The grey cloaks are Astral Command Intelligence. In April 2024 the crew of the Zanzibar, at Sigil, brought the truth of the Lexicon's betrayal to Admiral Starweaver, a member of the Sovereign Council. She made a speech against it in the Sovereign Senate and survived an attempt on her life, made by the Lexicon and its cybrid agents. She then gave the crew her luxury vessel, distracted the grey cloaks and helped the crew escape. <small>(Oral Histories: The Inevitables, 2024-04-27; 2024-05-02; Dave, 2026-11-21)</small>
 
