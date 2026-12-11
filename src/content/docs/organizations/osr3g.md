@@ -44,8 +44,8 @@ sources:
 - sources/dave/2026-12-10-osr3g-uniforms.md
 image:
   src: /images/generated/osr3g.webp
-  alt: "Three OSR3G agents, an elf, a tabaxi and a human, in navy Astral Command uniforms under hooded grey cloaks, guarding a cell door whose porthole shows a beholder"
-  caption: "Lexical rendering of three grey cloaks in Astral Command uniform standing guard outside a sealed cell that holds a beholder."
+  alt: "Over the shoulder of an officer in a red Astral Command uniform, looking through a half-closed starship door at a hooded grey cloak standing before a seated, uncloaked officer at a lamplit desk"
+  caption: "Lexical rendering of an Astral Command officer peering through a half-closed door at a grey cloak taking orders from a seated officer in shadowy quarters."
 campaigns:
   - starfall-tng
 ---
