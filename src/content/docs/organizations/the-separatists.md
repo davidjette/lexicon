@@ -1,28 +1,28 @@
 ---
 title: The Separatists
 description: The armed movement on Eberron that opposes Locke Pierce and the Sovereignty, said to follow a prophet called Archimedes and to hold a weapon from the Hells.
+tags:
+  - The Separatists
+  - Separatists
+  - Archimedes
+  - Publius
+  - Honeydew
+  - The dragon between
+  - Pumpy Festoon
+  - Sleave McDycle
+  - Leef
+  - Locke Pierce
+  - The Sovereignty of Realms
+  - Olan Ramirez
+  - Grey Cloaks
+  - Siberys (campaign)
+  - The Library Bar
 image:
-  src: /images/album/siberys-session-1-the-grenade.webp
-  alt: "The waiter throws a grenade at Rhea Ward in the corridor"
-  caption: "Lexical rendering: The waiter throws a grenade at Rhea Ward in the corridor - Siberys, Session 1"
+  src: /images/uploads/rhea-chasing-waiter-syberys-spacestation-mxv195xl.webp
+  alt: The waiter throws a grenade at Rhea Ward in the corridor
+  caption: 'Lexical rendering: The waiter throws a grenade at Rhea Ward in the corridor - Siberys, Session 1'
 type: organization
 kind: organizations
-tags:
-- The Separatists
-- Separatists
-- Archimedes
-- Publius
-- Honeydew
-- The dragon between
-- Pumpy Festoon
-- Sleave McDycle
-- Leef
-- Locke Pierce
-- The Sovereignty of Realms
-- Olan Ramirez
-- Grey Cloaks
-- Siberys (campaign)
-- The Library Bar
 icon: fa-people-group
 fields:
   type: Armed separatist movement
@@ -32,8 +32,8 @@ fields:
   status: Active
   enemies: Locke Pierce; the Sovereignty of Realms; the Company; the Grey Cloaks
 sources:
-- sources/sessions/siberys-2026-12-18-session-1.md
-- "JL's handout: Ramirez dossier, 2026-12-18"
+  - sources/sessions/siberys-2026-12-18-session-1.md
+  - 'JL''s handout: Ramirez dossier, 2026-12-18'
 published: '2026-12-19'
 campaigns:
   - siberys
