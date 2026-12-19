@@ -125,6 +125,8 @@ A news report was playing on a screen as the passengers woke.
 > More bad news coming out of the continent of Sarlona today. A devastating pre-dawn assault by the Army of the Inspired left more than 1000 Khorvarian forces and Company mercenaries dead. System Administrator Locke Pierce is currently attending a prayer ceremony in East Sharn with her holiness Zero-One. This brings the number of Khorvarian fatalities on the Sarlona continent to 50,000, and the question many are asking is "how much longer can this war last?" Among the fallen on this day, PFC Rigobert Tremblepike, grandson of Duke Billy Tremblepike. He was 23 years old.
 > — news broadcast, from JL's handout
 
+![Shoney and Rhea in the Library Bar - Syberys Spacestation - A Nation Mourns Broadcast.png](/images/uploads/shoney-and-rhea-in-the-library-bar-syber-mxv2b53d.webp)
+
 The picture showed [Locke Pierce](/people/locke-pierce/) and [Zero-One](/people/zero-one-fema-nolan/) at prayer for the dead, under the caption "A nation mourns". Neither Shony nor Rhea had known of [the war in Sarlona](/history/the-war-in-sarlona/) before they slept. JL described it as a civil war between Sarlona and Khorvaire, little reported off-world because "Eberron is a bit of a backwater".
 
 ### The station
