@@ -27,9 +27,9 @@ tags:
   - Zero-One
   - The dragon between
 image:
-  src: /images/album/siberys-session-1-the-briefing.webp
-  alt: "Ramirez briefs Shony Hemlock and Rhea Ward in the Library Bar"
-  caption: "Lexical rendering: Ramirez briefs Shony Hemlock and Rhea Ward in the Library Bar - Siberys, Session 1"
+  src: /images/uploads/olan-shoney-and-rhea-in-the-library-bar-mxv0evlv.webp
+  alt: Ramirez briefs Shony Hemlock and Rhea Ward in the Library Bar
+  caption: 'Lexical rendering: Ramirez briefs Shony Hemlock and Rhea Ward in the Library Bar - Siberys, Session 1'
 sidebar:
   order: 401
 type: report
@@ -40,41 +40,41 @@ sources:
   - sources/sessions/siberys-2026-12-18-session-1.md
   - C:/dev/sharn-campaign/grey-cloaks/session-2026-12-18-session-1.transcript-timestamped.txt
   - C:/dev/sharn-campaign/grey-cloaks/session-2026-12-18-session-1.transcript-speakers.txt
-  - "JL's handout: Ramirez dossier, 2026-12-18"
+  - 'JL''s handout: Ramirez dossier, 2026-12-18'
 gallery:
   - src: /images/album/siberys-session-1-the-umbilical.webp
-    alt: "Eberron and the umbilical to Siberys, twenty years after First Contact"
-    caption: "Lexical rendering: Eberron and the umbilical to Siberys, twenty years after First Contact - Siberys, Session 1"
+    alt: Eberron and the umbilical to Siberys, twenty years after First Contact
+    caption: 'Lexical rendering: Eberron and the umbilical to Siberys, twenty years after First Contact - Siberys, Session 1'
   - src: /images/album/siberys-session-1-the-dream.webp
-    alt: "Rhea Ward's dream in hypersleep, shown as the turning pages of a book"
-    caption: "Lexical rendering: Rhea Ward's dream in hypersleep, shown as the turning pages of a book - Siberys, Session 1"
+    alt: Rhea Ward's dream in hypersleep, shown as the turning pages of a book
+    caption: 'Lexical rendering: Rhea Ward''s dream in hypersleep, shown as the turning pages of a book - Siberys, Session 1'
   - src: /images/album/siberys-session-1-ramirez.webp
-    alt: "Lieutenant Commander Olan Ramirez in the Library Bar"
-    caption: "Lexical rendering: Lieutenant Commander Olan Ramirez in the Library Bar - Siberys, Session 1"
+    alt: Lieutenant Commander Olan Ramirez in the Library Bar
+    caption: 'Lexical rendering: Lieutenant Commander Olan Ramirez in the Library Bar - Siberys, Session 1'
   - src: /images/album/siberys-session-1-corked.webp
-    alt: "Shony Hemlock holds the poisoned glass out to the waiter"
-    caption: "Lexical rendering: Shony Hemlock holds the poisoned glass out to the waiter - Siberys, Session 1"
+    alt: Shony Hemlock holds the poisoned glass out to the waiter
+    caption: 'Lexical rendering: Shony Hemlock holds the poisoned glass out to the waiter - Siberys, Session 1'
   - src: /images/album/siberys-session-1-the-firefight.webp
-    alt: "Ramirez and Shony Hemlock return fire in the Library Bar"
-    caption: "Lexical rendering: Ramirez and Shony Hemlock return fire in the Library Bar - Siberys, Session 1"
+    alt: Ramirez and Shony Hemlock return fire in the Library Bar
+    caption: 'Lexical rendering: Ramirez and Shony Hemlock return fire in the Library Bar - Siberys, Session 1'
   - src: /images/album/siberys-session-1-shillelagh.webp
-    alt: "Rhea Ward strikes a gunman with her staff, grown over with crystal"
-    caption: "Lexical rendering: Rhea Ward strikes a gunman with her staff, grown over with crystal - Siberys, Session 1"
+    alt: Rhea Ward strikes a gunman with her staff, grown over with crystal
+    caption: 'Lexical rendering: Rhea Ward strikes a gunman with her staff, grown over with crystal - Siberys, Session 1'
   - src: /images/album/siberys-session-1-the-grenade.webp
-    alt: "The waiter throws a grenade at Rhea Ward in the corridor"
-    caption: "Lexical rendering: The waiter throws a grenade at Rhea Ward in the corridor - Siberys, Session 1"
+    alt: The waiter throws a grenade at Rhea Ward in the corridor
+    caption: 'Lexical rendering: The waiter throws a grenade at Rhea Ward in the corridor - Siberys, Session 1'
   - src: /images/album/siberys-session-1-catapult.webp
-    alt: "Shony Hemlock casts catapult at the fleeing waiter"
-    caption: "Lexical rendering: Shony Hemlock casts catapult at the fleeing waiter - Siberys, Session 1"
+    alt: Shony Hemlock casts catapult at the fleeing waiter
+    caption: 'Lexical rendering: Shony Hemlock casts catapult at the fleeing waiter - Siberys, Session 1'
   - src: /images/album/siberys-session-1-guest-services.webp
-    alt: "The secretary in Guest Services, with her hands up"
-    caption: "Lexical rendering: The secretary in Guest Services, with her hands up - Siberys, Session 1"
+    alt: The secretary in Guest Services, with her hands up
+    caption: 'Lexical rendering: The secretary in Guest Services, with her hands up - Siberys, Session 1'
   - src: /images/album/siberys-session-1-the-bridge.webp
-    alt: "Commander Green Jeans on the bridge of Siberys"
-    caption: "Lexical rendering: Commander Green Jeans on the bridge of Siberys - Siberys, Session 1"
+    alt: Commander Green Jeans on the bridge of Siberys
+    caption: 'Lexical rendering: Commander Green Jeans on the bridge of Siberys - Siberys, Session 1'
   - src: /images/album/siberys-session-1-brandenburg.webp
-    alt: "Director Brandenburg at his desk, a telephone in each hand"
-    caption: "Lexical rendering: Director Brandenburg at his desk, a telephone in each hand - Siberys, Session 1"
+    alt: Director Brandenburg at his desk, a telephone in each hand
+    caption: 'Lexical rendering: Director Brandenburg at his desk, a telephone in each hand - Siberys, Session 1'
 published: '2026-12-19'
 campaigns:
   - siberys
