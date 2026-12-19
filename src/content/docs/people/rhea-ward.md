@@ -1,6 +1,10 @@
 ---
 title: Rhea Ward
 description: A kalashtar ensign of Astral Command and science officer of the Grey Cloaks' mission to Eberron, sent to the planet on her first assignment. Played by Nico.
+image:
+  src: /images/album/siberys-session-1-shillelagh.webp
+  alt: "Rhea Ward strikes a gunman with her staff, grown over with crystal"
+  caption: "Lexical rendering: Rhea Ward strikes a gunman with her staff, grown over with crystal - Siberys, Session 1"
 type: person
 kind: people
 tags:

@@ -26,6 +26,10 @@ tags:
   - Locke Pierce
   - Zero-One
   - The dragon between
+image:
+  src: /images/album/siberys-session-1-the-briefing.webp
+  alt: "Ramirez briefs Shony Hemlock and Rhea Ward in the Library Bar"
+  caption: "Lexical rendering: Ramirez briefs Shony Hemlock and Rhea Ward in the Library Bar - Siberys, Session 1"
 sidebar:
   order: 401
 type: report
@@ -37,6 +41,40 @@ sources:
   - C:/dev/sharn-campaign/grey-cloaks/session-2026-12-18-session-1.transcript-timestamped.txt
   - C:/dev/sharn-campaign/grey-cloaks/session-2026-12-18-session-1.transcript-speakers.txt
   - "JL's handout: Ramirez dossier, 2026-12-18"
+gallery:
+  - src: /images/album/siberys-session-1-the-umbilical.webp
+    alt: "Eberron and the umbilical to Siberys, twenty years after First Contact"
+    caption: "Lexical rendering: Eberron and the umbilical to Siberys, twenty years after First Contact - Siberys, Session 1"
+  - src: /images/album/siberys-session-1-the-dream.webp
+    alt: "Rhea Ward's dream in hypersleep, shown as the turning pages of a book"
+    caption: "Lexical rendering: Rhea Ward's dream in hypersleep, shown as the turning pages of a book - Siberys, Session 1"
+  - src: /images/album/siberys-session-1-ramirez.webp
+    alt: "Lieutenant Commander Olan Ramirez in the Library Bar"
+    caption: "Lexical rendering: Lieutenant Commander Olan Ramirez in the Library Bar - Siberys, Session 1"
+  - src: /images/album/siberys-session-1-corked.webp
+    alt: "Shony Hemlock holds the poisoned glass out to the waiter"
+    caption: "Lexical rendering: Shony Hemlock holds the poisoned glass out to the waiter - Siberys, Session 1"
+  - src: /images/album/siberys-session-1-the-firefight.webp
+    alt: "Ramirez and Shony Hemlock return fire in the Library Bar"
+    caption: "Lexical rendering: Ramirez and Shony Hemlock return fire in the Library Bar - Siberys, Session 1"
+  - src: /images/album/siberys-session-1-shillelagh.webp
+    alt: "Rhea Ward strikes a gunman with her staff, grown over with crystal"
+    caption: "Lexical rendering: Rhea Ward strikes a gunman with her staff, grown over with crystal - Siberys, Session 1"
+  - src: /images/album/siberys-session-1-the-grenade.webp
+    alt: "The waiter throws a grenade at Rhea Ward in the corridor"
+    caption: "Lexical rendering: The waiter throws a grenade at Rhea Ward in the corridor - Siberys, Session 1"
+  - src: /images/album/siberys-session-1-catapult.webp
+    alt: "Shony Hemlock casts catapult at the fleeing waiter"
+    caption: "Lexical rendering: Shony Hemlock casts catapult at the fleeing waiter - Siberys, Session 1"
+  - src: /images/album/siberys-session-1-guest-services.webp
+    alt: "The secretary in Guest Services, with her hands up"
+    caption: "Lexical rendering: The secretary in Guest Services, with her hands up - Siberys, Session 1"
+  - src: /images/album/siberys-session-1-the-bridge.webp
+    alt: "Commander Green Jeans on the bridge of Siberys"
+    caption: "Lexical rendering: Commander Green Jeans on the bridge of Siberys - Siberys, Session 1"
+  - src: /images/album/siberys-session-1-brandenburg.webp
+    alt: "Director Brandenburg at his desk, a telephone in each hand"
+    caption: "Lexical rendering: Director Brandenburg at his desk, a telephone in each hand - Siberys, Session 1"
 published: '2026-12-19'
 campaigns:
   - siberys
@@ -59,6 +97,9 @@ The passages set in italics are the narration as it was spoken at the table.
 
 > *We will fade in and see a blue planet in space with, from the navel of the planet, there's like an umbilical wire connected to a space station in a geosynchronous orbit. Maybe a title card. Eberron, twenty years later.*
 
+![Eberron and the umbilical to Siberys, twenty years after First Contact](/images/album/siberys-session-1-the-umbilical.webp)
+*Eberron and the umbilical to Siberys, twenty years after First Contact.*
+
 Shony Hemlock and Rhea Ward came from Sigil on the same ship. No gate reaches Eberron, so the passage was made asleep in pods and took weeks. Each had been told to come to the station and meet a Lieutenant Commander of the Grey Cloaks named Olan Ramirez.
 
 Shony dreamed in black and white. In Dave's words it was a "noir" and "Kafkaesque dream where I'm chasing someone who's always getting around the corner just as I turn my corner. There's no way that I can catch up to my quarry."
@@ -66,6 +107,9 @@ Shony dreamed in black and white. In Dave's words it was a "noir" and "Kafkaesqu
 Rhea's dreams grew more vivid the closer the ship came to Eberron.
 
 > *Yours are more like illustrations from a book as the pages flip. You see a battle between three huge dragons locked in some sort of cosmic struggle in the sky, crashing to the ground, and through the ground, and into the planet's core, you see the page turns, an image of a king on a parapet with a large royal family gathered around. The page turns again, you see a stern-faced elven warrior holding a sword up in the air. A fiery storm rains down around him. The page turns again. A pale empress standing at a balcony as dark clouds gather around her. The page turns again, and something quite odd. A young scholar at a table with a quill, scrawling figures onto a scroll.*
+
+![Rhea Ward's dream in hypersleep, shown as the turning pages of a book](/images/album/siberys-session-1-the-dream.webp)
+*Rhea Ward's dream in hypersleep, shown as the turning pages of a book.*
 
 Rhea studied the scholar (Insight 20).
 
@@ -95,6 +139,9 @@ Shony reached the bar first and read the room (Insight 21). He marked Rhea, who 
 ### Olan Ramirez
 
 > *Beautiful elf woman. She's got blonde hair and a messy bun. She has a really huge scar on her face and an eye patch, a sort of a shiny plastic steel metal eye patch. She's all by herself. She's got a glass of some dark wine and she's reading a leather-bound book.*
+
+![Lieutenant Commander Olan Ramirez in the Library Bar](/images/album/siberys-session-1-ramirez.webp)
+*Lieutenant Commander Olan Ramirez in the Library Bar.*
 
 The book was *A Buttress of Windsor*, a Maverick Aswell novel "about a young architect who falls in love with her client, the Queen of England." Ramirez greeted Rhea as someone she already knew and Shony as a stranger.
 
@@ -136,6 +183,9 @@ Shony put the Company at the Sovereignty's disposal and said he meant to introdu
 
 She tossed a tattered, yellowed pamphlet onto the table. "This is what we're dealing with here," she said. "They're simple people, but quite dangerous." A second sheet had come with it by accident: the record of an earlier recruit, missing in action.
 
+![Ramirez briefs Shony Hemlock and Rhea Ward in the Library Bar](/images/album/siberys-session-1-the-briefing.webp)
+*Ramirez briefs Shony Hemlock and Rhea Ward in the Library Bar.*
+
 > **Ramirez:** You're not the first recruits I've sent on a mission down to Eberron.
 >
 > **Rhea:** The same mission?
@@ -176,6 +226,9 @@ Ramirez stopped. Shony took the glass from her and smelled it. The waiter was sw
 
 > **Shony:** It's corked. Taste it.
 
+![Shony Hemlock holds the poisoned glass out to the waiter](/images/album/siberys-session-1-corked.webp)
+*Shony Hemlock holds the poisoned glass out to the waiter.*
+
 > *He takes the glass and you can sense a great deal of fear in his eyes as he, his hand shakes and he brings it to his lips. Drops the glass. Drops the tray, turns to run.*
 
 Shony swept the waiter's legs as he turned (a natural 20). The man flew into a neighbouring table and sent appetizers and glassware over the couple sitting at it.
@@ -190,9 +243,15 @@ There were four of them, Eberronians in working clothes plainer than anything el
 
 He shot Shony for 10. Another fired at the bartender, a third into a group of young women, and the fourth at Ramirez. Ramirez flipped the table over for a shield and brought out a rifle that fired three poison-tipped rounds a turn. Her first volley killed one man and bloodied another.
 
+![Ramirez and Shony Hemlock return fire in the Library Bar](/images/album/siberys-session-1-the-firefight.webp)
+*Ramirez and Shony Hemlock return fire in the Library Bar.*
+
 Rhea ran at the man shooting at the bar and cast *shillelagh*, and crystal grew over her staff. Her first blow missed. The waiter picked himself up and ran for the door. Shony dropped to one knee, drew his bolt gun, read his target and shot him for 11, then went flat behind the overturned table.
 
 The gunmen shouted "Death to traitors! Death to Locke Pierce!" and fired into the crowd. Two patrons were struck dead. Ramirez killed a second gunman with three hits. Rhea struck again with a natural 20 for 19 and brought her man down with a blow to the head. Ramirez finished the last with another critical hit.
+
+![Rhea Ward strikes a gunman with her staff, grown over with crystal](/images/album/siberys-session-1-shillelagh.webp)
+*Rhea Ward strikes a gunman with her staff, grown over with crystal.*
 
 > **Ramirez:** Follow that waiter!
 
@@ -202,7 +261,13 @@ Rhea reached the corridor first.
 
 > *He turns around. You can see a look of terror in this guy's face. Tears streaming down his face. For the dragon! For the dragon between! And he throws something at you.*
 
+![The waiter throws a grenade at Rhea Ward in the corridor](/images/album/siberys-session-1-the-grenade.webp)
+*The waiter throws a grenade at Rhea Ward in the corridor.*
+
 It was a grenade. Rhea failed to get clear (Dexterity save 4) and took 20. Shony ran past her through the blast, picked a chunk of debris off the floor and cast *catapult* through his pocket watch at ninety feet. The waiter failed his save and took 16. He had 10 hit points.
+
+![Shony Hemlock casts catapult at the fleeing waiter](/images/album/siberys-session-1-catapult.webp)
+*Shony Hemlock casts catapult at the fleeing waiter.*
 
 Shony helped Rhea up. "You all right, Ensign?" "I'm good, thank you."
 
@@ -232,6 +297,9 @@ B4 is a hotel floor. The sirens had stopped, the corridor was empty and the door
 
 > *Two hands come up from behind the desk. Don't shoot. I just work here.*
 
+![The secretary in Guest Services, with her hands up](/images/album/siberys-session-1-guest-services.webp)
+*The secretary in Guest Services, with her hands up.*
+
 A halfling woman of fifty or sixty stood up behind it, a secretary to Director Brandenburg, born on Eberron. Shony introduced himself as "Shony Hemlock, Internal Affairs", of Humanoid Resources. She found Festoon's file and remembered the name.
 
 > **Secretary:** Oh no, I do remember this name. He came very highly recommended.
@@ -250,6 +318,9 @@ The bridge is the control room at the top of the station's middle section, and C
 
 An Eberron broadcast was already reporting an attack on the Eberron space station, Siberys. Company officials shouted orders at one another and ran with papers. Rhea (Perception 18) picked out the calmest person in the room, a male elf in Astral Command uniform, and went to him.
 
+![Commander Green Jeans on the bridge of Siberys](/images/album/siberys-session-1-the-bridge.webp)
+*Commander Green Jeans on the bridge of Siberys.*
+
 > **Rhea:** I am here on behalf of Lieutenant Ramirez. We were in the Library Bar when the attack happened.
 >
 > **Officer:** My name is Commander Green Jeans. You saw it yourself, with your own eyes?
@@ -261,6 +332,9 @@ Green Jeans took them to the Director.
 ### Director Brandenburg
 
 Brandenburg, the Company executive in charge of the station, was a heavyset man behind a desk with a telephone in each hand.
+
+![Director Brandenburg at his desk, a telephone in each hand](/images/album/siberys-session-1-brandenburg.webp)
+*Director Brandenburg at his desk, a telephone in each hand.*
 
 > **Brandenburg:** Ain't no man gonna attack me here on Siberys.
 

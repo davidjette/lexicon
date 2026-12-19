@@ -1,6 +1,10 @@
 ---
 title: Shony Hemlock
 description: A Company investigator from Sigil, attached to the Grey Cloaks on Eberron, who caught the poisoned glass in the Library Bar. Played by Dave.
+image:
+  src: /images/album/siberys-session-1-corked.webp
+  alt: "Shony Hemlock holds the poisoned glass out to the waiter"
+  caption: "Lexical rendering: Shony Hemlock holds the poisoned glass out to the waiter - Siberys, Session 1"
 type: person
 kind: people
 tags:

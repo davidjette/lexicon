@@ -1,6 +1,10 @@
 ---
 title: Siberys
 description: The Company's new station in geosynchronous orbit over Eberron, tied to the planet by an umbilical elevator and run like a shopping mall.
+image:
+  src: /images/album/siberys-session-1-the-umbilical.webp
+  alt: "Eberron and the umbilical to Siberys, twenty years after First Contact"
+  caption: "Lexical rendering: Eberron and the umbilical to Siberys, twenty years after First Contact - Siberys, Session 1"
 tags:
   - Siberys
   - Siberys Station

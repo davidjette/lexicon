@@ -1,6 +1,10 @@
 ---
 title: The Attack on the Library Bar
 description: A Separatist poisoning attempt and shooting aboard the station Siberys, twenty years after First Contact, aimed at Olan Ramirez of the Grey Cloaks.
+image:
+  src: /images/album/siberys-session-1-the-firefight.webp
+  alt: "Ramirez and Shony Hemlock return fire in the Library Bar"
+  caption: "Lexical rendering: Ramirez and Shony Hemlock return fire in the Library Bar - Siberys, Session 1"
 type: conflict
 kind: history
 tags:

@@ -1,6 +1,10 @@
 ---
 title: Olan Ramirez
 description: A Lieutenant Commander of the Grey Cloaks who runs an unsanctioned mission against the Separatists of Eberron from the station Siberys.
+image:
+  src: /images/album/siberys-session-1-ramirez.webp
+  alt: "Lieutenant Commander Olan Ramirez in the Library Bar"
+  caption: "Lexical rendering: Lieutenant Commander Olan Ramirez in the Library Bar - Siberys, Session 1"
 type: person
 kind: people
 tags:

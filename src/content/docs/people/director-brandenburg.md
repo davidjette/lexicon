@@ -1,6 +1,10 @@
 ---
 title: Director Brandenburg
 description: The Company executive in charge of the station Siberys, who hired the waiter that tried to poison Olan Ramirez on a club owner's recommendation.
+image:
+  src: /images/album/siberys-session-1-brandenburg.webp
+  alt: "Director Brandenburg at his desk, a telephone in each hand"
+  caption: "Lexical rendering: Director Brandenburg at his desk, a telephone in each hand - Siberys, Session 1"
 type: person
 kind: people
 tags:

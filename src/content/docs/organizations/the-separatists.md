@@ -1,6 +1,10 @@
 ---
 title: The Separatists
 description: The armed movement on Eberron that opposes Locke Pierce and the Sovereignty, said to follow a prophet called Archimedes and to hold a weapon from the Hells.
+image:
+  src: /images/album/siberys-session-1-the-grenade.webp
+  alt: "The waiter throws a grenade at Rhea Ward in the corridor"
+  caption: "Lexical rendering: The waiter throws a grenade at Rhea Ward in the corridor - Siberys, Session 1"
 type: organization
 kind: organizations
 tags:
