@@ -36,6 +36,7 @@ sources:
 - worldanvil/sources/wa/city-of-knives2C-pt-ii-report.txt
 - worldanvil/sources/infantaverse/The Unforeseen__THE UNFORESEEN.txt
 - worldanvil/CANON.md
+- sources/sessions/siberys-2026-12-18-session-1.md
 published: '2026-09-10'
 wa:
   slug: billy-tremblepike-person
@@ -68,6 +69,10 @@ He believes proximity to the Karnathi court is a career. He believes the four de
 ## The Grand Theatre
 
 Tremblepike was in the audience at the Grand Theatre in Sharn when the conductor Krespo turned on the house and the orchestra became dozens of demonic apparitions. Much of the audience was killed. He was not: **the party escaped with Heighrick, Goldenhew, Tremblepike and Sominyard.** Four Crimson Sun agents pulled him out of a massacre while running a mole hunt against two of the other three men they were carrying. See [City of Knives, Pt II](/lore/city-of-knives-pt-ii/).
+
+## Twenty years after First Contact
+
+In [Siberys — Session 1](/sessions/siberys-session-1/) a news broadcast heard aboard the station [Siberys](/places/siberys-station/) named him as Duke Billy Tremblepike. It reported that his grandson, Private First Class Rigobert Tremblepike, had been killed at the age of 23 in a pre-dawn assault by the Army of the Inspired, one of more than a thousand Khorvarian dead that day in [the war in Sarlona](/history/the-war-in-sarlona/).
 
 ---
 

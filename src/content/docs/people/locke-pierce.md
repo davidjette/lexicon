@@ -63,6 +63,7 @@ sources:
   - "sources/dave/2026-09-29-rekkenmark-twatmarsh-jl-notes.md"
   - sources/sessions/korth-2026-11-20-summary.md
   - sources/dave/2026-11-21-epilogue-answers.md
+  - sources/sessions/siberys-2026-12-18-session-1.md
 published: '2026-09-10'
 wa:
   slug: locke-pierce-person
@@ -102,6 +103,7 @@ gallery:
 campaigns:
   - unforeseen
   - the-unforeseen-strike-back
+  - siberys
 ---
 
 **Warforged · Artificer / Armorer · [The Unforeseen](/organizations/the-unforeseen/), then The Hundreds · Ancient Relic Specialist, Director of the Rekkenmark Newham Annex, leader of the Warforged nation of the Mournlands, and of Eberron under the Sovereignty of Realms at last report · **Alive****
@@ -238,6 +240,12 @@ Eric replied: "And I won't be forgetting what you've done either." Afterwards [R
 ## Fate
 
 By the end of the campaign Locke Pierce had taken the skies of Sharn. A capital ship settled out of the fog each morning and handed out fruit in orderly lines to a city his dossier said was forty-seven days from famine, and the access that let it do so was granted by a Chancellor who knew what he was granting. Somebody gave Zilspar Farm away to the Empire, and in [Korth Ep 23](/sessions/korth-ep-23-the-father-of-the-hundreds/) he said that he had tipped off the Empire to the location of a handful of Fulcrum agents. In [Korth Ep 22](/sessions/korth-ep-22-the-reckoning-of-the-mother/) a ship of his Hundreds dropped a [Ruby Nova](/items/ruby-nova/) on the valley of the Ivory Lazaret, and Korth was destroyed by a Ruby Nova as well. At last report he led Eberron as its claimant under [the Sovereignty of Realms](/organizations/the-sovereignty-of-realms/), with a Sovereignty fleet in orbit operated by the Lexicon and his Hundreds holding the airspace and nearly all military power in Sharn. Eric the Cleric, publicly declared dead, had told him to his face that he would kill him. Eberron later joined the Sovereignty. About a hundred years later, after the betrayal of the Lexicon, the Sovereignty banned artificial intelligence on all its planets, all droids and warforged included. Whether Pierce was alive by then is not stated. See [the Starweaver Act](/lore/the-starweaver-act/).
+
+## System Administrator
+
+Twenty years after First Contact, Pierce holds the title of System Administrator. In [Siberys — Session 1](/sessions/siberys-session-1/) a news broadcast aboard the station [Siberys](/places/siberys-station/) reported that Khorvarian forces and Company mercenaries were fighting the Army of the Inspired on the continent of Sarlona, that 50,000 Khorvarians had died there, and that "System Administrator Locke Pierce is currently attending a prayer ceremony in East Sharn with her holiness Zero-One." The picture showed him and [Zero-One](/people/zero-one-fema-nolan/) at prayer for the dead under the caption "A nation mourns". See [the war in Sarlona](/history/the-war-in-sarlona/).
+
+Captain Zagnut of [Leef](/places/leef/) was appointed by him. [Director Brandenburg](/people/director-brandenburg/) of Siberys, who has never met him, called himself a supporter and said, "I think he's going to make some wonderful changes." [The Separatists](/organizations/the-separatists/) who [attacked the Library Bar](/history/the-library-bar-attack/) on the station fired on its patrons shouting "Fuck Locke Pierce! Fuck the Sovereignty!" and "Death to traitors! Death to Locke Pierce!"
 
 ## Beliefs
 

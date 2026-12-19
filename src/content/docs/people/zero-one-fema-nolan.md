@@ -43,6 +43,7 @@ sources:
   - worldanvil/images/rebel-factions/06.jpg
   - sources/documents/2026-09-14-nico-sharn-ep-19-council-of-sharn.md
   - 'Esther Crona, as revised by Nico, 2026-10-07'
+  - sources/sessions/siberys-2026-12-18-session-1.md
 published: '2026-09-10'
 wa:
   slug: zero-one-28fema-nolan29-person
@@ -65,6 +66,7 @@ gallery:
     caption: "Lexical rendering: Dario defends Matt Matheny's people and Fema Nolan - Korth Ep 22, The Reckoning of the Mother"
 campaigns:
   - the-unforeseen-strike-back
+  - siberys
 ---
 
 **Human · Paladin of the Silver Flame · Leader of Fulcrum · Alive**
@@ -130,6 +132,8 @@ In [Korth Ep 18](/sessions/korth-ep-18-the-pilgrims-camp/) she was found at the 
 In [Korth Ep 22](/sessions/korth-ep-22-the-reckoning-of-the-mother/) the *circle of power* in her pewter pendant kept the party alive over Nos Matre. She came up the hill from the burning pilgrim camp with Matt Matheny's followers, holding spells of protection and hope over them while they cast at the Polygon. Joseph Roberts's corsairs pulled her aboard the *Revenge* before the valley was destroyed, and she was aboard as the ship climbed away.
 
 In [Korth Ep 23](/sessions/korth-ep-23-the-father-of-the-hundreds/), on the deck of the *Revenge*, Gemma asked her directly about Zilspar. Zero-One confirmed that it was [Eden](/people/eden/), the blue tiefling, who took her, that the attackers killed everyone and destroyed everything, and that she woke in the hospital with no memory of how she got there. She said that war had ruined the world and had to be brought to an end. She stayed with the ship while the three went to [Mt. Silicon](/places/mt-silicon/), where Locke Pierce admitted that he had tipped off the Empire to the location of Fulcrum's agents. That night Dario sat with her and told her he could not see the Flame, only darkness, fog and smoke. She answered: *"Where there's smoke, there's fire."* She returned to Sharn with Eric and Dario and was at [the Nest](/organizations/the-nest/) when Eric declared his war on the Sovereignty. She and Lorian were expected to side with Dario, who had taken an oath of protection over Eric. <small>(Korth Ep 23)</small>
+
+Twenty years after First Contact she is alive and is styled "her holiness". In [Siberys — Session 1](/sessions/siberys-session-1/) a news broadcast heard aboard the station [Siberys](/places/siberys-station/) reported that System Administrator [Locke Pierce](/people/locke-pierce/) was "attending a prayer ceremony in East Sharn with her holiness Zero-One" for the Khorvarian dead of [the war in Sarlona](/history/the-war-in-sarlona/). The picture showed the two of them at prayer under the caption "A nation mourns".
 
 ## Beliefs
 

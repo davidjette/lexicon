@@ -42,12 +42,14 @@ sources:
 - "The Starsong Awakens site (JL Byrd): Company dossier"
 - "JL's DM notes: Starfall Awakens Notes"
 - sources/dave/2026-12-10-osr3g-uniforms.md
+- sources/sessions/siberys-2026-12-18-session-1.md
 image:
   src: /images/generated/osr3g-2.webp
   alt: "Over the shoulder of an officer in a red Astral Command uniform, looking through a half-closed starship door at a hooded grey cloak standing before a seated, uncloaked officer at a lamplit desk"
   caption: "Lexical rendering of an Astral Command officer peering through a half-closed door at a grey cloak taking orders from a seated officer in shadowy quarters."
 campaigns:
   - starfall-tng
+  - siberys
 ---
 
 **Secret intelligence corps · [Astral Command](/organizations/astral-command/) · [The Sovereignty of Realms](/organizations/the-sovereignty-of-realms/) · Disbanded**
@@ -63,6 +65,14 @@ The corps is known as the grey cloaks. Its formal name, the Office of Special Re
 ## Uniform
 
 Grey cloaks wear the uniform of [Astral Command](/organizations/astral-command/), a force whose departments are told apart by the colour of their uniforms, with a grey cloak over it. <small>(Dave, 2026-12-10; Oral Histories: The Inevitables, 2022-09-26)</small>
+
+## Eberron
+
+Twenty years after First Contact on Eberron, Lieutenant Commander [Olan Ramirez](/people/olan-ramirez/) of the grey cloaks ran a mission against [the Separatists](/organizations/the-separatists/) of that world from the station [Siberys](/places/siberys-station/). It was off the books. "Astral Command does not share my concern for Eberron," she told her recruits in [Siberys — Session 1](/sessions/siberys-session-1/), and the mission was "being run independent of the Command's authority." She gave them kill clearance on any target they saw fit and no further guidance.
+
+Seven other grey cloaks were on the planet. They know one another by a passphrase: "Tough times ahead," answered with "Leave luck to tomorrow." An earlier recruit, a graduate of the Academy, was missing in action there.
+
+The corps was known by name to the Company's director on the station, [Brandenburg](/people/director-brandenburg/), who called it "the secret arm of the Sovereignty" and said, "Can't say I have much esteem for those folks."
 
 ## Light of Xaryxis
 

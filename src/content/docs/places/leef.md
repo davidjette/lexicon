@@ -44,6 +44,7 @@ sources:
   - 'Oral Histories: The Inevitables, 2025-12-18'
   - 'Oral Histories: The Inevitables, 2025-12-21'
   - "JL's DM notes: The Unforeseen Strike Back DM Notes"
+  - sources/sessions/siberys-2026-12-18-session-1.md
 published: '2026-09-10'
 wa:
   slug: leef-location
@@ -57,6 +58,7 @@ gallery:
     caption: 'Leef Lightning Rail and Air-Ship Terminal'
 campaigns:
   - the-unforeseen-strike-back
+  - siberys
 ---
 
 **Town · eastern Khorvaire · Refounded as the Republic of Talenta · Standing**
@@ -106,5 +108,13 @@ Leef soldiers were among the ships that filled the sky above Sharn on the night 
 - **[The temple of Dol Arrah](/places/the-temple-of-dol-arrah/):** the abandoned temple on the hill, once a Black Dove listening station.
 - **The Falcons' Workshop:** the trio's workshop, storehouse, smithy, barracks, armory and sanctuary.
 - **The meeting hall:** the old lightning rail depot, seat of the township's government.
+
+## Twenty years after First Contact
+
+In [Siberys — Session 1](/sessions/siberys-session-1/) Leef is a Company city on the east coast of Khorvaire. Its authority is a Captain Zagnut, appointed by System Administrator [Locke Pierce](/people/locke-pierce/). [Director Brandenburg](/people/director-brandenburg/) of the station [Siberys](/places/siberys-station/) has met him and thinks him "a fine man", and holds that "the Company's done a mighty fine job going down there cleaning things up."
+
+The pamphlets of [the Separatists](/organizations/the-separatists/), signed Publius, give Leef as their place of publication. Lieutenant Commander [Olan Ramirez](/people/olan-ramirez/) of the Grey Cloaks sent [Shony Hemlock](/people/shony-hemlock/) and [Rhea Ward](/people/rhea-ward/) there to find him. Neither had heard of the city.
+
+Leef also has a gentleman's club called the Booby Hatch. Its owner, Sleave McDycle, "a well-established member of the food and guest services industry", recommended the waiter who tried to poison Ramirez in [the attack on the Library Bar](/history/the-library-bar-attack/).
 
 ![Leef Lightning Rail and Air-Ship Terminal 2.png](/images/uploads/leef-lightning-rail-and-air-ship-termina-mu656kho.webp)

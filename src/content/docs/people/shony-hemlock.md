@@ -1,0 +1,73 @@
+---
+title: Shony Hemlock
+description: A Company investigator from Sigil, attached to the Grey Cloaks on Eberron, who caught the poisoned glass in the Library Bar. Played by Dave.
+type: person
+kind: people
+tags:
+- Shony Hemlock
+- Shony
+- Shonough Hemlock
+- Hemlock
+- The Company
+- Sword Coast Trading Company
+- Internal Affairs
+- Humanoid Resources
+- Grey Cloaks
+- Siberys (campaign)
+- Siberys Station
+- The Library Bar
+- Olan Ramirez
+- Rhea Ward
+- Changeling
+- Scroller
+- Player character
+fields:
+  gender: Male
+  species: Changeling, presenting as an astral elf
+  birthplace: Unknown
+  ggmtitle: Investigator, Internal Affairs, Humanoid Resources, the Company
+  status: Alive
+sources:
+- sources/sessions/siberys-2026-12-18-session-1.md
+- sources/dave/2026-11-21-shony-hemlock.md
+- sources/sessions/grey-cloaks-2026-12-04-session-0.md
+published: '2026-12-19'
+campaigns:
+  - siberys
+---
+
+**Changeling, presenting as an astral elf · Rogue (Inquisitive) and wizard · Investigator for [the Company](/organizations/sword-coast-trading-company/) · Alive**
+
+*Also known as:* Shony · Shonough
+
+**Shony Hemlock** is an investigator of [the Company](/organizations/sword-coast-trading-company/), resident in Sigil, and one of the three player characters of the campaign *Siberys*. He is played by Dave. His character sheet is at [Shony Hemlock](/characters/shony-hemlock/). Twenty years after First Contact he came to [Siberys](/places/siberys-station/), the Company's station above Eberron, to work beside the [Grey Cloaks](/organizations/osr3g/) under [Olan Ramirez](/people/olan-ramirez/). Shony is short for Shonough, said "sho' nuff", and is spelled without an e.
+
+## Description
+
+He looks like a young astral elf: thin, precise and dark-skinned, with close-cropped hair, a narrow moustache and a single earring. He wears a suit and tie and no hat. He is a changeling, and the elf is the face he presents. His sidearm is a hand crossbow built to look like a pistol, which he calls his bolt gun. His spell focus is a brass pocket watch, a scroller, on which he also takes his notes. A black cat keeps near him.
+
+## Work
+
+He told [Rhea Ward](/people/rhea-ward/) on the day they met: "I've worked for the Company all my life. My specialty is investigation." His office is Internal Affairs, within Humanoid Resources, and he introduces himself by it: "I'm Shony Hemlock, Internal Affairs." He lives in Sigil and had not dealt with [Astral Command](/organizations/astral-command/) before this posting. He can fly a spacecraft. On his arrival he offered the Sovereignty the Company's help in plain terms: "I'm here to do whatever I can to put the Company at the disposal of the Sovereignty."
+
+He shares Ramirez's view of what Eberron is worth.
+
+> I mean, all that tracks for me, millions of humanoids, potentially billions of warforged. When the gate opens, this is going to be the largest rush of new resources, new workers, new consumers, new culture, new art, new music. These things will flow in both directions.
+
+In a fight he keeps back. "I'll stay behind you if we get into anything too rough," he told Rhea.
+
+## Siberys
+
+In [Siberys — Session 1](/sessions/siberys-session-1/) he woke from three and a half weeks of sleep, read the Library Bar before he sat down, and marked Rhea as an Academy graduate by her walk. He caught Ramirez's contempt for [Director Brandenburg](/people/director-brandenburg/) behind a compliment.
+
+He saw the powder on the rim of the wine glass that a waiter set in front of Ramirez. He questioned the man about the specials, stopped Ramirez with one word as she raised the glass, and handed it to the waiter.
+
+> It's corked. Taste it.
+
+The waiter dropped the glass and ran, and Shony swept his legs from under him. In [the attack that followed](/history/the-library-bar-attack/) a gunman shot him at arm's length. He went to one knee, shot the man with the bolt gun and took cover behind Ramirez's overturned table. In the corridor he ran through the smoke of the grenade that had felled Rhea and killed the fleeing waiter at ninety feet, casting *catapult* through his watch with a piece of the debris.
+
+He then ran the inquiry. He told Ramirez that "certain compliance and background checks were not adhered to", failed to stop the Company's mercenaries from clearing the bodies, picked the lock of Guest Services, and took the waiter's file from the Director's secretary. He told Brandenburg to his face: "Your security is very poor." Brandenburg offered him a place as his inside man. Shony kept his own chain of command: "on the org chart, dotted line to you, absolutely, but I work for Humanoid Resources and Internal Affairs." He took an ordinary room on his expense account and asked for the passenger manifests of every ship that had docked in the previous forty-eight hours.
+
+## Before play
+
+His look and equipment were set by Dave before the campaign began: a thin and precise elf in disguise, "lithe, studious, suspicious", with "a cool earring and a stylish suit". The concept briefing, [Siberys — Session 0](/sessions/siberys-session-0/), describes him as attached to the Grey Cloaks as a private contractor, "a Pinkerton".

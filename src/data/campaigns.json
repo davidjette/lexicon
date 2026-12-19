@@ -130,6 +130,10 @@
 		"overview": "sessions/siberys-session-0",
 		"featured": {
 			"people": [
+				"people/shony-hemlock",
+				"people/rhea-ward",
+				"people/olan-ramirez",
+				"people/director-brandenburg",
 				"people/locke-pierce",
 				"people/eric-the-cleric",
 				"people/gemma-corso",
@@ -137,17 +141,24 @@
 				"people/renn-tal"
 			],
 			"places": [
+				"places/siberys-station",
 				"places/mt-silicon",
 				"places/leef",
 				"places/sharn",
 				"places/new-mourning"
 			],
 			"organizations": [
-				"organizations/the-sovereignty-of-realms"
+				"organizations/the-sovereignty-of-realms",
+				"organizations/the-separatists",
+				"organizations/osr3g"
 			],
-			"history": [],
+			"history": [
+				"history/the-library-bar-attack",
+				"history/the-war-in-sarlona"
+			],
 			"sessions": [
-				"sessions/siberys-session-0"
+				"sessions/siberys-session-0",
+				"sessions/siberys-session-1"
 			],
 			"lore": []
 		}
