@@ -1,27 +1,27 @@
 ---
 title: The Attack on the Library Bar
 description: A Separatist poisoning attempt and shooting aboard the station Siberys, twenty years after First Contact, aimed at Olan Ramirez of the Grey Cloaks.
+tags:
+  - The Attack on the Library Bar
+  - The Library Bar
+  - Siberys Station
+  - Siberys (campaign)
+  - The Separatists
+  - Olan Ramirez
+  - Shony Hemlock
+  - Rhea Ward
+  - Pumpy Festoon
+  - Sleave McDycle
+  - Director Brandenburg
+  - Publius
+  - The dragon between
+  - Grey Cloaks
 image:
-  src: /images/album/siberys-session-1-the-firefight.webp
-  alt: "Ramirez and Shony Hemlock return fire in the Library Bar"
-  caption: "Lexical rendering: Ramirez and Shony Hemlock return fire in the Library Bar - Siberys, Session 1"
+  src: /images/uploads/olan-shoney-in-battle-in-library-bar-syb-mxv0qoxq.webp
+  alt: Ramirez and Shony Hemlock return fire in the Library Bar
+  caption: 'Lexical rendering: Ramirez and Shony Hemlock return fire in the Library Bar - Siberys, Session 1'
 type: conflict
 kind: history
-tags:
-- The Attack on the Library Bar
-- The Library Bar
-- Siberys Station
-- Siberys (campaign)
-- The Separatists
-- Olan Ramirez
-- Shony Hemlock
-- Rhea Ward
-- Pumpy Festoon
-- Sleave McDycle
-- Director Brandenburg
-- Publius
-- The dragon between
-- Grey Cloaks
 icon: fa-shield-halved
 fields:
   type: Assassination attempt and mass shooting
@@ -31,7 +31,7 @@ fields:
   outcome: All five attackers killed; several patrons killed; Ramirez unharmed
   status: Under inquiry by Shony Hemlock and Rhea Ward
 sources:
-- sources/sessions/siberys-2026-12-18-session-1.md
+  - sources/sessions/siberys-2026-12-18-session-1.md
 published: '2026-12-19'
 campaigns:
   - siberys
@@ -62,6 +62,8 @@ Ramirez turned her table over for cover and returned fire with a rifle loaded wi
 The waiter got to his feet during the fight and ran. Ramirez ordered the two after him. Rhea caught up with him first.
 
 > *He turns around. You can see a look of terror in this guy's face. Tears streaming down his face. For the dragon! For the dragon between! And he throws something at you.*
+
+![Rhea chasing waiter - Syberys Spacestation.png](/images/uploads/rhea-chasing-waiter-syberys-spacestation-mxv0s1hh.webp)
 
 The grenade caught Rhea and burned her badly. Shony ran on through the blast and killed the waiter at ninety feet with a piece of the debris, cast from his pocket watch.
 
