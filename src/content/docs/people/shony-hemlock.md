@@ -50,6 +50,14 @@ campaigns:
 
 He looks like a young astral elf: thin, precise and dark-skinned, with close-cropped hair, a narrow moustache and a single earring. He wears a suit and tie and no hat. He is a changeling, and the elf is the face he presents. His sidearm is a hand crossbow built to look like a pistol, which he calls his bolt gun. His spell focus is a brass pocket watch, a scroller, on which he also takes his notes. A black cat keeps near him.
 
+![Studies of Shony Hemlock's head from eight angles](/images/album/shony-hemlock-study-heads.webp)
+
+*Studies of Shony Hemlock's head from eight angles.*
+
+![Studies of Shony Hemlock in combat, wounded, thinking, angry, at ease, straining, laughing and flying a ship](/images/album/shony-hemlock-study-states.webp)
+
+*Studies of Shony Hemlock in combat, wounded, thinking, angry, at ease, straining, laughing and flying a ship.*
+
 ## Work
 
 He told [Rhea Ward](/people/rhea-ward/) on the day they met: "I've worked for the Company all my life. My specialty is investigation." His office is Internal Affairs, within Humanoid Resources, and he introduces himself by it: "I'm Shony Hemlock, Internal Affairs." He lives in Sigil and had not dealt with [Astral Command](/organizations/astral-command/) before this posting. He can fly a spacecraft. On his arrival he offered the Sovereignty the Company's help in plain terms: "I'm here to do whatever I can to put the Company at the disposal of the Sovereignty."

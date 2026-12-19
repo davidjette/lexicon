@@ -18,7 +18,7 @@ tags:
   - Siberys (campaign)
   - The Library Bar
 image:
-  src: /images/uploads/rhea-chasing-waiter-syberys-spacestation-mxv195xl.webp
+  src: /images/album/siberys-session-1-the-grenade.webp
   alt: The waiter throws a grenade at Rhea Ward in the corridor
   caption: 'Lexical rendering: The waiter throws a grenade at Rhea Ward in the corridor - Siberys, Session 1'
 type: organization

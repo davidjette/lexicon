@@ -17,7 +17,7 @@ tags:
   - The dragon between
   - Grey Cloaks
 image:
-  src: /images/uploads/olan-shoney-in-battle-in-library-bar-syb-mxv0qoxq.webp
+  src: /images/album/siberys-session-1-the-firefight.webp
   alt: Ramirez and Shony Hemlock return fire in the Library Bar
   caption: 'Lexical rendering: Ramirez and Shony Hemlock return fire in the Library Bar - Siberys, Session 1'
 type: conflict
@@ -63,7 +63,9 @@ The waiter got to his feet during the fight and ran. Ramirez ordered the two aft
 
 > *He turns around. You can see a look of terror in this guy's face. Tears streaming down his face. For the dragon! For the dragon between! And he throws something at you.*
 
-![Rhea chasing waiter - Syberys Spacestation.png](/images/uploads/rhea-chasing-waiter-syberys-spacestation-mxv0s1hh.webp)
+![The waiter throws a grenade at Rhea Ward in the corridor](/images/album/siberys-session-1-the-grenade.webp)
+
+*The waiter throws a grenade at Rhea Ward in the corridor.*
 
 The grenade caught Rhea and burned her badly. Shony ran on through the blast and killed the waiter at ninety feet with a piece of the debris, cast from his pocket watch.
 

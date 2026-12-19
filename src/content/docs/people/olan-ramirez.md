@@ -2,9 +2,9 @@
 title: Olan Ramirez
 description: A Lieutenant Commander of the Grey Cloaks who runs an unsanctioned mission against the Separatists of Eberron from the station Siberys.
 image:
-  src: /images/album/siberys-session-1-ramirez.webp
-  alt: "Lieutenant Commander Olan Ramirez in the Library Bar"
-  caption: "Lexical rendering: Lieutenant Commander Olan Ramirez in the Library Bar - Siberys, Session 1"
+  src: /images/album/siberys-session-1-ramirez-portrait.webp
+  alt: Lieutenant Commander Olan Ramirez aboard Siberys
+  caption: 'Lexical rendering: Lieutenant Commander Olan Ramirez aboard Siberys - Siberys, Session 1'
 type: person
 kind: people
 tags:
@@ -47,7 +47,11 @@ campaigns:
 
 ## Description
 
-She is a strikingly beautiful elf woman with blonde hair in a messy bun, a very large scar on her face and a shiny steel eye patch. She wears three stripes on her collar. In [Siberys — Session 1](/sessions/siberys-session-1/) she sat alone with a glass of dark wine and a leather-bound Maverick Aswell novel, *A Buttress of Windsor*. She drinks the station's wine and warns newcomers off its ale: "Eberronian ale is atrocious."
+She is a strikingly beautiful elf woman with brown hair in a messy bun, a very large scar on her face and a shiny steel eye patch. She wears three stripes on her collar. In [Siberys — Session 1](/sessions/siberys-session-1/) she sat alone with a glass of dark wine and a leather-bound Maverick Aswell novel, *A Buttress of Windsor*. She drinks the station's wine and warns newcomers off its ale: "Eberronian ale is atrocious."
+
+![Lieutenant Commander Olan Ramirez in the Library Bar](/images/album/siberys-session-1-ramirez.webp)
+
+*Lieutenant Commander Olan Ramirez in the Library Bar.*
 
 She carries a rifle that fires three rounds in quick succession, loaded with poison-tipped bullets. When the shooting began in the Library Bar she flipped her table over for cover and fired from behind it.
 

@@ -2,9 +2,9 @@
 title: Director Brandenburg
 description: The Company executive in charge of the station Siberys, who hired the waiter that tried to poison Olan Ramirez on a club owner's recommendation.
 image:
-  src: /images/album/siberys-session-1-brandenburg.webp
-  alt: "Director Brandenburg at his desk, a telephone in each hand"
-  caption: "Lexical rendering: Director Brandenburg at his desk, a telephone in each hand - Siberys, Session 1"
+  src: /images/album/siberys-session-1-brandenburg-portrait.webp
+  alt: Director Brandenburg in his office on Siberys
+  caption: 'Lexical rendering: Director Brandenburg in his office on Siberys - Siberys, Session 1'
 type: person
 kind: people
 tags:
@@ -47,6 +47,10 @@ Brandenburg is from off-world and has only visited Eberron. He believes in the p
 He told [Rhea Ward](/people/rhea-ward/): "I am the Company man, ma'am. Yes, I live and die by the Company." He supports [Locke Pierce](/people/locke-pierce/), the System Administrator, whom he has never met, and thinks well of Captain Zagnut of [Leef](/places/leef/), whom Pierce appointed. In his view "the Company's done a mighty fine job going down there cleaning things up." He sells the umbilical elevator to the planet as "one of the finest trips in the galaxy", and when [Shony Hemlock](/people/shony-hemlock/) asked whether it delivers its passengers into a toxic wasteland he answered: "Some folks say it's toxic. I think there's a panoply of ways of thinking about this."
 
 He has little regard for the [Grey Cloaks](/organizations/osr3g/), "the secret arm of the Sovereignty", and had heard that one was aboard his station. [Olan Ramirez](/people/olan-ramirez/) holds him in contempt and says in public that he is a capable man.
+
+![Director Brandenburg at his desk, a telephone in each hand](/images/album/siberys-session-1-brandenburg.webp)
+
+*Director Brandenburg at his desk, a telephone in each hand.*
 
 ## The attack
 
