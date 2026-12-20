@@ -81,3 +81,5 @@ On the day Shony Hemlock and [Rhea Ward](/people/rhea-ward/) arrived, a waiter f
 ## Before play
 
 The campaign's concept briefing, [Siberys — Session 0](/sessions/siberys-session-0/), holds the players' first sketches of the station: its plan of a central spire and four arms, its position over [Mt. Silicon](/places/mt-silicon/), and the unfinished gate off its bow.
+
+A later design sketchbook, [Siberys Station - Sketchbook](/places/siberys-station-sketchbook/), redraws the table's TaleSpire model of the station deck by deck and pitches the ship it may have been built from, the SSJ Lathander.

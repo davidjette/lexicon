@@ -207,6 +207,8 @@ gallery:
 
 **Played sessions:** [Siberys — Session 1](/sessions/siberys-session-1/)
 
+**Station design:** [Siberys Station - Sketchbook](/places/siberys-station-sketchbook/)
+
 ## The pitch
 
 Twenty years after First Contact, three young agents of the [Sovereignty](/organizations/the-sovereignty-of-realms/) wake from months of magical sleep above a wounded planet they have only read about. They are Grey Cloaks, the covert hand of a government they trust, sent to find a group of separatists who hold the recipe for a doomsday weapon. Their briefing is thin: the planet is war torn, a race of artificial life forms rules it, the locals are angry, and a terrorist named Archimedes destroys infrastructure. They believe every word.
