@@ -20,6 +20,12 @@ holds the transcript and 120 stills taken every ten seconds. The recordings are
 
 > it could be a company Colony Ship which was commissioned just long enough to be an official Sovereign diplomatic mission for first contact, then turned back oer to the Company to begin colonization. The ship may have been partially designed for this?
 
+## Follow-up 3
+
+After the sketchbook was published:
+
+> this is great.  I want to reimagine the design and breakdown of the SSJ Lathandar. Refer to the SSJ Zanzibar for similar ship construction.  The Lathandar would be roughly the same era of starship construction as the Zanzibar.  For the wider design, I think having the central core and each deck clearly visible and separable in the design (akin to the suacer/engine sections of the Enterprise) will lead to a more apt visual transoformation, while accounting for aspects that would be built a new, like the spire
+
 ## The narration
 
 Machine transcript (faster-whisper large-v3), unedited. Likely mishearings: "permission progress"

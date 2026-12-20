@@ -27,8 +27,8 @@ tags:
   - Grey Cloaks
 image:
   src: /images/album/siberys-sketchbook-hero.webp
-  alt: Siberys station from above, with the gate off the north arm
-  caption: 'Lexical rendering: Siberys station from above, with the gate off the north arm - Siberys Station, Sketchbook'
+  alt: "Siberys station from above, with the gate off the north arm"
+  caption: "Lexical rendering: Siberys station from above, with the gate off the north arm - Siberys Station, Sketchbook"
 type: concept
 kind: places
 icon: fa-satellite
@@ -42,116 +42,125 @@ campaigns:
   - siberys
 gallery:
   - src: /images/album/siberys-sketchbook-plan.webp
-    alt: 'Plan of the station: hub, four arms and the gate'
-    caption: 'Lexical rendering: Plan of the station: hub, four arms and the gate - Siberys Station, Sketchbook'
+    alt: "Plan of the station: hub, four arms and the gate"
+    caption: "Lexical rendering: Plan of the station: hub, four arms and the gate - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-stack.webp
-    alt: Section through the central column, spire to tether
-    caption: 'Lexical rendering: Section through the central column, spire to tether - Siberys Station, Sketchbook'
+    alt: "Section through the central column, spire to tether"
+    caption: "Lexical rendering: Section through the central column, spire to tether - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-spire.webp
-    alt: 'The spire: sensors and communication arrays'
-    caption: 'Lexical rendering: The spire: sensors and communication arrays - Siberys Station, Sketchbook'
+    alt: "The spire: sensors and communication arrays"
+    caption: "Lexical rendering: The spire: sensors and communication arrays - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-tower.webp
-    alt: 'The control tower: traffic control and the big switches'
-    caption: 'Lexical rendering: The control tower: traffic control and the big switches - Siberys Station, Sketchbook'
+    alt: "The control tower: traffic control and the big switches"
+    caption: "Lexical rendering: The control tower: traffic control and the big switches - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-bridge.webp
-    alt: 'The bridge: a gallery of slanted windows over the pads'
-    caption: 'Lexical rendering: The bridge: a gallery of slanted windows over the pads - Siberys Station, Sketchbook'
+    alt: "The bridge: a gallery of slanted windows over the pads"
+    caption: "Lexical rendering: The bridge: a gallery of slanted windows over the pads - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-exec-deck.webp
-    alt: 'Executive deck: the director''s residence and the suites'
-    caption: 'Lexical rendering: Executive deck: the director''s residence and the suites - Siberys Station, Sketchbook'
+    alt: "Executive deck: the director's residence and the suites"
+    caption: "Lexical rendering: Executive deck: the director's residence and the suites - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-library-bar.webp
-    alt: 'Main deck: the Library Bar, its kitchen and the medical rooms'
-    caption: 'Lexical rendering: Main deck: the Library Bar, its kitchen and the medical rooms - Siberys Station, Sketchbook'
+    alt: "Main deck: the Library Bar, its kitchen and the medical rooms"
+    caption: "Lexical rendering: Main deck: the Library Bar, its kitchen and the medical rooms - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-causeway.webp
-    alt: A causeway and its airlock into the hub
-    caption: 'Lexical rendering: A causeway and its airlock into the hub - Siberys Station, Sketchbook'
+    alt: "A causeway and its airlock into the hub"
+    caption: "Lexical rendering: A causeway and its airlock into the hub - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-stores.webp
-    alt: 'Stores: every spare yard is packed'
-    caption: 'Lexical rendering: Stores: every spare yard is packed - Siberys Station, Sketchbook'
+    alt: "Stores: every spare yard is packed"
+    caption: "Lexical rendering: Stores: every spare yard is packed - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-brig.webp
-    alt: The brig, in the stem, with its high ceiling
-    caption: 'Lexical rendering: The brig, in the stem, with its high ceiling - Siberys Station, Sketchbook'
+    alt: "The brig, in the stem, with its high ceiling"
+    caption: "Lexical rendering: The brig, in the stem, with its high ceiling - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-sickbay.webp
-    alt: 'Sickbay: twelve beds, a surgery and the cold-sleep cylinders'
-    caption: 'Lexical rendering: Sickbay: twelve beds, a surgery and the cold-sleep cylinders - Siberys Station, Sketchbook'
+    alt: "Sickbay: twelve beds, a surgery and the cold-sleep cylinders"
+    caption: "Lexical rendering: Sickbay: twelve beds, a surgery and the cold-sleep cylinders - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-residences.webp
-    alt: The lower residences, the best rooms aboard
-    caption: 'Lexical rendering: The lower residences, the best rooms aboard - Siberys Station, Sketchbook'
+    alt: "The lower residences, the best rooms aboard"
+    caption: "Lexical rendering: The lower residences, the best rooms aboard - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-systems.webp
-    alt: 'Systems deck: water, power, air and waste'
-    caption: 'Lexical rendering: Systems deck: water, power, air and waste - Siberys Station, Sketchbook'
+    alt: "Systems deck: water, power, air and waste"
+    caption: "Lexical rendering: Systems deck: water, power, air and waste - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-tether-options.webp
-    alt: Three ways to hang an elevator terminal under the stem
-    caption: 'Lexical rendering: Three ways to hang an elevator terminal under the stem - Siberys Station, Sketchbook'
+    alt: "Three ways to hang an elevator terminal under the stem"
+    caption: "Lexical rendering: Three ways to hang an elevator terminal under the stem - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-north-pad.webp
-    alt: 'North pad: fuelling and maintenance under the deck'
-    caption: 'Lexical rendering: North pad: fuelling and maintenance under the deck - Siberys Station, Sketchbook'
+    alt: "North pad: fuelling and maintenance under the deck"
+    caption: "Lexical rendering: North pad: fuelling and maintenance under the deck - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-north-fighters.webp
-    alt: 'A pitch: the north arm as Astral Command''s flight deck, facing the gate'
-    caption: 'Lexical rendering: A pitch: the north arm as Astral Command''s flight deck, facing the gate - Siberys Station, Sketchbook'
+    alt: "A pitch: the north arm as Astral Command's flight deck, facing the gate"
+    caption: "Lexical rendering: A pitch: the north arm as Astral Command's flight deck, facing the gate - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-east-yard.webp
-    alt: 'East pad: the tanker, and a yard for ships that have come the long way'
-    caption: 'Lexical rendering: East pad: the tanker, and a yard for ships that have come the long way - Siberys Station, Sketchbook'
+    alt: "East pad: the tanker, and a yard for ships that have come the long way"
+    caption: "Lexical rendering: East pad: the tanker, and a yard for ships that have come the long way - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-south-cutaway.webp
-    alt: 'South arm in section: drop-off pad, cabins under the deck, market below'
-    caption: 'Lexical rendering: South arm in section: drop-off pad, cabins under the deck, market below - Siberys Station, Sketchbook'
+    alt: "South arm in section: drop-off pad, cabins under the deck, market below"
+    caption: "Lexical rendering: South arm in section: drop-off pad, cabins under the deck, market below - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-south-cabin.webp
-    alt: A cabin under the south pad
-    caption: 'Lexical rendering: A cabin under the south pad - Siberys Station, Sketchbook'
+    alt: "A cabin under the south pad"
+    caption: "Lexical rendering: A cabin under the south pad - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-west-market.webp
-    alt: 'West arm: four colour keys for the trade centre'
-    caption: 'Lexical rendering: West arm: four colour keys for the trade centre - Siberys Station, Sketchbook'
+    alt: "West arm: four colour keys for the trade centre"
+    caption: "Lexical rendering: West arm: four colour keys for the trade centre - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-gate.webp
-    alt: The gate under construction, docked to the north
-    caption: 'Lexical rendering: The gate under construction, docked to the north - Siberys Station, Sketchbook'
+    alt: "The gate under construction, docked to the north"
+    caption: "Lexical rendering: The gate under construction, docked to the north - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-lathander.webp
-    alt: The SSJ Lathander, before she was cut up
-    caption: 'Lexical rendering: The SSJ Lathander, before she was cut up - Siberys Station, Sketchbook'
+    alt: "The SSJ Lathander: a core, four deck sections and a drive, in the construction of the Zanzibar"
+    caption: "Lexical rendering: The SSJ Lathander: a core, four deck sections and a drive, in the construction of the Zanzibar - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-lathander-voyage.webp
-    alt: The Lathander on the purple gas, bound for a star that had glowed red
-    caption: 'Lexical rendering: The Lathander on the purple gas, bound for a star that had glowed red - Siberys Station, Sketchbook'
-  - src: /images/album/siberys-sketchbook-lathander-livery.webp
-    alt: 'Three liveries: Company hull, Sovereignty envoy, Company hull again'
-    caption: 'Lexical rendering: Three liveries: Company hull, Sovereignty envoy, Company hull again - Siberys Station, Sketchbook'
-  - src: /images/album/siberys-sketchbook-lathander-colony.webp
-    alt: 'The Lathander as a colony ship: sleepers, a hospital, and a station packed in her holds'
-    caption: 'Lexical rendering: The Lathander as a colony ship: sleepers, a hospital, and a station packed in her holds - Siberys Station, Sketchbook'
+    alt: "The Lathander on the purple gas, bound for a star that had glowed red"
+    caption: "Lexical rendering: The Lathander on the purple gas, bound for a star that had glowed red - Siberys Station, Sketchbook"
+  - src: /images/album/siberys-sketchbook-lathander-zanzibar.webp
+    alt: "Design comparison: the SSJ Zanzibar and the SSJ Lathander, one era of shipbuilding"
+    caption: "Lexical rendering: Design comparison: the SSJ Zanzibar and the SSJ Lathander, one era of shipbuilding - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-lathander-profile.webp
-    alt: Profile and plan of the SSJ Lathander, with the salvaged structure tinted
-    caption: 'Lexical rendering: Profile and plan of the SSJ Lathander, with the salvaged structure tinted - Siberys Station, Sketchbook'
+    alt: "Plan and elevation of the SSJ Lathander, with the core tinted"
+    caption: "Lexical rendering: Plan and elevation of the SSJ Lathander, with the core tinted - Siberys Station, Sketchbook"
+  - src: /images/album/siberys-sketchbook-lathander-separation.webp
+    alt: "Built to come apart: the core, four deck sections, the drive and the sails"
+    caption: "Lexical rendering: Built to come apart: the core, four deck sections, the drive and the sails - Siberys Station, Sketchbook"
+  - src: /images/album/siberys-sketchbook-lathander-colony.webp
+    alt: "The Lathander as a colony ship: sleepers under the decks, a hospital and a lift in the core"
+    caption: "Lexical rendering: The Lathander as a colony ship: sleepers under the decks, a hospital and a lift in the core - Siberys Station, Sketchbook"
+  - src: /images/album/siberys-sketchbook-lathander-livery.webp
+    alt: "Three liveries: Company hull, Sovereignty envoy, Company hull again"
+    caption: "Lexical rendering: Three liveries: Company hull, Sovereignty envoy, Company hull again - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-lathander-conversion.webp
-    alt: 'How a ship becomes a station: stood on her stern, flight decks swung out'
-    caption: 'Lexical rendering: How a ship becomes a station: stood on her stern, flight decks swung out - Siberys Station, Sketchbook'
+    alt: "How a ship becomes a station: decks undocked and run out on new causeways"
+    caption: "Lexical rendering: How a ship becomes a station: decks undocked and run out on new causeways - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-breaking.webp
-    alt: Warforged crews break the Lathander and raise the station from her
-    caption: 'Lexical rendering: Warforged crews break the Lathander and raise the station from her - Siberys Station, Sketchbook'
+    alt: "Warforged crews undock the Lathander's decks and raise the station from her"
+    caption: "Lexical rendering: Warforged crews undock the Lathander's decks and raise the station from her - Siberys Station, Sketchbook"
+  - src: /images/album/siberys-sketchbook-newbuild.webp
+    alt: "What was built new: the spire, the causeways, the tether and the gate"
+    caption: "Lexical rendering: What was built new: the spire, the causeways, the tether and the gate - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-brandenburg.webp
-    alt: Director Brandenburg at his desk over the south pad
-    caption: 'Lexical rendering: Director Brandenburg at his desk over the south pad - Siberys Station, Sketchbook'
+    alt: "Director Brandenburg at his desk over the south pad"
+    caption: "Lexical rendering: Director Brandenburg at his desk over the south pad - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-green-jeans.webp
-    alt: Commander Green Jeans, the one Astral Command officer on a Company bridge
-    caption: 'Lexical rendering: Commander Green Jeans, the one Astral Command officer on a Company bridge - Siberys Station, Sketchbook'
+    alt: "Commander Green Jeans, the one Astral Command officer on a Company bridge"
+    caption: "Lexical rendering: Commander Green Jeans, the one Astral Command officer on a Company bridge - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-ramirez.webp
-    alt: Olan Ramirez at her table, with both doors in sight
-    caption: 'Lexical rendering: Olan Ramirez at her table, with both doors in sight - Siberys Station, Sketchbook'
+    alt: "Olan Ramirez at her table, with both doors in sight"
+    caption: "Lexical rendering: Olan Ramirez at her table, with both doors in sight - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-shony-room.webp
-    alt: Shony Hemlock in the ordinary room he asked for
-    caption: 'Lexical rendering: Shony Hemlock in the ordinary room he asked for - Siberys Station, Sketchbook'
+    alt: "Shony Hemlock in the ordinary room he asked for"
+    caption: "Lexical rendering: Shony Hemlock in the ordinary room he asked for - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-rhea-window.webp
-    alt: Rhea Ward at a lower port, looking down the tether
-    caption: 'Lexical rendering: Rhea Ward at a lower port, looking down the tether - Siberys Station, Sketchbook'
+    alt: "Rhea Ward at a lower port, looking down the tether"
+    caption: "Lexical rendering: Rhea Ward at a lower port, looking down the tether - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-guest-services.webp
-    alt: Macaroni Gorilla Salad in Guest Services, level B4
-    caption: 'Lexical rendering: Macaroni Gorilla Salad in Guest Services, level B4 - Siberys Station, Sketchbook'
+    alt: "Macaroni Gorilla Salad in Guest Services, level B4"
+    caption: "Lexical rendering: Macaroni Gorilla Salad in Guest Services, level B4 - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-tinselfoot.webp
-    alt: 'Customer Services: Gerald Tinselfoot and the passenger manifests'
-    caption: 'Lexical rendering: Customer Services: Gerald Tinselfoot and the passenger manifests - Siberys Station, Sketchbook'
+    alt: "Customer Services: Gerald Tinselfoot and the passenger manifests"
+    caption: "Lexical rendering: Customer Services: Gerald Tinselfoot and the passenger manifests - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-company-staff.webp
-    alt: 'Company staff: security, medical officers, the bartender, a porter'
-    caption: 'Lexical rendering: Company staff: security, medical officers, the bartender, a porter - Siberys Station, Sketchbook'
+    alt: "Company staff: security, medical officers, the bartender, a porter"
+    caption: "Lexical rendering: Company staff: security, medical officers, the bartender, a porter - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-terminal.webp
-    alt: A Lexicon terminal beside the lifts
-    caption: 'Lexical rendering: A Lexicon terminal beside the lifts - Siberys Station, Sketchbook'
+    alt: "A Lexicon terminal beside the lifts"
+    caption: "Lexical rendering: A Lexicon terminal beside the lifts - Siberys Station, Sketchbook"
 ---
 
 **Siberys · the station · a production sketchbook · drawn 20 December 2026**
@@ -281,7 +290,7 @@ The gate is docked to the north. When it is finished it opens a direct way to an
 
 ## The SSJ Lathander
 
-![The SSJ Lathander, before she was cut up](/images/album/siberys-sketchbook-lathander.webp)
+![The SSJ Lathander: a core, four deck sections and a drive, in the construction of the Zanzibar](/images/album/siberys-sketchbook-lathander.webp)
 
 The station looks like Sovereignty construction because most of it may once have been a ship. Seventy percent of Siberys, and perhaps as much as ninety, could be the dismantled hull of the vessel that carried [Andromeda Starweaver](/people/andromeda-starweaver/) from Toril to Eberron: the **SSJ Lathander**.
 
@@ -292,33 +301,58 @@ The station looks like Sovereignty construction because most of it may once have
 
 The crossing took many weeks, possibly months. She may have been the only ship available that could make so fast a jump so far from Toril with a reasonable expectation of coming home.
 
+### One era of shipbuilding
+
+![Design comparison: the SSJ Zanzibar and the SSJ Lathander, one era of shipbuilding](/images/album/siberys-sketchbook-lathander-zanzibar.webp)
+
+The Lathander would be of roughly the same era of starship construction as [the SSJ Zanzibar](/items/the-ssj-zanzibar/), and built the same way: black deck plate edged with armoured pods, a blockhouse over the decks, gunner pits, banks of engines astern and retractable laser sails on masts. The Zanzibar carries thirty-three at most. A colony ship of the same yards could be many times her size.
+
+### A core and four decks
+
+![Plan and elevation of the SSJ Lathander, with the core tinted](/images/album/siberys-sketchbook-lathander-profile.webp)
+
+Her central core and each of her decks could be plainly visible and separable in the design, akin to the saucer and engine sections of the Enterprise.
+
+| Section | What it could hold |
+|---|---|
+| The core | A tower through the middle of the ship: the bridge on top, the main deck level with the flight decks, and below them stores, brig, hospital, crew quarters, water and machinery around one lift, down to the tanks on the keel |
+| Four deck sections | Identical flight decks docked against the core at bow, stern, port and starboard, with holds and sleeper berths under the plate |
+| The drive | A block of engines clamped to the stern deck |
+| The sails | Laser sails on masts over each deck |
+
+![Built to come apart: the core, four deck sections, the drive and the sails](/images/album/siberys-sketchbook-lathander-separation.webp)
+
+### A colony ship in envoy's dress
+
+![The Lathander as a colony ship: sleepers under the decks, a hospital and a lift in the core](/images/album/siberys-sketchbook-lathander-colony.webp)
+
+She could have been a Company colony ship, commissioned just long enough to serve as an official Sovereignty diplomatic mission for First Contact, and then turned back over to [the Company](/organizations/sword-coast-trading-company/) to begin colonisation. She may have been partly designed for it. A ship that comes apart at the clamps arrives as a station in kit form.
+
 ![Three liveries: Company hull, Sovereignty envoy, Company hull again](/images/album/siberys-sketchbook-lathander-livery.webp)
 
-She could have been a Company colony ship, commissioned just long enough to serve as an official Sovereignty diplomatic mission for First Contact, and then turned back over to [the Company](/organizations/sword-coast-trading-company/) to begin colonisation.
+### From ship to station
 
-![The Lathander as a colony ship: sleepers, a hospital, and a station packed in her holds](/images/album/siberys-sketchbook-lathander-colony.webp)
+![How a ship becomes a station: decks undocked and run out on new causeways](/images/album/siberys-sketchbook-lathander-conversion.webp)
 
-She may have been partly designed for it. A colony ship arrives with sleepers, a hospital, good quarters for her own officers and holds full of prefabricated structure, and Siberys has all four.
+Built this way, the change from ship to station is short. The core stays where it is. The sails come down, and the drive is unclamped and taken away. Each deck section is undocked and run out from the core on a new causeway, where it becomes an arm with a landing pad.
 
-![Profile and plan of the SSJ Lathander, with the salvaged structure tinted](/images/album/siberys-sketchbook-lathander-profile.webp)
-
-If Siberys was a ship, the ship can be reconstructed by working backwards from what was preserved. The control systems, the water and the lift are packed into the core of the column, as they would be along a keel.
-
-![How a ship becomes a station: stood on her stern, flight decks swung out](/images/album/siberys-sketchbook-lathander-conversion.webp)
-
-One way to read the model: the column is her hull stood on its stern, the spire is her bowsprit, the tank cluster is her engine room, and the four arms are four flight decks swung out on hinges that were built into her at the yard.
-
-![Warforged crews break the Lathander and raise the station from her](/images/album/siberys-sketchbook-breaking.webp)
+![Warforged crews undock the Lathander's decks and raise the station from her](/images/album/siberys-sketchbook-breaking.webp)
 
 The warforged and the Company probably built the station together, with ordinary metals mined on Eberron, the Sovereignty's construction methods and warforged labour. Eberron was not a spacefaring world when it was found, so most of what it has in orbit came from outside the system.
 
+![What was built new: the spire, the causeways, the tether and the gate](/images/album/siberys-sketchbook-newbuild.webp)
+
+Some of the station would have to be built new: the spire over the bridge, the four causeways, the tether and its anchor, and the gate. The bare east causeway and its empty airlock could be new work that was never fitted out.
+
 | In the model | What a converted ship would explain |
 |---|---|
-| No spare room; stores stuffed into service tunnels | A hull that was made for another purpose |
+| No spare room; stores stuffed into service tunnels | A core that was made for a ship's crew |
 | A twelve-bed hospital with cold-sleep cylinders | The colony ship's sickbay, kept whole |
 | The best residences at the bottom of the stem | Quarters for the ship's own staff |
-| Controls, water and the lift packed into the core | A ship's spine |
-| Four arms of one pattern | Four flight decks of one ship |
+| Controls, water and the lift packed into the core | The ship's core, kept whole |
+| Four arms of one pattern | Four deck sections of one ship |
+| Cabins under the south pad | Sleeper berths under a flight deck |
+| Long bare causeways | New work, added to carry the decks out from the core |
 
 ## Who is aboard
 
@@ -369,3 +403,4 @@ Level B4 is a hotel floor. Counting down from the main deck through stores, brig
 - What the east causeway and its empty airlock are for.
 - Who else calls at Siberys besides ships from Toril.
 - Whether the Lathander was the Sovereignty's ship lent to the Company or the Company's ship lent to the Sovereignty.
+- Which of the Lathander's deck sections became which arm, and what became of her drive.
