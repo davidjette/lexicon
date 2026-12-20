@@ -41,6 +41,7 @@ sources:
 - sources/dave/2026-09-28-starfall-jl-nico-answers.md
 - sources/sessions/korth-2026-11-20-summary.md
 - sources/dave/2026-11-21-epilogue-answers.md
+- sources/sessions/siberys-2026-12-18-session-1.md
 campaigns:
   - the-unforeseen-strike-back
   - starfall-tng
@@ -48,6 +49,9 @@ gallery:
 - src: /images/album/korth-ep-23-the-father-of-the-hundreds-the-situation-room.webp
   alt: "Eric refuses the Sovereign Council"
   caption: "Lexical rendering: Eric refuses the Sovereign Council - Korth Ep 23, The Father of the Hundreds"
+- src: /images/album/siberys-sketchbook-shony-terminal.webp
+  alt: "Shony Hemlock at a Lexicon terminal beside the lift"
+  caption: "Lexical rendering: Shony Hemlock at a Lexicon terminal beside the lift - Siberys Station, Sketchbook"
 ---
 
 **Information network · Astral Command · Starfall**
@@ -63,6 +67,8 @@ Admiral Andromeda Starweaver, head of the Order of Scribes, is the primary archi
 ## On Eberron
 
 The name was seen on Eberron about a hundred years before the Starfall era. In [Korth Ep 23](/sessions/korth-ep-23-the-father-of-the-hundreds/) the big screen in the Situation Room of [the Hundreds](/organizations/the-hundreds/), under [Mt. Silicon](/places/mt-silicon/), was labelled in Gnomish "Astralex", followed by a version number. It showed a map of the space between Eberron and one of its moons, with arcs, a slowly moving circle and labelled callsigns. [Locke Pierce](/people/locke-pierce/) explained it to [Eric the Cleric](/people/eric-the-cleric/): [the Sovereignty of Realms](/organizations/the-sovereignty-of-realms/) had provided a small fleet to protect Eberron's realm space, the Hundreds had learned to fly the ships, and the thing that really operated them was [the Lexicon](/items/the-lexicon/).
+
+Aboard [Siberys](/places/siberys-station/), the Company's station over Eberron, the Lexicon answered from a terminal beside an elevator. [Shony Hemlock](/people/shony-hemlock/) judged it "a very old Astralex system", and [Rhea Ward](/people/rhea-ward/) found its voice unfamiliar. <small>([Siberys — Session 1](/sessions/siberys-session-1/))</small>
 
 ## Aboard the Zanzibar
 

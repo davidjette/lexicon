@@ -105,8 +105,8 @@ gallery:
     alt: "The gate under construction, docked to the north"
     caption: "Lexical rendering: The gate under construction, docked to the north - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-lathander.webp
-    alt: "The SSJ Lathander: a core, four deck sections and a drive, in the construction of the Zanzibar"
-    caption: "Lexical rendering: The SSJ Lathander: a core, four deck sections and a drive, in the construction of the Zanzibar - Siberys Station, Sketchbook"
+    alt: "The SSJ Lathander: a short ship built round a core, with her sensor head at the bow"
+    caption: "Lexical rendering: The SSJ Lathander: a short ship built round a core, with her sensor head at the bow - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-lathander-voyage.webp
     alt: "The Lathander on the purple gas, bound for a star that had glowed red"
     caption: "Lexical rendering: The Lathander on the purple gas, bound for a star that had glowed red - Siberys Station, Sketchbook"
@@ -114,26 +114,29 @@ gallery:
     alt: "Design comparison: the SSJ Zanzibar and the SSJ Lathander, one era of shipbuilding"
     caption: "Lexical rendering: Design comparison: the SSJ Zanzibar and the SSJ Lathander, one era of shipbuilding - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-lathander-profile.webp
-    alt: "Plan and elevation of the SSJ Lathander, with the core tinted"
-    caption: "Lexical rendering: Plan and elevation of the SSJ Lathander, with the core tinted - Siberys Station, Sketchbook"
+    alt: "The Lathander from above, with her profile and head-on view; the core is filled in"
+    caption: "Lexical rendering: The Lathander from above, with her profile and head-on view; the core is filled in - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-lathander-separation.webp
-    alt: "Built to come apart: the core, four deck sections, the drive and the sails"
-    caption: "Lexical rendering: Built to come apart: the core, four deck sections, the drive and the sails - Siberys Station, Sketchbook"
+    alt: "Built to come apart: the core, four decks and the sails"
+    caption: "Lexical rendering: Built to come apart: the core, four decks and the sails - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-lathander-colony.webp
-    alt: "The Lathander as a colony ship: sleepers under the decks, a hospital and a lift in the core"
-    caption: "Lexical rendering: The Lathander as a colony ship: sleepers under the decks, a hospital and a lift in the core - Siberys Station, Sketchbook"
+    alt: "The Lathander as a colony ship: sleepers and mezzanines in the decks, a hospital and one long shaft in the core"
+    caption: "Lexical rendering: The Lathander as a colony ship: sleepers and mezzanines in the decks, a hospital and one long shaft in the core - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-lathander-livery.webp
     alt: "Three liveries: Company hull, Sovereignty envoy, Company hull again"
     caption: "Lexical rendering: Three liveries: Company hull, Sovereignty envoy, Company hull again - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-lathander-conversion.webp
-    alt: "How a ship becomes a station: decks undocked and run out on new causeways"
-    caption: "Lexical rendering: How a ship becomes a station: decks undocked and run out on new causeways - Siberys Station, Sketchbook"
+    alt: "How a ship becomes a station: decks released, the core pitched up, the decks run out into the cross"
+    caption: "Lexical rendering: How a ship becomes a station: decks released, the core pitched up, the decks run out into the cross - Siberys Station, Sketchbook"
+  - src: /images/album/siberys-sketchbook-lathander-mezzanine.webp
+    alt: "The causeways: mezzanine galleries from inside the decks, drawn out and joined end to end"
+    caption: "Lexical rendering: The causeways: mezzanine galleries from inside the decks, drawn out and joined end to end - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-breaking.webp
-    alt: "Warforged crews undock the Lathander's decks and raise the station from her"
-    caption: "Lexical rendering: Warforged crews undock the Lathander's decks and raise the station from her - Siberys Station, Sketchbook"
+    alt: "Warforged crews stand the Lathander's core on end and run her decks out"
+    caption: "Lexical rendering: Warforged crews stand the Lathander's core on end and run her decks out - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-newbuild.webp
-    alt: "What was built new: the spire, the causeways, the tether and the gate"
-    caption: "Lexical rendering: What was built new: the spire, the causeways, the tether and the gate - Siberys Station, Sketchbook"
+    alt: "What was built new, in red: the spire, the tether and the gate. The causeways, hatched, are adapted from the ship"
+    caption: "Lexical rendering: What was built new, in red: the spire, the tether and the gate. The causeways, hatched, are adapted from the ship - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-brandenburg.webp
     alt: "Director Brandenburg at his desk over the south pad"
     caption: "Lexical rendering: Director Brandenburg at his desk over the south pad - Siberys Station, Sketchbook"
@@ -161,6 +164,9 @@ gallery:
   - src: /images/album/siberys-sketchbook-terminal.webp
     alt: "A Lexicon terminal beside the lifts"
     caption: "Lexical rendering: A Lexicon terminal beside the lifts - Siberys Station, Sketchbook"
+  - src: /images/album/siberys-sketchbook-shony-terminal.webp
+    alt: "Shony Hemlock at a Lexicon terminal beside the lift"
+    caption: "Lexical rendering: Shony Hemlock at a Lexicon terminal beside the lift - Siberys Station, Sketchbook"
 ---
 
 **Siberys · the station · a production sketchbook · drawn 20 December 2026**
@@ -290,7 +296,7 @@ The gate is docked to the north. When it is finished it opens a direct way to an
 
 ## The SSJ Lathander
 
-![The SSJ Lathander: a core, four deck sections and a drive, in the construction of the Zanzibar](/images/album/siberys-sketchbook-lathander.webp)
+![The SSJ Lathander: a short ship built round a core, with her sensor head at the bow](/images/album/siberys-sketchbook-lathander.webp)
 
 The station looks like Sovereignty construction because most of it may once have been a ship. Seventy percent of Siberys, and perhaps as much as ninety, could be the dismantled hull of the vessel that carried [Andromeda Starweaver](/people/andromeda-starweaver/) from Toril to Eberron: the **SSJ Lathander**.
 
@@ -305,54 +311,63 @@ The crossing took many weeks, possibly months. She may have been the only ship a
 
 ![Design comparison: the SSJ Zanzibar and the SSJ Lathander, one era of shipbuilding](/images/album/siberys-sketchbook-lathander-zanzibar.webp)
 
-The Lathander would be of roughly the same era of starship construction as [the SSJ Zanzibar](/items/the-ssj-zanzibar/), and built the same way: black deck plate edged with armoured pods, a blockhouse over the decks, gunner pits, banks of engines astern and retractable laser sails on masts. The Zanzibar carries thirty-three at most. A colony ship of the same yards could be many times her size.
+The Lathander would be of roughly the same era of starship construction as [the SSJ Zanzibar](/items/the-ssj-zanzibar/), and built the same way: black deck plate edged with armoured pods, a blockhouse, gunner pits, a drive section at the rear in the Zanzibar's style and retractable laser sails on masts. The Zanzibar carries thirty-three at most. A colony ship of the same yards could be many times her size.
 
-### A core and four decks
+### A short ship round a core
 
-![Plan and elevation of the SSJ Lathander, with the core tinted](/images/album/siberys-sketchbook-lathander-profile.webp)
+![The Lathander from above, with her profile and head-on view; the core is filled in](/images/album/siberys-sketchbook-lathander-profile.webp)
 
-Her central core and each of her decks could be plainly visible and separable in the design, akin to the saucer and engine sections of the Enterprise.
+She could be a short ship. Siberys has no clear bow, stern or middle section, with the possible exception of a core that the central axis of the station consumed. Her core and each of her decks could be plainly visible and separable in the design, akin to the saucer and engine sections of the Enterprise.
 
-| Section | What it could hold |
+| Section | Where it sits |
 |---|---|
-| The core | A tower through the middle of the ship: the bridge on top, the main deck level with the flight decks, and below them stores, brig, hospital, crew quarters, water and machinery around one lift, down to the tanks on the keel |
-| Four deck sections | Identical flight decks docked against the core at bow, stern, port and starboard, with holds and sleeper berths under the plate |
-| The drive | A block of engines clamped to the stern deck |
-| The sails | Laser sails on masts over each deck |
+| The core | A central section along her length, shaped like the main deck at its widest |
+| The sensor | The polyhedral sensor from the top of the station, prominent in her design. It is drawn here as her nose |
+| Upper deck | Stacked above the core, with the sails on top |
+| Lower deck | Stacked below the core, drawn up tight to the rest of the ship |
+| Port and starboard decks | To either side, at a slight bias to the main deck |
+| The drive | At the rear, in the same style as the Zanzibar's |
 
-![Built to come apart: the core, four deck sections, the drive and the sails](/images/album/siberys-sketchbook-lathander-separation.webp)
+![Built to come apart: the core, four decks and the sails](/images/album/siberys-sketchbook-lathander-separation.webp)
 
 ### A colony ship in envoy's dress
 
-![The Lathander as a colony ship: sleepers under the decks, a hospital and a lift in the core](/images/album/siberys-sketchbook-lathander-colony.webp)
+![The Lathander as a colony ship: sleepers and mezzanines in the decks, a hospital and one long shaft in the core](/images/album/siberys-sketchbook-lathander-colony.webp)
 
-She could have been a Company colony ship, commissioned just long enough to serve as an official Sovereignty diplomatic mission for First Contact, and then turned back over to [the Company](/organizations/sword-coast-trading-company/) to begin colonisation. She may have been partly designed for it. A ship that comes apart at the clamps arrives as a station in kit form.
+She could have been a Company colony ship, commissioned just long enough to serve as an official Sovereignty diplomatic mission for First Contact, and then turned back over to [the Company](/organizations/sword-coast-trading-company/) to begin colonisation. She may have been partly designed for it. A ship whose decks lift away from her core arrives as a station in kit form.
 
 ![Three liveries: Company hull, Sovereignty envoy, Company hull again](/images/album/siberys-sketchbook-lathander-livery.webp)
 
 ### From ship to station
 
-![How a ship becomes a station: decks undocked and run out on new causeways](/images/album/siberys-sketchbook-lathander-conversion.webp)
+![How a ship becomes a station: decks released, the core pitched up, the decks run out into the cross](/images/album/siberys-sketchbook-lathander-conversion.webp)
 
-Built this way, the change from ship to station is short. The core stays where it is. The sails come down, and the drive is unclamped and taken away. Each deck section is undocked and run out from the core on a new causeway, where it becomes an arm with a landing pad.
+The change could go in three moves. The upper and lower decks and the two side decks are removed from the core. The core is pitched up, bow first, to stand as the central axis of the station, and the drive section at its foot becomes the core energy system. The four decks are then moved into the cross formation.
 
-![Warforged crews undock the Lathander's decks and raise the station from her](/images/album/siberys-sketchbook-breaking.webp)
+![The causeways: mezzanine galleries from inside the decks, drawn out and joined end to end](/images/album/siberys-sketchbook-lathander-mezzanine.webp)
 
-The warforged and the Company probably built the station together, with ordinary metals mined on Eberron, the Sovereignty's construction methods and warforged labour. Eberron was not a spacefaring world when it was found, so most of what it has in orbit came from outside the system.
+The decks are attached to the core by causeways, which could be adapted from the mezzanines inside the decks.
 
-![What was built new: the spire, the causeways, the tether and the gate](/images/album/siberys-sketchbook-newbuild.webp)
+![Warforged crews stand the Lathander's core on end and run her decks out](/images/album/siberys-sketchbook-breaking.webp)
 
-Some of the station would have to be built new: the spire over the bridge, the four causeways, the tether and its anchor, and the gate. The bare east causeway and its empty airlock could be new work that was never fitted out.
+The warforged and the Company probably built the station together, with ordinary metals mined on Eberron, the Sovereignty's construction methods and warforged labour. Eberron was not a spacefaring world when it was found, so most of what it has in orbit came from outside the system. The exterior pieces of the Lathander's engines may themselves have been stripped for parts.
+
+![What was built new, in red: the spire, the tether and the gate. The causeways, hatched, are adapted from the ship](/images/album/siberys-sketchbook-newbuild.webp)
+
+The spire and the vertical tether are built new, and so is the gate. The bare east causeway and its empty airlock could be work that was never fitted out.
 
 | In the model | What a converted ship would explain |
 |---|---|
+| No clear bow, stern or middle | A short ship, with a core that became the central axis |
+| A polyhedral sensor at the very top | The ship's sensor, carried up when the core was pitched |
 | No spare room; stores stuffed into service tunnels | A core that was made for a ship's crew |
 | A twelve-bed hospital with cold-sleep cylinders | The colony ship's sickbay, kept whole |
 | The best residences at the bottom of the stem | Quarters for the ship's own staff |
 | Controls, water and the lift packed into the core | The ship's core, kept whole |
-| Four arms of one pattern | Four deck sections of one ship |
-| Cabins under the south pad | Sleeper berths under a flight deck |
-| Long bare causeways | New work, added to carry the decks out from the core |
+| Energy systems at the bottom of the stack | The ship's drive section |
+| Four arms of one pattern | The upper, lower, port and starboard decks of one ship |
+| Cabins under the south pad | Sleeper berths inside a deck |
+| Long bare causeways | Mezzanines from inside the decks, adapted |
 
 ## Who is aboard
 
@@ -394,6 +409,10 @@ Level B4 is a hotel floor. Counting down from the main deck through stores, brig
 
 ![A Lexicon terminal beside the lifts](/images/album/siberys-sketchbook-terminal.webp)
 
+![Shony Hemlock at a Lexicon terminal beside the lift](/images/album/siberys-sketchbook-shony-terminal.webp)
+
+In play the Lexicon answered from a terminal by the elevator, asked how it could help, and sent Shony and Rhea to level B4.
+
 ## Still on the drawing board
 
 - Where the umbilical elevator lands, and what its terminal looks like.
@@ -403,4 +422,4 @@ Level B4 is a hotel floor. Counting down from the main deck through stores, brig
 - What the east causeway and its empty airlock are for.
 - Who else calls at Siberys besides ships from Toril.
 - Whether the Lathander was the Sovereignty's ship lent to the Company or the Company's ship lent to the Sovereignty.
-- Which of the Lathander's deck sections became which arm, and what became of her drive.
+- Which of the Lathander's decks became which arm, and where the pieces stripped from her engines went.

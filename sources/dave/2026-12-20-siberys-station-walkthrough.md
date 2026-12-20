@@ -30,6 +30,37 @@ After the sketchbook was published:
 
 > redo the company staff image with fantasy races please, from Eberron/Forgotten realms, and adapt their outfits to be in the Starfall style and look
 
+## Follow-up 5
+
+After the second Lathander design (a core with four decks docked in a cross) was published:
+
+> The Lathandar needs work again.  I can see how the original Zanzibaris sort of cross-shaped, but this is too literal. Imagine this instead: a central section shaped like the main deck, an upper deck and lower deck stacked above, and a port/starboard dections at slight bias to the main deck, the drive section at the rear in the same style as the zanzibar and the sails on top.  The side sections and the top and bottom sections are removed and attached but causeways adapted from the interior deck mezzanines, and the drive section becomes the core energy system at the bottom of the station.  The spire and the vertical tether are built new.  the exterior engine pieces are possible themselves are stripped for parts.  show me some ship silouhettes and concepts before proceeding too far this time, open the sampels when done
+
+## Follow-up 6
+
+On the first round of samples (two numbered silhouette sheets and concepts A to E, in
+`drafts/siberys-sketchbook/samples-v3/`):
+
+> I like side profiel 5 and 4 (5 for how snubbed it is with definted sections, 4 becausde is has a corridor/conntector)  and 3/4 4 and 3 (4 for clearly separable side sections, 4 the same, iwth easy separation) I think a shorter model is important since there is no clear 'bow/stern/central section of the siberys, with the potential exception of a 'core' section which is consumed by the central axis of the station. its possible a central bow is pitched up to be the central core-through-energy system and then the other sections moved into the cross formation
+
+## Follow-up 7
+
+On the second round of samples (F to I, in `drafts/siberys-sketchbook/samples-v4/`: six short
+silhouettes, the candidate ship, its three views, and the core pitching up in four stages):
+
+> this is good.  I think the lower deck can be pulled a little tighter to the res of the ship, my fave view is the H view from above.  Go with that please. and make sure the polyhedral censor at the top of the station in the actual Talespire walkthrough is prominent in the craft design.  the rest I think is excellent. adapt the article to fit as well.
+
+> go all the way to publish please
+
+## Follow-up 8
+
+While the third design was being drawn, Dave supplied a finished picture (Shony Hemlock leaning to a
+wall terminal beside a lift door) and asked for the gallery to be checked:
+
+> added a good adjusted image to downloads that could be added! maybe tot he Astralex article as well?
+
+> remove the rejected images from the gallery if they're in there
+
 ## The narration
 
 Machine transcript (faster-whisper large-v3), unedited. Likely mishearings: "permission progress"
