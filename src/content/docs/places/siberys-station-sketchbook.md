@@ -156,8 +156,8 @@ gallery:
     alt: "Customer Services: Gerald Tinselfoot and the passenger manifests"
     caption: "Lexical rendering: Customer Services: Gerald Tinselfoot and the passenger manifests - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-company-staff.webp
-    alt: "Company staff: security, medical officers, the bartender, a porter"
-    caption: "Lexical rendering: Company staff: security, medical officers, the bartender, a porter - Siberys Station, Sketchbook"
+    alt: "Company staff in Starfall dress: hobgoblin and dragonborn security, an elf medical officer, a tiefling healer, a dwarf bartender, a half-orc porter"
+    caption: "Lexical rendering: Company staff in Starfall dress: hobgoblin and dragonborn security, an elf medical officer, a tiefling healer, a dwarf bartender, a half-orc porter - Siberys Station, Sketchbook"
   - src: /images/album/siberys-sketchbook-terminal.webp
     alt: "A Lexicon terminal beside the lifts"
     caption: "Lexical rendering: A Lexicon terminal beside the lifts - Siberys Station, Sketchbook"
@@ -390,7 +390,7 @@ Level B4 is a hotel floor. Counting down from the main deck through stores, brig
 
 ![Customer Services: Gerald Tinselfoot and the passenger manifests](/images/album/siberys-sketchbook-tinselfoot.webp)
 
-![Company staff: security, medical officers, the bartender, a porter](/images/album/siberys-sketchbook-company-staff.webp)
+![Company staff in Starfall dress: hobgoblin and dragonborn security, an elf medical officer, a tiefling healer, a dwarf bartender, a half-orc porter](/images/album/siberys-sketchbook-company-staff.webp)
 
 ![A Lexicon terminal beside the lifts](/images/album/siberys-sketchbook-terminal.webp)
 

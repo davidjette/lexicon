@@ -26,6 +26,10 @@ After the sketchbook was published:
 
 > this is great.  I want to reimagine the design and breakdown of the SSJ Lathandar. Refer to the SSJ Zanzibar for similar ship construction.  The Lathandar would be roughly the same era of starship construction as the Zanzibar.  For the wider design, I think having the central core and each deck clearly visible and separable in the design (akin to the suacer/engine sections of the Enterprise) will lead to a more apt visual transoformation, while accounting for aspects that would be built a new, like the spire
 
+## Follow-up 4
+
+> redo the company staff image with fantasy races please, from Eberron/Forgotten realms, and adapt their outfits to be in the Starfall style and look
+
 ## The narration
 
 Machine transcript (faster-whisper large-v3), unedited. Likely mishearings: "permission progress"
