@@ -27,8 +27,8 @@ tags:
   - Grey Cloaks
 image:
   src: /images/album/siberys-sketchbook-hero.webp
-  alt: "Siberys station from above, with the gate off the north arm"
-  caption: "Lexical rendering: Siberys station from above, with the gate off the north arm - Siberys Station, Sketchbook"
+  alt: Siberys station from above, with the gate off the north arm
+  caption: 'Lexical rendering: Siberys station from above, with the gate off the north arm - Siberys Station, Sketchbook'
 type: concept
 kind: places
 icon: fa-satellite
@@ -42,123 +42,123 @@ campaigns:
   - siberys
 gallery:
   - src: /images/album/siberys-sketchbook-plan.webp
-    alt: "Plan of the station: hub, four arms and the gate"
-    caption: "Lexical rendering: Plan of the station: hub, four arms and the gate - Siberys Station, Sketchbook"
+    alt: 'Plan of the station: hub, four arms and the gate'
+    caption: 'Lexical rendering: Plan of the station: hub, four arms and the gate - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-stack.webp
-    alt: "Section through the central column, spire to tether"
-    caption: "Lexical rendering: Section through the central column, spire to tether - Siberys Station, Sketchbook"
+    alt: Section through the central column, spire to tether
+    caption: 'Lexical rendering: Section through the central column, spire to tether - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-spire.webp
-    alt: "The spire: sensors and communication arrays"
-    caption: "Lexical rendering: The spire: sensors and communication arrays - Siberys Station, Sketchbook"
+    alt: 'The spire: sensors and communication arrays'
+    caption: 'Lexical rendering: The spire: sensors and communication arrays - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-tower.webp
-    alt: "The control tower: traffic control and the big switches"
-    caption: "Lexical rendering: The control tower: traffic control and the big switches - Siberys Station, Sketchbook"
+    alt: 'The control tower: traffic control and the big switches'
+    caption: 'Lexical rendering: The control tower: traffic control and the big switches - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-bridge.webp
-    alt: "The bridge: a gallery of slanted windows over the pads"
-    caption: "Lexical rendering: The bridge: a gallery of slanted windows over the pads - Siberys Station, Sketchbook"
+    alt: 'The bridge: a gallery of slanted windows over the pads'
+    caption: 'Lexical rendering: The bridge: a gallery of slanted windows over the pads - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-exec-deck.webp
-    alt: "Executive deck: the director's residence and the suites"
-    caption: "Lexical rendering: Executive deck: the director's residence and the suites - Siberys Station, Sketchbook"
+    alt: 'Executive deck: the director''s residence and the suites'
+    caption: 'Lexical rendering: Executive deck: the director''s residence and the suites - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-library-bar.webp
-    alt: "Main deck: the Library Bar, its kitchen and the medical rooms"
-    caption: "Lexical rendering: Main deck: the Library Bar, its kitchen and the medical rooms - Siberys Station, Sketchbook"
+    alt: 'Main deck: the Library Bar, its kitchen and the medical rooms'
+    caption: 'Lexical rendering: Main deck: the Library Bar, its kitchen and the medical rooms - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-causeway.webp
-    alt: "A causeway and its airlock into the hub"
-    caption: "Lexical rendering: A causeway and its airlock into the hub - Siberys Station, Sketchbook"
+    alt: A causeway and its airlock into the hub
+    caption: 'Lexical rendering: A causeway and its airlock into the hub - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-stores.webp
-    alt: "Stores: every spare yard is packed"
-    caption: "Lexical rendering: Stores: every spare yard is packed - Siberys Station, Sketchbook"
+    alt: 'Stores: every spare yard is packed'
+    caption: 'Lexical rendering: Stores: every spare yard is packed - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-brig.webp
-    alt: "The brig, in the stem, with its high ceiling"
-    caption: "Lexical rendering: The brig, in the stem, with its high ceiling - Siberys Station, Sketchbook"
+    alt: The brig, in the stem, with its high ceiling
+    caption: 'Lexical rendering: The brig, in the stem, with its high ceiling - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-sickbay.webp
-    alt: "Sickbay: twelve beds, a surgery and the cold-sleep cylinders"
-    caption: "Lexical rendering: Sickbay: twelve beds, a surgery and the cold-sleep cylinders - Siberys Station, Sketchbook"
+    alt: 'Sickbay: twelve beds, a surgery and the cold-sleep cylinders'
+    caption: 'Lexical rendering: Sickbay: twelve beds, a surgery and the cold-sleep cylinders - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-residences.webp
-    alt: "The lower residences, the best rooms aboard"
-    caption: "Lexical rendering: The lower residences, the best rooms aboard - Siberys Station, Sketchbook"
+    alt: The lower residences, the best rooms aboard
+    caption: 'Lexical rendering: The lower residences, the best rooms aboard - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-systems.webp
-    alt: "Systems deck: water, power, air and waste"
-    caption: "Lexical rendering: Systems deck: water, power, air and waste - Siberys Station, Sketchbook"
+    alt: 'Systems deck: water, power, air and waste'
+    caption: 'Lexical rendering: Systems deck: water, power, air and waste - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-tether-options.webp
-    alt: "Three ways to hang an elevator terminal under the stem"
-    caption: "Lexical rendering: Three ways to hang an elevator terminal under the stem - Siberys Station, Sketchbook"
+    alt: Three ways to hang an elevator terminal under the stem
+    caption: 'Lexical rendering: Three ways to hang an elevator terminal under the stem - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-north-pad.webp
-    alt: "North pad: fuelling and maintenance under the deck"
-    caption: "Lexical rendering: North pad: fuelling and maintenance under the deck - Siberys Station, Sketchbook"
+    alt: 'North pad: fuelling and maintenance under the deck'
+    caption: 'Lexical rendering: North pad: fuelling and maintenance under the deck - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-north-fighters.webp
-    alt: "A pitch: the north arm as Astral Command's flight deck, facing the gate"
-    caption: "Lexical rendering: A pitch: the north arm as Astral Command's flight deck, facing the gate - Siberys Station, Sketchbook"
+    alt: 'A pitch: the north arm as Astral Command''s flight deck, facing the gate'
+    caption: 'Lexical rendering: A pitch: the north arm as Astral Command''s flight deck, facing the gate - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-east-yard.webp
-    alt: "East pad: the tanker, and a yard for ships that have come the long way"
-    caption: "Lexical rendering: East pad: the tanker, and a yard for ships that have come the long way - Siberys Station, Sketchbook"
+    alt: 'East pad: the tanker, and a yard for ships that have come the long way'
+    caption: 'Lexical rendering: East pad: the tanker, and a yard for ships that have come the long way - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-south-cutaway.webp
-    alt: "South arm in section: drop-off pad, cabins under the deck, market below"
-    caption: "Lexical rendering: South arm in section: drop-off pad, cabins under the deck, market below - Siberys Station, Sketchbook"
+    alt: 'South arm in section: drop-off pad, cabins under the deck, market below'
+    caption: 'Lexical rendering: South arm in section: drop-off pad, cabins under the deck, market below - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-south-cabin.webp
-    alt: "A cabin under the south pad"
-    caption: "Lexical rendering: A cabin under the south pad - Siberys Station, Sketchbook"
+    alt: A cabin under the south pad
+    caption: 'Lexical rendering: A cabin under the south pad - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-west-market.webp
-    alt: "West arm: four colour keys for the trade centre"
-    caption: "Lexical rendering: West arm: four colour keys for the trade centre - Siberys Station, Sketchbook"
+    alt: 'West arm: four colour keys for the trade centre'
+    caption: 'Lexical rendering: West arm: four colour keys for the trade centre - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-gate.webp
-    alt: "The gate under construction, docked to the north"
-    caption: "Lexical rendering: The gate under construction, docked to the north - Siberys Station, Sketchbook"
+    alt: The gate under construction, docked to the north
+    caption: 'Lexical rendering: The gate under construction, docked to the north - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-lathander.webp
-    alt: "The SSJ Lathander, before she was cut up"
-    caption: "Lexical rendering: The SSJ Lathander, before she was cut up - Siberys Station, Sketchbook"
+    alt: The SSJ Lathander, before she was cut up
+    caption: 'Lexical rendering: The SSJ Lathander, before she was cut up - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-lathander-voyage.webp
-    alt: "The Lathander on the purple gas, bound for a star that had glowed red"
-    caption: "Lexical rendering: The Lathander on the purple gas, bound for a star that had glowed red - Siberys Station, Sketchbook"
+    alt: The Lathander on the purple gas, bound for a star that had glowed red
+    caption: 'Lexical rendering: The Lathander on the purple gas, bound for a star that had glowed red - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-lathander-livery.webp
-    alt: "Three liveries: Company hull, Sovereignty envoy, Company hull again"
-    caption: "Lexical rendering: Three liveries: Company hull, Sovereignty envoy, Company hull again - Siberys Station, Sketchbook"
+    alt: 'Three liveries: Company hull, Sovereignty envoy, Company hull again'
+    caption: 'Lexical rendering: Three liveries: Company hull, Sovereignty envoy, Company hull again - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-lathander-colony.webp
-    alt: "The Lathander as a colony ship: sleepers, a hospital, and a station packed in her holds"
-    caption: "Lexical rendering: The Lathander as a colony ship: sleepers, a hospital, and a station packed in her holds - Siberys Station, Sketchbook"
+    alt: 'The Lathander as a colony ship: sleepers, a hospital, and a station packed in her holds'
+    caption: 'Lexical rendering: The Lathander as a colony ship: sleepers, a hospital, and a station packed in her holds - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-lathander-profile.webp
-    alt: "Profile and plan of the SSJ Lathander, with the salvaged structure tinted"
-    caption: "Lexical rendering: Profile and plan of the SSJ Lathander, with the salvaged structure tinted - Siberys Station, Sketchbook"
+    alt: Profile and plan of the SSJ Lathander, with the salvaged structure tinted
+    caption: 'Lexical rendering: Profile and plan of the SSJ Lathander, with the salvaged structure tinted - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-lathander-conversion.webp
-    alt: "How a ship becomes a station: stood on her stern, flight decks swung out"
-    caption: "Lexical rendering: How a ship becomes a station: stood on her stern, flight decks swung out - Siberys Station, Sketchbook"
+    alt: 'How a ship becomes a station: stood on her stern, flight decks swung out'
+    caption: 'Lexical rendering: How a ship becomes a station: stood on her stern, flight decks swung out - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-breaking.webp
-    alt: "Warforged crews break the Lathander and raise the station from her"
-    caption: "Lexical rendering: Warforged crews break the Lathander and raise the station from her - Siberys Station, Sketchbook"
+    alt: Warforged crews break the Lathander and raise the station from her
+    caption: 'Lexical rendering: Warforged crews break the Lathander and raise the station from her - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-brandenburg.webp
-    alt: "Director Brandenburg at his desk over the south pad"
-    caption: "Lexical rendering: Director Brandenburg at his desk over the south pad - Siberys Station, Sketchbook"
+    alt: Director Brandenburg at his desk over the south pad
+    caption: 'Lexical rendering: Director Brandenburg at his desk over the south pad - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-green-jeans.webp
-    alt: "Commander Green Jeans, the one Astral Command officer on a Company bridge"
-    caption: "Lexical rendering: Commander Green Jeans, the one Astral Command officer on a Company bridge - Siberys Station, Sketchbook"
+    alt: Commander Green Jeans, the one Astral Command officer on a Company bridge
+    caption: 'Lexical rendering: Commander Green Jeans, the one Astral Command officer on a Company bridge - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-ramirez.webp
-    alt: "Olan Ramirez at her table, with both doors in sight"
-    caption: "Lexical rendering: Olan Ramirez at her table, with both doors in sight - Siberys Station, Sketchbook"
+    alt: Olan Ramirez at her table, with both doors in sight
+    caption: 'Lexical rendering: Olan Ramirez at her table, with both doors in sight - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-shony-room.webp
-    alt: "Shony Hemlock in the ordinary room he asked for"
-    caption: "Lexical rendering: Shony Hemlock in the ordinary room he asked for - Siberys Station, Sketchbook"
+    alt: Shony Hemlock in the ordinary room he asked for
+    caption: 'Lexical rendering: Shony Hemlock in the ordinary room he asked for - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-rhea-window.webp
-    alt: "Rhea Ward at a lower port, looking down the tether"
-    caption: "Lexical rendering: Rhea Ward at a lower port, looking down the tether - Siberys Station, Sketchbook"
+    alt: Rhea Ward at a lower port, looking down the tether
+    caption: 'Lexical rendering: Rhea Ward at a lower port, looking down the tether - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-guest-services.webp
-    alt: "Macaroni Gorilla Salad in Guest Services, level B4"
-    caption: "Lexical rendering: Macaroni Gorilla Salad in Guest Services, level B4 - Siberys Station, Sketchbook"
+    alt: Macaroni Gorilla Salad in Guest Services, level B4
+    caption: 'Lexical rendering: Macaroni Gorilla Salad in Guest Services, level B4 - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-tinselfoot.webp
-    alt: "Customer Services: Gerald Tinselfoot and the passenger manifests"
-    caption: "Lexical rendering: Customer Services: Gerald Tinselfoot and the passenger manifests - Siberys Station, Sketchbook"
+    alt: 'Customer Services: Gerald Tinselfoot and the passenger manifests'
+    caption: 'Lexical rendering: Customer Services: Gerald Tinselfoot and the passenger manifests - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-company-staff.webp
-    alt: "Company staff: security, medical officers, the bartender, a porter"
-    caption: "Lexical rendering: Company staff: security, medical officers, the bartender, a porter - Siberys Station, Sketchbook"
+    alt: 'Company staff: security, medical officers, the bartender, a porter'
+    caption: 'Lexical rendering: Company staff: security, medical officers, the bartender, a porter - Siberys Station, Sketchbook'
   - src: /images/album/siberys-sketchbook-terminal.webp
-    alt: "A Lexicon terminal beside the lifts"
-    caption: "Lexical rendering: A Lexicon terminal beside the lifts - Siberys Station, Sketchbook"
+    alt: A Lexicon terminal beside the lifts
+    caption: 'Lexical rendering: A Lexicon terminal beside the lifts - Siberys Station, Sketchbook'
 ---
 
 **Siberys · the station · a production sketchbook · drawn 20 December 2026**
 
 **Siberys Station - Sketchbook** is a design sketchbook for [Siberys](/places/siberys-station/), the Company's station over Eberron. It redraws the table's TaleSpire model of the station as concept art and in-world schematics, and sets Dave's notes from a walk through the model around them. Nico is the model's architect and is still building it. Every note here is a pitch, held loosely, and any of the three DMs may bend it. What play has established about the station is in [its article](/places/siberys-station/) and in [Siberys — Session 1](/sessions/siberys-session-1/); the first sketches are in [Siberys — Session 0](/sessions/siberys-session-0/).
 
-## A column and a cross
+## The Dragon Above
 
 ![Siberys station from above, with the gate off the north arm](/images/album/siberys-sketchbook-hero.webp)
 
