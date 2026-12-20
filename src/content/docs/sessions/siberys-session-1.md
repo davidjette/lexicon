@@ -146,7 +146,6 @@ Shony reached the bar first and read the room (Insight 21). He marked Rhea, who 
 > *Beautiful elf woman. She's got brown hair and a messy bun. She has a really huge scar on her face and an eye patch, a sort of a shiny plastic steel metal eye patch. She's all by herself. She's got a glass of some dark wine and she's reading a leather-bound book.*
 
 ![Lieutenant Commander Olan Ramirez in the Library Bar](/images/album/siberys-session-1-ramirez.webp)
-
 *Lieutenant Commander Olan Ramirez in the Library Bar.*
 
 The book was *A Buttress of Windsor*, a Maverick Aswell novel "about a young architect who falls in love with her client, the Queen of England." Ramirez greeted Rhea as someone she already knew and Shony as a stranger.
@@ -191,7 +190,6 @@ She tossed a tattered, yellowed pamphlet onto the table. "This is what we're dea
 
 
 ![Ramirez briefs Shony Hemlock and Rhea Ward in the Library Bar](/images/album/siberys-session-1-the-briefing.webp)
-
 *Ramirez briefs Shony Hemlock and Rhea Ward in the Library Bar.*
 
 > **Ramirez:** You're not the first recruits I've sent on a mission down to Eberron.
@@ -236,7 +234,6 @@ Ramirez stopped. Shony took the glass from her and smelled it. The waiter was sw
 
 
 ![Shony Hemlock holds the poisoned glass out to the waiter](/images/album/siberys-session-1-corked.webp)
-
 *Shony Hemlock holds the poisoned glass out to the waiter.*
 
 > *He takes the glass and you can sense a great deal of fear in his eyes as he, his hand shakes and he brings it to his lips. Drops the glass. Drops the tray, turns to run.*
@@ -255,7 +252,6 @@ He shot Shony for 10. Another fired at the bartender, a third into a group of yo
 
 
 ![Ramirez and Shony Hemlock return fire in the Library Bar](/images/album/siberys-session-1-the-firefight.webp)
-
 *Ramirez and Shony Hemlock return fire in the Library Bar.*
 
 Rhea ran at the man shooting at the bar and cast *shillelagh*, and crystal grew over her staff. Her first blow missed. The waiter picked himself up and ran for the door. Shony dropped to one knee, drew his bolt gun, read his target and shot him for 11, then went flat behind the overturned table.
@@ -264,7 +260,6 @@ The gunmen shouted "Death to traitors! Death to Locke Pierce!" and fired into th
 
 
 ![Rhea Ward strikes a gunman with her staff, grown over with crystal](/images/album/siberys-session-1-shillelagh.webp)
-
 *Rhea Ward strikes a gunman with her staff, grown over with crystal.*
 
 > **Ramirez:** Follow that waiter!
@@ -277,7 +272,6 @@ Rhea reached the corridor first.
 
 
 ![The waiter throws a grenade at Rhea Ward in the corridor](/images/album/siberys-session-1-the-grenade.webp)
-
 *The waiter throws a grenade at Rhea Ward in the corridor.*
 
 It was a grenade. Rhea failed to get clear (Dexterity save 4) and took 20. Shony ran past her through the blast, picked a chunk of debris off the floor and cast *catapult* through his pocket watch at ninety feet. The waiter failed his save and took 16. He had 10 hit points.
@@ -336,7 +330,6 @@ An Eberron broadcast was already reporting an attack on the Eberron space statio
 
 
 ![Commander Green Jeans on the bridge of Siberys](/images/album/siberys-session-1-the-bridge.webp)
-
 *Commander Green Jeans on the bridge of Siberys.*
 
 > **Rhea:** I am here on behalf of Lieutenant Ramirez. We were in the Library Bar when the attack happened.
@@ -346,7 +339,6 @@ An Eberron broadcast was already reporting an attack on the Eberron space statio
 > **Shony:** They tried to kill us.
 
 ![Commander Green Jeans of Astral Command](/images/album/siberys-session-1-green-jeans-portrait.webp)
-
 *Commander Green Jeans of Astral Command.*
 
 Green Jeans took them to the Director.
@@ -357,7 +349,6 @@ Brandenburg, the Company executive in charge of the station, was a heavyset man 
 
 
 ![Director Brandenburg at his desk, a telephone in each hand](/images/album/siberys-session-1-brandenburg.webp)
-
 *Director Brandenburg at his desk, a telephone in each hand.*
 
 > **Brandenburg:** Ain't no man gonna attack me here on Siberys.
