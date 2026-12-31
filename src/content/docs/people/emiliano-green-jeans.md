@@ -2,9 +2,9 @@
 title: Emiliano Green Jeans
 description: The Astral Command officer aboard Siberys, an elf of Toril who was at the Academy with Olan Ramirez and warned Rhea Ward not to trust her.
 image:
-  src: /images/album/siberys-session-2-the-oath.webp
-  alt: "Commander Green Jeans reminds Rhea Ward of her oath, with Shony Hemlock listening from behind a pillar"
-  caption: "Lexical rendering: Commander Green Jeans reminds Rhea Ward of her oath, with Shony Hemlock listening from behind a pillar - Siberys, Session 2"
+  src: /images/album/siberys-session-2-green-eyes.webp
+  alt: 'Commander Green Jeans, incognito'
+  caption: 'Lexical rendering: Commander Green Jeans, incognito - Siberys, Session 2'
 type: person
 kind: people
 tags:
@@ -54,6 +54,10 @@ He comes from Toril, where he is an elf of Cormanthyr, and remembers the arrival
 He and [Director Brandenburg](/people/director-brandenburg/) both have the authority to black out names on the station's manifest. His head of security is an Eberronian called Digital Dan, whom he calls "quite reliable". The password that reaches him from a Lexicon terminal is Verdant.
 
 ## The meeting in the food court
+
+![Shony Hemlock listens from the dark of the marketplace while Commander Green Jeans speaks to Rhea Ward](/images/album/siberys-session-2-the-oath.webp)
+
+*Shony Hemlock listens from the dark of the marketplace while Commander Green Jeans speaks to Rhea Ward.*
 
 He slipped a note in cipher into Rhea's pocket on the bridge, signed E.G., asking her to come to the food court at midnight. [Shony Hemlock](/people/shony-hemlock/) listened from behind a pillar through a link between his mind and Rhea's.
 

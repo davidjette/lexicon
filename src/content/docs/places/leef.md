@@ -120,8 +120,8 @@ Leef also has a gentleman's club, [the Booby Hatch](/places/the-booby-hatch/). I
 
 Shony and Rhea reached the city in [Siberys — Session 2](/sessions/siberys-session-2/). It has grown, with high-rises and a landing pad, and is known for entertainment, tourism and a little farming. The Cat & Biscuits still stands, a former lightning rail station is a hotel, and there is a temple of the Silver Flame. Walls have been made from the dismantled lightning rail. A mural of [Joseph Roberts](/people/pirate-joseph-roberts/) and his airship honours the survivors of Newham. The city's own coin is the LeBeefe, worth two [Harlochs](/organizations/the-bank-of-harloch/) at the Booby Hatch. The Company runs its civil defence with mercenaries under Zagnut, who is chancellor in fact.
 
-![The two parking attendants at Leef](/images/album/siberys-session-2-leef-parking.webp)
+![The landing pad at Leef](/images/album/siberys-session-2-leef-parking.webp)
 
-*The two parking attendants at Leef.*
+*The landing pad at Leef.*
 
 ![Leef Lightning Rail and Air-Ship Terminal 2.png](/images/uploads/leef-lightning-rail-and-air-ship-termina-mu656kho.webp)

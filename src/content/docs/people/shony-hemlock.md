@@ -87,9 +87,9 @@ In [Siberys — Session 2](/sessions/siberys-session-2/) he found four guest pas
 
 He kept Ramirez's mission from Brandenburg, who offered him money to inform on her. He then flew a Company shuttle down to [Leef](/places/leef/) by hand. A scarred girl told his fortune there: "Something bad's gonna happen to you." At [the Booby Hatch](/places/the-booby-hatch/) he gave McDycle his real name, said that he came from Sharn and ordered staff for a party. His plan is to put Sovereignty officers on a Company yacht with them and see what McDycle does.
 
-![Shony Hemlock and Rhea Ward fly through the debris field](/images/album/siberys-session-2-the-debris-field.webp)
+![Shony Hemlock flies the shuttle down by hand](/images/album/siberys-session-2-the-debris-field.webp)
 
-*Shony Hemlock and Rhea Ward fly through the debris field.*
+*Shony Hemlock flies the shuttle down by hand.*
 
 ## Before play
 

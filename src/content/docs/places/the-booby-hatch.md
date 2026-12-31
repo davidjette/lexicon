@@ -3,8 +3,8 @@ title: The Booby Hatch
 description: Sleave McDycle's gentleman's club in Leef, with a guarded back room, where the star dancer wears the Separatists' dragon medallion.
 image:
   src: /images/album/siberys-session-2-bruno.webp
-  alt: "Bruno at the door of the Booby Hatch"
-  caption: "Lexical rendering: Bruno at the door of the Booby Hatch - Siberys, Session 2"
+  alt: 'The street outside the Booby Hatch'
+  caption: 'Lexical rendering: The street outside the Booby Hatch - Siberys, Session 2'
 type: building
 kind: places
 icon: fa-martini-glass

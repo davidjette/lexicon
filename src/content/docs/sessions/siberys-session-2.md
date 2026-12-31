@@ -27,8 +27,8 @@ tags:
   - The dragon between
 image:
   src: /images/album/siberys-session-2-the-oath.webp
-  alt: 'Commander Green Jeans reminds Rhea Ward of her oath, with Shony Hemlock listening from behind a pillar'
-  caption: 'Lexical rendering: Commander Green Jeans reminds Rhea Ward of her oath, with Shony Hemlock listening from behind a pillar - Siberys, Session 2'
+  alt: 'Shony Hemlock listens from the dark of the marketplace while Commander Green Jeans speaks to Rhea Ward'
+  caption: 'Lexical rendering: Shony Hemlock listens from the dark of the marketplace while Commander Green Jeans speaks to Rhea Ward - Siberys, Session 2'
 sidebar:
   order: 402
 type: report
@@ -41,47 +41,59 @@ sources:
   - C:/dev/sharn-campaign/grey-cloaks/session-2026-12-30-session-2.transcript-speakers.txt
 gallery:
   - src: /images/album/siberys-session-2-the-note.webp
-    alt: 'Rhea Ward finds the note while Shony Hemlock reads the manifest'
-    caption: 'Lexical rendering: Rhea Ward finds the note while Shony Hemlock reads the manifest - Siberys, Session 2'
+    alt: 'Rhea Ward unfolds the note from Green Jeans'
+    caption: 'Lexical rendering: Rhea Ward unfolds the note from Green Jeans - Siberys, Session 2'
+  - src: /images/album/siberys-session-2-green-eyes.webp
+    alt: 'Commander Green Jeans, incognito'
+    caption: 'Lexical rendering: Commander Green Jeans, incognito - Siberys, Session 2'
+  - src: /images/album/siberys-session-2-the-glass-doors.webp
+    alt: 'Shony Hemlock at the doors of Director Brandenburg''s office'
+    caption: 'Lexical rendering: Shony Hemlock at the doors of Director Brandenburg''s office - Siberys, Session 2'
   - src: /images/album/siberys-session-2-the-redacted-names.webp
     alt: 'Director Brandenburg reads the two blacked-out names'
     caption: 'Lexical rendering: Director Brandenburg reads the two blacked-out names - Siberys, Session 2'
   - src: /images/album/siberys-session-2-julius.webp
-    alt: 'Shony Hemlock requisitions Julius with the company shuttle'
-    caption: 'Lexical rendering: Shony Hemlock requisitions Julius with the company shuttle - Siberys, Session 2'
+    alt: 'Julius hits his head'
+    caption: 'Lexical rendering: Julius hits his head - Siberys, Session 2'
   - src: /images/album/siberys-session-2-the-debris-field.webp
-    alt: 'Shony Hemlock and Rhea Ward fly through the debris field'
-    caption: 'Lexical rendering: Shony Hemlock and Rhea Ward fly through the debris field - Siberys, Session 2'
+    alt: 'Shony Hemlock flies the shuttle down by hand'
+    caption: 'Lexical rendering: Shony Hemlock flies the shuttle down by hand - Siberys, Session 2'
+  - src: /images/album/siberys-session-2-the-dive.webp
+    alt: 'The shuttle drops through the rubbish field above Khorvaire'
+    caption: 'Lexical rendering: The shuttle drops through the rubbish field above Khorvaire - Siberys, Session 2'
   - src: /images/album/siberys-session-2-the-tail.webp
-    alt: 'A second company shuttle cloaks behind them'
-    caption: 'Lexical rendering: A second company shuttle cloaks behind them - Siberys, Session 2'
+    alt: 'The shuttle that followed them, as it cloaks'
+    caption: 'Lexical rendering: The shuttle that followed them, as it cloaks - Siberys, Session 2'
   - src: /images/album/siberys-session-2-leef-parking.webp
-    alt: 'The two parking attendants at Leef'
-    caption: 'Lexical rendering: The two parking attendants at Leef - Siberys, Session 2'
+    alt: 'The landing pad at Leef'
+    caption: 'Lexical rendering: The landing pad at Leef - Siberys, Session 2'
+  - src: /images/album/siberys-session-2-the-company-guard.webp
+    alt: 'A Company guard gives directions in the arrivals lobby at Leef'
+    caption: 'Lexical rendering: A Company guard gives directions in the arrivals lobby at Leef - Siberys, Session 2'
   - src: /images/album/siberys-session-2-the-fortune.webp
-    alt: 'A girl from the New Mourning tells Shony Hemlock his fortune'
-    caption: 'Lexical rendering: A girl from the New Mourning tells Shony Hemlock his fortune - Siberys, Session 2'
+    alt: 'A girl from the New Mourning looks Shony Hemlock in the eyes'
+    caption: 'Lexical rendering: A girl from the New Mourning looks Shony Hemlock in the eyes - Siberys, Session 2'
   - src: /images/album/siberys-session-2-bruno.webp
-    alt: 'Bruno at the door of the Booby Hatch'
-    caption: 'Lexical rendering: Bruno at the door of the Booby Hatch - Siberys, Session 2'
+    alt: 'The street outside the Booby Hatch'
+    caption: 'Lexical rendering: The street outside the Booby Hatch - Siberys, Session 2'
   - src: /images/album/siberys-session-2-the-bar.webp
-    alt: Shony Hemlock buys a drink and an answer at the bar
+    alt: 'Shony Hemlock buys a drink and an answer at the bar'
     caption: 'Lexical rendering: Shony Hemlock buys a drink and an answer at the bar - Siberys, Session 2'
   - src: /images/album/siberys-session-2-the-corner.webp
     alt: 'Shony Hemlock and Rhea Ward watch the back door of the Booby Hatch'
     caption: 'Lexical rendering: Shony Hemlock and Rhea Ward watch the back door of the Booby Hatch - Siberys, Session 2'
   - src: /images/album/siberys-session-2-persephone.webp
-    alt: Persephone on the stage of the Booby Hatch
+    alt: 'Persephone on the stage of the Booby Hatch'
     caption: 'Lexical rendering: Persephone on the stage of the Booby Hatch - Siberys, Session 2'
   - src: /images/album/siberys-session-2-the-question.webp
-    alt: Shony Hemlock asks Persephone about Publius
+    alt: 'Shony Hemlock asks Persephone about Publius'
     caption: 'Lexical rendering: Shony Hemlock asks Persephone about Publius - Siberys, Session 2'
   - src: /images/album/siberys-session-2-the-back-room.webp
-    alt: Shony Hemlock and Rhea Ward are shown into the back room
+    alt: 'Shony Hemlock and Rhea Ward are shown into the back room'
     caption: 'Lexical rendering: Shony Hemlock and Rhea Ward are shown into the back room - Siberys, Session 2'
   - src: /images/album/siberys-session-2-mcdycle.webp
-    alt: 'Sleave McDycle at his desk, writing up the Silver Package'
-    caption: 'Lexical rendering: Sleave McDycle at his desk, writing up the Silver Package - Siberys, Session 2'
+    alt: 'Sleave McDycle writes up the Silver Package'
+    caption: 'Lexical rendering: Sleave McDycle writes up the Silver Package - Siberys, Session 2'
 published: '2026-12-30'
 campaigns:
   - siberys
@@ -110,8 +122,8 @@ After the attack Brandenburg put Shony and Rhea up in the executive suite of the
 > 13-5-5-20 13-5 9-14 20-8-5 6-15-15-4 3-15-21-18-20 1-20 26-5-18-15 8-21-14-4-18-5-4 8-15-21-18-19 5-7
 > — the note, as JL gave it to the table
 
-![Rhea Ward finds the note while Shony Hemlock reads the manifest](/images/album/siberys-session-2-the-note.webp)
-*Rhea Ward finds the note while Shony Hemlock reads the manifest.*
+![Rhea Ward unfolds the note from Green Jeans](/images/album/siberys-session-2-the-note.webp)
+*Rhea Ward unfolds the note from Green Jeans.*
 
 It meant nothing to her (Investigation 7). Shony saw at once that it was a cypher, in which each number stands for a letter: "Meet me in the food court at zero hundred hours." It was signed E.G. Shony took that for Emiliano Green Jeans, the elf officer they had met on the bridge.
 
@@ -127,8 +139,8 @@ The marketplace was busy at midnight. Shony picked out Green Jeans (Perception 1
 
 Shony hung back. Rhea opened a link between their minds, which lets the two speak without words at up to forty feet, and Shony hid behind a pillar while she went to the officer alone.
 
-![Commander Green Jeans reminds Rhea Ward of her oath, with Shony Hemlock listening from behind a pillar](/images/album/siberys-session-2-the-oath.webp)
-*Commander Green Jeans reminds Rhea Ward of her oath, with Shony Hemlock listening from behind a pillar.*
+![Shony Hemlock listens from the dark of the marketplace while Commander Green Jeans speaks to Rhea Ward](/images/album/siberys-session-2-the-oath.webp)
+*Shony Hemlock listens from the dark of the marketplace while Commander Green Jeans speaks to Rhea Ward.*
 
 Green Jeans thanked her for what she had done in the Library Bar. He had been at the Academy with [Olan Ramirez](/people/olan-ramirez/) and said that she thinks of the Separatists as "mindless automatons bent on chaos and destruction." He compared them to the elders of his own world, Toril, when the Sovereignty arrived there and "there was a period of adjustment".
 
@@ -145,6 +157,9 @@ The young officer never came back, and Green Jeans had tried to trace him withou
 > **Rhea:** And now you're warning me.
 >
 > **Green Jeans:** If you want to call this a warning, yes.
+
+![Commander Green Jeans, incognito](/images/album/siberys-session-2-green-eyes.webp)
+*Commander Green Jeans, incognito.*
 
 He told her that Ramirez "leaves a trail of bodies in her wake" and to "make sure that you don't become one of those bodies." His own post is to ensure compliance with the Sovereignty's treaties aboard Siberys. He has held it for twenty-five years by his count, was once attaché to [Andromeda Starweaver](/people/andromeda-starweaver/), and has never set foot on Eberron.
 
@@ -182,6 +197,9 @@ Shony went to Brandenburg's office without her. The Director's secretary, Cinnam
 
 Shony knew the name. Sable is an elf, now old, and the legacy leader of the Company.
 
+![Shony Hemlock at the doors of Director Brandenburg's office](/images/album/siberys-session-2-the-glass-doors.webp)
+*Shony Hemlock at the doors of Director Brandenburg's office.*
+
 He told Brandenburg to suspend McDycle's right to issue guest passes, since the last four people he admitted had carried out the shooting. Brandenburg called McDycle "a good man" and said that he had been to his establishment many times. Then Shony showed him the two redacted names, and the Director put on his reading glasses.
 
 > **Brandenburg:** Some things are above your pay grade and certainly some things above my pay grade. If you know what's good for you, I wouldn't ask too many questions about that.
@@ -207,22 +225,25 @@ The Library Bar was cordoned off. The two decided to leave that night, while the
 
 Shony requisitioned him to Internal Affairs. Julius turned to board and hit his head.
 
-![Shony Hemlock requisitions Julius with the company shuttle](/images/album/siberys-session-2-julius.webp)
-*Shony Hemlock requisitions Julius with the company shuttle.*
+![Julius hits his head](/images/album/siberys-session-2-julius.webp)
+*Julius hits his head.*
 
 > *Your face is lit in the dim blue glow of the ship's computer as the ship lifts off of the pad.*
 
 Shony flew it down by hand. A field of debris lay across the way, rubbish jettisoned from orbit. Rhea pushed a gap in it with a cantrip, and Shony opened a vent in one engine to drag the ship through (23).
 
-![Shony Hemlock and Rhea Ward fly through the debris field](/images/album/siberys-session-2-the-debris-field.webp)
-*Shony Hemlock and Rhea Ward fly through the debris field.*
+![Shony Hemlock flies the shuttle down by hand](/images/album/siberys-session-2-the-debris-field.webp)
+*Shony Hemlock flies the shuttle down by hand.*
+
+![The shuttle drops through the rubbish field above Khorvaire](/images/album/siberys-session-2-the-dive.webp)
+*The shuttle drops through the rubbish field above Khorvaire.*
 
 From that height they could see Khorvaire marked by the dark stain of the Mournland, with the umbilical running down into it, and a smaller stain at [the New Mourning](/places/new-mourning/).
 
 > *A vessel that looks identical to your own, following the same trajectory as you. When you turn to look, a cloaking device activates and it's gone.*
 
-![A second company shuttle cloaks behind them](/images/album/siberys-session-2-the-tail.webp)
-*A second company shuttle cloaks behind them.*
+![The shuttle that followed them, as it cloaks](/images/album/siberys-session-2-the-tail.webp)
+*The shuttle that followed them, as it cloaks.*
 
 Rhea had seen it. Julius reported seventeen Company vessels aboard Siberys, and only theirs logged for Leef. Shony took stock: Ramirez's mission had to be kept from Brandenburg, who knew the redacted names and had pretended not to know Zigmund's.
 
@@ -236,17 +257,20 @@ Two parking attendants met them, a warforged man and a goblin woman, each insist
 
 Shony asked him what she would say the rate was, and paid one gold.
 
-![The two parking attendants at Leef](/images/album/siberys-session-2-leef-parking.webp)
-*The two parking attendants at Leef.*
+![The landing pad at Leef](/images/album/siberys-session-2-leef-parking.webp)
+*The landing pad at Leef.*
 
 The town's old lightning rail station is a hotel. The Cat & Biscuits still stands, as does a temple of the Silver Flame, and a mural of [Joseph Roberts](/people/pirate-joseph-roberts/) and his airship honours the survivors of [Newham](/places/newham/). The Company runs the civil defence. A mercenary in leather with the Company's six stripes gave them directions to the Booby Hatch.
+
+![A Company guard gives directions in the arrivals lobby at Leef](/images/album/siberys-session-2-the-company-guard.webp)
+*A Company guard gives directions in the arrivals lobby at Leef.*
 
 In the street a girl of eight or nine, badly scarred on one side of her face, offered to tell their fortunes for a copper. Rhea declined. Shony sent her away, called her back and paid, and knelt so that she could look into his eyes.
 
 > **Girl:** Something bad's gonna happen to you. I can tell. My family's from the New Mourning, so I know what it's like when something bad happens. I'm sorry.
 
-![A girl from the New Mourning tells Shony Hemlock his fortune](/images/album/siberys-session-2-the-fortune.webp)
-*A girl from the New Mourning tells Shony Hemlock his fortune.*
+![A girl from the New Mourning looks Shony Hemlock in the eyes](/images/album/siberys-session-2-the-fortune.webp)
+*A girl from the New Mourning looks Shony Hemlock in the eyes.*
 
 She got into his head: he has disadvantage on his next initiative roll.
 
@@ -258,8 +282,8 @@ The doorman, Bruno, allowed no weapons inside. He took Shony's bolt gun and dagg
 
 > **Bruno:** What are those? Three-inch heels? Go six-inch. Look at what you're wearing. Shoulder pads? Get rid of the shoulder pads. You need something to cinch at the waist.
 
-![Bruno at the door of the Booby Hatch](/images/album/siberys-session-2-bruno.webp)
-*Bruno at the door of the Booby Hatch.*
+![The street outside the Booby Hatch](/images/album/siberys-session-2-bruno.webp)
+*The street outside the Booby Hatch.*
 
 She asked who his favourite dancer was. The casuals ask for Persephone, he said, but she had been working all week. "Pro tip? Ask for Dionysus." He had Rhea take off her cape, and told her that she would do well there if she wanted a job.
 
@@ -356,8 +380,8 @@ Asked where he came from, Shony said Sharn (Deception 16). "East Sharn or West S
 
 > **McDycle:** Seems kind of weird coming here asking, talking to a beautiful girl... and you're going to ask about a character like Publius.
 
-![Sleave McDycle at his desk, writing up the Silver Package](/images/album/siberys-session-2-mcdycle.webp)
-*Sleave McDycle at his desk, writing up the Silver Package.*
+![Sleave McDycle writes up the Silver Package](/images/album/siberys-session-2-mcdycle.webp)
+*Sleave McDycle writes up the Silver Package.*
 
 He called the pamphlets the work of "obvious traitors to the Company." Rhea caught the change in him (Insight 20) and warned Shony through the link.
 

@@ -3,8 +3,8 @@ title: Sleave McDycle
 description: The owner of the Booby Hatch in Leef, who placed the poisoner and the four gunmen aboard Siberys and wears the Separatists' dragon medallion.
 image:
   src: /images/album/siberys-session-2-mcdycle.webp
-  alt: "Sleave McDycle at his desk, writing up the Silver Package"
-  caption: "Lexical rendering: Sleave McDycle at his desk, writing up the Silver Package - Siberys, Session 2"
+  alt: 'Sleave McDycle writes up the Silver Package'
+  caption: 'Lexical rendering: Sleave McDycle writes up the Silver Package - Siberys, Session 2'
 type: person
 kind: people
 tags:
