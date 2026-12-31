@@ -31,6 +31,7 @@ fields:
   ggmtitle: Lieutenant Commander, the Grey Cloaks (OSR3G), Astral Command
   status: Alive
 sources:
+- sources/sessions/siberys-2026-12-30-session-2.md
 - sources/sessions/siberys-2026-12-18-session-1.md
 - "JL's handout: Ramirez dossier, 2026-12-18"
 - sources/sessions/grey-cloaks-2026-12-04-session-0.md
@@ -86,6 +87,16 @@ When the gunmen were dead she sent the two after the fleeing waiter. On their re
 > I'm not surprised that their insidious contamination has spread to the space station. This is what we're up against, soldiers.
 
 She told them that finding where the waiter came from "might be our first clue", and left the inquiry to them.
+
+## What Green Jeans said of her
+
+In [Siberys — Session 2](/sessions/siberys-session-2/) [Emiliano Green Jeans](/people/emiliano-green-jeans/), the Astral Command commander on Siberys, warned Rhea about her. He had been at the Academy with Ramirez.
+
+> I know Olan, and not just by reputation. She's a good soldier, but she does... Take a lot of nasty shortcuts.
+
+> Olan plays Fast and Loose with the rules. Leaves a trail of bodies in her wake.
+
+Asked whether she could be trusted, he said: "I've known her a long time and I'm not even sure I can trust her." The recruit who went missing on her orders was [Zigmund Burginbuns](/characters/zigmund-burginbuns/). Green Jeans had met him on his way through and remembered that "he was just a kid." The same night Director Brandenburg offered Shony Hemlock gold and a promotion for information on "this Ramirez woman and what she's doing".
 
 ## Before play
 

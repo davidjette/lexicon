@@ -32,6 +32,7 @@ fields:
   ggmtitle: Investigator, Internal Affairs, Humanoid Resources, the Company
   status: Alive
 sources:
+- sources/sessions/siberys-2026-12-30-session-2.md
 - sources/sessions/siberys-2026-12-18-session-1.md
 - sources/dave/2026-11-21-shony-hemlock.md
 - sources/sessions/grey-cloaks-2026-12-04-session-0.md
@@ -60,7 +61,7 @@ He looks like a young astral elf: thin, precise and dark-skinned, with close-cro
 
 ## Work
 
-He told [Rhea Ward](/people/rhea-ward/) on the day they met: "I've worked for the Company all my life. My specialty is investigation." His office is Internal Affairs, within Humanoid Resources, and he introduces himself by it: "I'm Shony Hemlock, Internal Affairs." He lives in Sigil and had not dealt with [Astral Command](/organizations/astral-command/) before this posting. He can fly a spacecraft. On his arrival he offered the Sovereignty the Company's help in plain terms: "I'm here to do whatever I can to put the Company at the disposal of the Sovereignty."
+He told [Rhea Ward](/people/rhea-ward/) on the day they met: "I've worked for the Company all my life. My specialty is investigation." His office is Internal Affairs, within Humanoid Resources, and he introduces himself by it: "I'm Shony Hemlock, Internal Affairs." He lives in Sigil, where he grew up in the Foundry. In [Siberys — Session 2](/sessions/siberys-session-2/) he said that he had been attached to Sovereign crews before, "mainly as part of inspection", but had never met Ramirez. He can fly a spacecraft. On his arrival he offered the Sovereignty the Company's help in plain terms: "I'm here to do whatever I can to put the Company at the disposal of the Sovereignty."
 
 He shares Ramirez's view of what Eberron is worth.
 
@@ -79,6 +80,16 @@ He saw the powder on the rim of the wine glass that a waiter set in front of Ram
 The waiter dropped the glass and ran, and Shony swept his legs from under him. In [the attack that followed](/history/the-library-bar-attack/) a gunman shot him at arm's length. He went to one knee, shot the man with the bolt gun and took cover behind Ramirez's overturned table. In the corridor he ran through the smoke of the grenade that had felled Rhea and killed the fleeing waiter at ninety feet, casting *catapult* through his watch with a piece of the debris.
 
 He then ran the inquiry. He told Ramirez that "certain compliance and background checks were not adhered to", failed to stop the Company's mercenaries from clearing the bodies, picked the lock of Guest Services, and took the waiter's file from the Director's secretary. He told Brandenburg to his face: "Your security is very poor." Brandenburg offered him a place as his inside man. Shony kept his own chain of command: "on the org chart, dotted line to you, absolutely, but I work for Humanoid Resources and Internal Affairs." He took an ordinary room on his expense account and asked for the passenger manifests of every ship that had docked in the previous forty-eight hours.
+
+In [Siberys — Session 2](/sessions/siberys-session-2/) he found four guest passes issued by [Sleave McDycle](/people/sleave-mcdycle/) in the manifest, and two names blacked out. He read the cipher that Rhea could not, and listened from behind a pillar while [Emiliano Green Jeans](/people/emiliano-green-jeans/) warned her about Ramirez.
+
+> Peace means that there's already a winner. Peace is fine as long as you've already won.
+
+He kept Ramirez's mission from Brandenburg, who offered him money to inform on her. He then flew a Company shuttle down to [Leef](/places/leef/) by hand. A scarred girl told his fortune there: "Something bad's gonna happen to you." At [the Booby Hatch](/places/the-booby-hatch/) he gave McDycle his real name, said that he came from Sharn and ordered staff for a party. His plan is to put Sovereignty officers on a Company yacht with them and see what McDycle does.
+
+![Shony Hemlock and Rhea Ward fly through the debris field](/images/album/siberys-session-2-the-debris-field.webp)
+
+*Shony Hemlock and Rhea Ward fly through the debris field.*
 
 ## Before play
 

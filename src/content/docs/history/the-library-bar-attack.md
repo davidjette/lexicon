@@ -31,6 +31,7 @@ fields:
   outcome: All five attackers killed; several patrons killed; Ramirez unharmed
   status: Under inquiry by Shony Hemlock and Rhea Ward
 sources:
+  - sources/sessions/siberys-2026-12-30-session-2.md
   - sources/sessions/siberys-2026-12-18-session-1.md
 published: '2026-12-19'
 campaigns:
@@ -73,7 +74,8 @@ The grenade caught Rhea and burned her badly. Shony ran on through the blast and
 
 - On the waiter: a pamphlet signed Publius, a gold medallion of a dragon, and a work pass in the name of Pumpy Festoon, Guest Services. He had no weapon other than the grenade.
 - On the gunmen: three laser pistols, three gold each, and day passes to the station.
-- In the Guest Services office on level B4: Festoon's file. He "came very highly recommended" to [Director Brandenburg](/people/director-brandenburg/) by Sleave McDycle of [Leef](/places/leef/), owner of a gentleman's club called the Booby Hatch.
+- In the Guest Services office on level B4: Festoon's file. He "came very highly recommended" to [Director Brandenburg](/people/director-brandenburg/) by [Sleave McDycle](/people/sleave-mcdycle/) of [Leef](/places/leef/), owner of a gentleman's club called [the Booby Hatch](/places/the-booby-hatch/).
+- In the station manifest, read by Shony in [Siberys — Session 2](/sessions/siberys-session-2/): the four gunmen were listed as guest passes, with the comment "McDycle, Sleave".
 
 ## Aftermath
 

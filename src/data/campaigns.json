@@ -134,6 +134,8 @@
 				"people/rhea-ward",
 				"people/olan-ramirez",
 				"people/director-brandenburg",
+				"people/emiliano-green-jeans",
+				"people/sleave-mcdycle",
 				"people/locke-pierce",
 				"people/eric-the-cleric",
 				"people/gemma-corso",
@@ -145,6 +147,7 @@
 				"places/siberys-station-sketchbook",
 				"places/mt-silicon",
 				"places/leef",
+				"places/the-booby-hatch",
 				"places/sharn",
 				"places/new-mourning"
 			],
@@ -159,7 +162,8 @@
 			],
 			"sessions": [
 				"sessions/siberys-session-0",
-				"sessions/siberys-session-1"
+				"sessions/siberys-session-1",
+				"sessions/siberys-session-2"
 			],
 			"lore": []
 		}

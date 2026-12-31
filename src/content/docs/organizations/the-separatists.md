@@ -32,6 +32,7 @@ fields:
   status: Active
   enemies: Locke Pierce; the Sovereignty of Realms; the Company; the Grey Cloaks
 sources:
+  - sources/sessions/siberys-2026-12-30-session-2.md
   - sources/sessions/siberys-2026-12-18-session-1.md
   - 'JL''s handout: Ramirez dossier, 2026-12-18'
 published: '2026-12-19'
@@ -67,6 +68,8 @@ Everything known of the movement's leader comes from Lieutenant Commander Ramire
 
 > Even the Lexicon has nothing on this Archimedes. From what I've gathered, he's some sort of Luddite. Anti-technology, anti-everything. A dangerous madman.
 
+[Emiliano Green Jeans](/people/emiliano-green-jeans/) of Astral Command doubts that there is such a person: "Sounds more like a bit of a folk tale spun by small-minded folks."
+
 ## Publius
 
 The movement's pamphlets are signed Publius and give [Leef](/places/leef/) as their place of publication. Ramirez carried a tattered, yellowed copy, and the waiter had another in his breast pocket when he died. "It might be a pseudonym, it might not be," Ramirez said of the name. She believes that Publius may lead to Archimedes, and finding him is the first task she gave [Shony Hemlock](/people/shony-hemlock/) and [Rhea Ward](/people/rhea-ward/). Of the people who read him she said: "They're simple people, but quite dangerous."
@@ -78,7 +81,9 @@ Ramirez says the Separatists hold a weapon "forged with magic from the Hells" an
 ## Methods and members
 
 - The four gunmen on Siberys were Eberronians in plain working clothes, armed with laser pistols. They came up to the station on day passes, and each had three gold on him.
-- **Pumpy Festoon**, the waiter, worked in the station's Guest Services. He had been taken on after a recommendation from Sleave McDycle, the owner of a gentleman's club in Leef called the Booby Hatch. Whether McDycle knew what he was recommending is not established.
+- **Pumpy Festoon**, the waiter, worked in the station's Guest Services. He had been taken on after a recommendation from [Sleave McDycle](/people/sleave-mcdycle/), the owner of [the Booby Hatch](/places/the-booby-hatch/) in Leef.
+- **[Sleave McDycle](/people/sleave-mcdycle/)** also issued the four gunmen's guest passes. In [Siberys — Session 2](/sessions/siberys-session-2/) he wore a giant gold medallion of a dragon, called the Publius pamphlets the work of "obvious traitors to the Company", and then asked Shony Hemlock whether he was "interested in the Fate of the Dragon Between."
+- **Persephone**, a dancer at the Booby Hatch, wears the same medallion as the waiter. She said that she had never heard of Publius.
 - Ramirez suspects that the Separatists identified and killed an earlier recruit of hers, a graduate of the Academy who is missing in action on the planet.
 
 ## How others speak of them

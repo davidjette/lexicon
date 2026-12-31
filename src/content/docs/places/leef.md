@@ -31,6 +31,7 @@ fields:
   history: Occupied by Grand Duke John C. LeBeefe with illithid city guards and Iron Veil; liberated by the future Inevitables and local defenders
   owner: The Republic of Talenta
 sources:
+  - sources/sessions/siberys-2026-12-30-session-2.md
   - sources/site/rebel-factions.txt
   - sources/wa/john-c-lebeefe-person.txt
   - sources/site/sharn-episode-summaries.txt
@@ -115,6 +116,12 @@ In [Siberys — Session 1](/sessions/siberys-session-1/) Leef is a Company city 
 
 The pamphlets of [the Separatists](/organizations/the-separatists/), signed Publius, give Leef as their place of publication. Lieutenant Commander [Olan Ramirez](/people/olan-ramirez/) of the Grey Cloaks sent [Shony Hemlock](/people/shony-hemlock/) and [Rhea Ward](/people/rhea-ward/) there to find him. Neither had heard of the city.
 
-Leef also has a gentleman's club called the Booby Hatch. Its owner, Sleave McDycle, "a well-established member of the food and guest services industry", recommended the waiter who tried to poison Ramirez in [the attack on the Library Bar](/history/the-library-bar-attack/).
+Leef also has a gentleman's club, [the Booby Hatch](/places/the-booby-hatch/). Its owner, [Sleave McDycle](/people/sleave-mcdycle/), "a well-established member of the food and guest services industry", recommended the waiter who tried to poison Ramirez in [the attack on the Library Bar](/history/the-library-bar-attack/).
+
+Shony and Rhea reached the city in [Siberys — Session 2](/sessions/siberys-session-2/). It has grown, with high-rises and a landing pad, and is known for entertainment, tourism and a little farming. The Cat & Biscuits still stands, a former lightning rail station is a hotel, and there is a temple of the Silver Flame. Walls have been made from the dismantled lightning rail. A mural of [Joseph Roberts](/people/pirate-joseph-roberts/) and his airship honours the survivors of Newham. The city's own coin is the LeBeefe, worth two [Harlochs](/organizations/the-bank-of-harloch/) at the Booby Hatch. The Company runs its civil defence with mercenaries under Zagnut, who is chancellor in fact.
+
+![The two parking attendants at Leef](/images/album/siberys-session-2-leef-parking.webp)
+
+*The two parking attendants at Leef.*
 
 ![Leef Lightning Rail and Air-Ship Terminal 2.png](/images/uploads/leef-lightning-rail-and-air-ship-termina-mu656kho.webp)

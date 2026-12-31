@@ -31,6 +31,7 @@ fields:
   ggmtitle: Ensign, Astral Command; science officer
   status: Alive
 sources:
+- sources/sessions/siberys-2026-12-30-session-2.md
 - sources/sessions/siberys-2026-12-18-session-1.md
 - sources/sessions/grey-cloaks-2026-12-04-session-0.md
 published: '2026-12-19'
@@ -70,7 +71,15 @@ She also asked what Ramirez wanted done if the pamphleteer Publius had no tie to
 
 When the waiter served the poisoned glass she read his fear. In [the attack on the Library Bar](/history/the-library-bar-attack/) she ran at the gunman who was firing on the bartender and brought him down with her staff. She was first into the corridor after the waiter and took the full force of his grenade.
 
-Afterwards she pressed the Company's part in the affair. To Shony she said: "If the Company is responsible for hiring personnel, perhaps you need to speak with your employer?" On the bridge she picked out Commander Green Jeans as the calmest person in the room and reported to him on behalf of Ramirez. Of [Director Brandenburg](/people/director-brandenburg/), who had hired the waiter and never met [Locke Pierce](/people/locke-pierce/), she asked: "This is a Company man?"
+Afterwards she pressed the Company's part in the affair. To Shony she said: "If the Company is responsible for hiring personnel, perhaps you need to speak with your employer?" On the bridge she picked out Commander [Green Jeans](/people/emiliano-green-jeans/) as the calmest person in the room and reported to him on behalf of Ramirez. Of [Director Brandenburg](/people/director-brandenburg/), who had hired the waiter and never met [Locke Pierce](/people/locke-pierce/), she asked: "This is a Company man?"
+
+In [Siberys — Session 2](/sessions/siberys-session-2/) [Emiliano Green Jeans](/people/emiliano-green-jeans/) asked to meet her alone and reminded her of the oath she had taken as an Astral Command officer. She linked her mind to Shony's, so that he could hear, and told Green Jeans that the question of trust was the one that mattered.
+
+> You are warning me of Ramirez, but my question to you is, are you saying I cannot trust her?
+
+Green Jeans had heard of her graduate paper, which dealt with the three kinds of [Khyber](/items/khyber-taxonomy/) and argued that [Honeydew](/items/honeydew/) might involve necromancy. She told him that a further ingredient was missing, "a magic beyond that, that no one seems to have really caught onto." The recruit who went missing before her, [Zigmund Burginbuns](/characters/zigmund-burginbuns/), had been at the Academy with her.
+
+On the flight to [Leef](/places/leef/) she cleared a way through a field of debris and saw the ship that was following them before it cloaked. At [the Booby Hatch](/places/the-booby-hatch/) she noticed the dragon medallion on the dancer Persephone, and saw McDycle's manner change when he spoke of Publius.
 
 ## Before play
 

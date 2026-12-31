@@ -28,6 +28,7 @@ fields:
   owner: Unclaimed
   defenses: The land itself
 sources:
+  - sources/sessions/siberys-2026-12-30-session-2.md
   - sources/site/rebel-factions.txt
   - sources/wa/john-c-lebeefe-person.txt
   - sources/wa/the-unforeseen-organization.txt
@@ -40,6 +41,7 @@ wa:
   category: f80c9190-be4c-4471-bd22-2e9cced68451
 campaigns:
   - the-unforeseen-strike-back
+  - siberys
 ---
 
 **Region · eastern Khorvaire, west of Leef · Corrupted wasteland · Uninhabitable**
@@ -75,3 +77,7 @@ Nothing lives in New Mourning. Everything that made Newham — the lake named af
 - **The ruin of Newham City:** collapsed in the blast, buried in whatever the blast left behind.
 - **[Greenbluff](/places/greenbluff/):** the played-out mining camp outside Newham where the first bell came out of the ground; whether it lies inside the corrupted region is not recorded.
 - **Lake LeBeefe:** the man-made lake cut from the river Dark and named for the city's first mayor.
+
+## Twenty years after First Contact
+
+In [Siberys — Session 2](/sessions/siberys-session-2/) New Mourning could be seen from orbit as a dark mark on Khorvaire, smaller than that of the Mournland. In Leef a scarred girl of eight or nine told Shony Hemlock: "My family's from the New Mourning, so I know what it's like when something bad happens."
