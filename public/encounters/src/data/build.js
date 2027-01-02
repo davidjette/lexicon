@@ -1,12 +1,12 @@
 // Turns the roster the interface edits (plain data, so it can cross to the batch worker) into
 // the templates and setup the engine runs.
 
-import { DEFAULT_PARTY, switchDefaults } from './encounters.js?v=mwjk6oid';
-import { ALL, PRESETS } from './registry.js?v=mwjk6oid';
-import { PARTY, SPENT } from './pcs.js?v=mwjk6oid';
+import { DEFAULT_PARTY, switchDefaults } from './encounters.js?v=myethrk1';
+import { ALL, PRESETS } from './registry.js?v=myethrk1';
+import { PARTY, SPENT } from './pcs.js?v=myethrk1';
 
 export { SPENT };
-import { melee, ranged, multi } from './lib.js?v=mwjk6oid';
+import { melee, ranged, multi } from './lib.js?v=myethrk1';
 
 let uid = 0;
 const nextId = () => `r${++uid}`;

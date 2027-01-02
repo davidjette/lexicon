@@ -2,10 +2,10 @@
 // 2026-10-10 (copies in sources/public-blocks/). Where an image is cut off or a line cannot be run
 // as written, the block says so in a comment and README.md lists it.
 
-import { melee, ranged, save, multi, cond, prone, hold, healing, parry } from './lib.js?v=mwjk6oid';
-import { rollDice } from '../engine/dice.js?v=mwjk6oid';
-import { breakAll } from '../engine/zones.js?v=mwjk6oid';
-import { register } from './registry.js?v=mwjk6oid';
+import { melee, ranged, save, multi, cond, prone, hold, healing, parry } from './lib.js?v=myethrk1';
+import { rollDice } from '../engine/dice.js?v=myethrk1';
+import { breakAll } from '../engine/zones.js?v=myethrk1';
+import { register } from './registry.js?v=myethrk1';
 
 const S = {};
 const def = (id, t) => {

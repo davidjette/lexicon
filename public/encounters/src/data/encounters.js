@@ -1,9 +1,9 @@
 // Building a fight from a preset. The presets themselves are registered by the packs.
 
-import './public.js?v=mwjk6oid';
-import './public-sharn.js?v=mwjk6oid';
-import { ALL, PRESETS } from './registry.js?v=mwjk6oid';
-import { PARTY, SPENT } from './pcs.js?v=mwjk6oid';
+import './public.js?v=myethrk1';
+import './public-sharn.js?v=myethrk1';
+import { ALL, PRESETS } from './registry.js?v=myethrk1';
+import { PARTY, SPENT } from './pcs.js?v=myethrk1';
 
 export { ALL, PRESETS };
 

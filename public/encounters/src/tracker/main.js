@@ -1,14 +1,14 @@
 // The battle tracker page: a table-side initiative tracker for the DM. The page itself is an
 // empty shell; every fight and stat block it shows comes out of the DM pack once unlocked.
 
-import '../data/encounters.js?v=mwjk6oid';
-import { ALL, TRACKERS } from '../data/registry.js?v=mwjk6oid';
-import { PARTY } from '../data/pcs.js?v=mwjk6oid';
-import { findPack, unlock, installTexts } from '../dm-loader.js?v=mwjk6oid';
+import '../data/encounters.js?v=myethrk1';
+import { ALL, TRACKERS } from '../data/registry.js?v=myethrk1';
+import { PARTY } from '../data/pcs.js?v=myethrk1';
+import { findPack, unlock, installTexts } from '../dm-loader.js?v=myethrk1';
 import {
   ABILS, CONDITIONS, DAMAGE_TYPES, signed, rollExpr, rollD20, newState, cardOf, addCombatants, customCard, say, order, get,
   rollInitiative, next, legendaryReady, roundEndItems, damage, heal, addCond, resolveCard, carryOver, applyCarry,
-} from './core.js?v=mwjk6oid';
+} from './core.js?v=myethrk1';
 
 const KEY = 'tracker-state-v1';
 const app = document.getElementById('app');
@@ -507,6 +507,8 @@ async function open(found, pass, typed) {
     return;
   }
   S = load();
+  const want = new URLSearchParams(location.search).get('fight');
+  if (want && TRACKERS.some((x) => x.id === want) && (!S || S.scenario !== want)) startFight(want);
   if (!S) startFight(TRACKERS[0] ? TRACKERS[0].id : null);
   render();
 }

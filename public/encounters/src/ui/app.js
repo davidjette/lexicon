@@ -1,15 +1,15 @@
 // The page: roster editing, the stepper, the log and the batch panel.
 
-import { Encounter } from '../engine/combat.js?v=mwjk6oid';
-import { AI } from '../engine/ai.js?v=mwjk6oid';
-import { DEFAULT_RULES } from '../engine/rules.js?v=mwjk6oid';
-import { switchDefaults } from '../data/encounters.js?v=mwjk6oid';
-import { PRESETS, ALL, LIBRARY, QUICK, packs } from '../data/registry.js?v=mwjk6oid';
-import { findPack, unlock, installTexts } from '../dm-loader.js?v=mwjk6oid';
-import { PARTY } from '../data/pcs.js?v=mwjk6oid';
-import { rowsFromPreset, partyRows, newRow, customRow, templateFor, baseTemplate, setupFromState } from '../data/build.js?v=mwjk6oid';
-import { PARTIES, PARTY_OF_CAMPAIGN, FOES } from '../data/quick.js?v=mwjk6oid';
-import { openInbox, setupInbox } from './inbox.js?v=mwjk6oid';
+import { Encounter } from '../engine/combat.js?v=myethrk1';
+import { AI } from '../engine/ai.js?v=myethrk1';
+import { DEFAULT_RULES } from '../engine/rules.js?v=myethrk1';
+import { switchDefaults } from '../data/encounters.js?v=myethrk1';
+import { PRESETS, ALL, LIBRARY, QUICK, packs } from '../data/registry.js?v=myethrk1';
+import { findPack, findLocked, unlock, installTexts, installMore } from '../dm-loader.js?v=myethrk1';
+import { PARTY } from '../data/pcs.js?v=myethrk1';
+import { rowsFromPreset, partyRows, newRow, customRow, templateFor, baseTemplate, setupFromState } from '../data/build.js?v=myethrk1';
+import { PARTIES, PARTY_OF_CAMPAIGN, FOES } from '../data/quick.js?v=myethrk1';
+import { openInbox, setupInbox } from './inbox.js?v=myethrk1';
 
 const $ = (id) => document.getElementById(id);
 
@@ -48,6 +48,9 @@ let worker = null;
 let libraryLoaded = false; // the wider library, loaded after the page
 let dmFound = null; // what findPack() returned
 let openSite = false; // the DM files are published in the clear: everything is open to everyone, with no gate and no labels
+let lockedFound = null; // an encrypted pack beside the open files, for a campaign still being played
+let lockedOpen = false;
+let libraryReady = null; // settles when the wider library is in
 let dmTexts = null; // the unlocked pack, kept to hand to the batch worker
 
 const preset = () => PRESETS.find((p) => p.id === state.presetId);
@@ -91,11 +94,11 @@ function renderSetup() {
   if (sel.dataset.count !== String(PRESETS.length)) {
     sel.dataset.count = String(PRESETS.length);
     sel.replaceChildren();
-    const groups = [['Encounters', PRESETS.filter((p) => !p.dm)], [openSite ? 'The Lazaret and the finale' : 'DM ONLY', PRESETS.filter((p) => p.dm)]];
+    const groups = [['Encounters', PRESETS.filter((p) => !p.dm)], [openSite ? 'The Lazaret and the finale' : 'DM ONLY', PRESETS.filter((p) => p.dm && !p.locked)], ['DM ONLY', PRESETS.filter((p) => p.locked)]];
     for (const [label, list] of groups) {
       if (!list.length) continue;
       const og = h('optgroup', { label });
-      for (const p of list) og.append(h('option', { value: p.id }, p.dm && !openSite ? `DM ONLY · ${p.name}` : p.name));
+      for (const p of list) og.append(h('option', { value: p.id }, p.dm && (p.locked || !openSite) ? `DM ONLY · ${p.name}` : p.name));
       sel.append(og);
     }
     if (!sel.dataset.wired) {
@@ -648,6 +651,42 @@ function renderDm(error) {
   bar.hidden = false;
   body.replaceChildren();
   document.body.classList.toggle('dm-on', packs.dm && !openSite);
+  if (packs.dm && openSite && lockedFound) {
+    document.body.classList.toggle('dm-on', lockedOpen);
+    if (lockedOpen) {
+      body.append(
+        h('p', {}, h('strong', {}, 'DM content is unlocked. '), 'Its encounters are at the end of the list, each marked DM ONLY. Do not share this screen with players.'),
+        h('a', { class: 'btn small primary', href: 'tracker.html' }, 'Battle tracker'),
+        h('button', { class: 'btn small', onclick: () => location.reload() }, 'Lock again'));
+      return;
+    }
+    const word = h('input', { type: 'password', placeholder: 'Passphrase', autocomplete: 'off', value: localStorage.getItem('encounters-dm-pass') || '' });
+    const open = h('button', { class: 'btn small primary' }, 'Unlock DM content');
+    const openLocked = async () => {
+      open.disabled = true;
+      open.textContent = 'Unlocking';
+      let texts;
+      try { texts = await unlock(lockedFound, word.value); } catch { renderDm('That passphrase does not open the DM content.'); return; }
+      try {
+        await libraryReady; // the fights name characters from the library
+        const had = new Set(PRESETS.map((p) => p.id));
+        await installMore(texts);
+        for (const p of PRESETS) if (!had.has(p.id)) p.locked = true;
+        dmTexts = [...(dmTexts || []), ...texts];
+        lockedOpen = true;
+        localStorage.setItem('encounters-dm-pass', word.value);
+        renderDm();
+        if (!openAsked()) renderAll();
+      } catch (err) { renderDm(`The DM content did not load: ${err.message}`); }
+    };
+    open.addEventListener('click', openLocked);
+    word.addEventListener('keydown', (e) => { if (e.key === 'Enter') openLocked(); });
+    body.append(
+      h('p', {}, 'Encounters for a campaign still being played. They open with the DM passphrase.'), word, open,
+      h('a', { class: 'btn small', href: 'tracker.html' }, 'Battle tracker'));
+    if (error) body.append(h('div', { class: 'err' }, error));
+    return;
+  }
   if (packs.dm && openSite) {
     body.append(
       h('p', {}, 'No DM content is locked right now. When there is, it opens here with the DM passphrase.'),
@@ -689,6 +728,15 @@ function renderDm(error) {
     h('label', { class: 'check' }, sure, 'I am running this campaign'),
     go);
   if (error) body.append(h('div', { class: 'err' }, error));
+}
+
+// A link can name its fight: ?fight=<id>. True once that fight is on the field.
+function openAsked() {
+  const want = new URLSearchParams(location.search).get('fight');
+  if (!want || !PRESETS.some((p) => p.id === want)) return false;
+  loadPreset(want);
+  renderAll(true);
+  return true;
 }
 
 // ------------------------------------------------------------------ wiring
@@ -741,13 +789,14 @@ function init() {
         dmTexts = await unlock(found, '');
         await installTexts(dmTexts);
         openSite = true;
-        renderAll();
+        lockedFound = await findLocked();
+        if (!openAsked()) renderAll();
       } catch { dmTexts = null; }
     }
     renderDm();
   });
   // the wider library: characters, villains and SRD monsters
-  import('../library/index.js?v=mwjk6oid').then(() => { libraryLoaded = true; renderAll(); }).catch(() => {});
+  libraryReady = import('../library/index.js?v=myethrk1').then(() => { libraryLoaded = true; renderAll(); }).catch(() => {});
   window.sim = { state, start, step, runBatch, get enc() { return enc; } };
 }
 

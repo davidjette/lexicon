@@ -3,9 +3,9 @@
 // owner's level and numbers. A companion stands on its owner's side, makes no death saves, and does not by
 // itself keep the party "standing" (it has no `pc` flag).
 
-import { melee, ranged, multi } from './lib.js?v=mwjk6oid';
-import { ALL } from './registry.js?v=mwjk6oid';
-import { cluster } from '../engine/zones.js?v=mwjk6oid';
+import { melee, ranged, multi } from './lib.js?v=myethrk1';
+import { ALL } from './registry.js?v=myethrk1';
+import { cluster } from '../engine/zones.js?v=myethrk1';
 
 const A = (str, dex, con, int, wis, cha) => ({ str, dex, con, int, wis, cha });
 const base = (o) => ({ side: 'pc', deathSaves: false, companion: true, smart: false, pos: 'front', ...o });

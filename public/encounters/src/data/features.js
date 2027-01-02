@@ -5,11 +5,11 @@
 // Templates are shared between fights, so nothing here keeps state in a closure: counters live on the
 // combatant (c.used, c.memo) and per-turn flags on c.turn.
 
-import { avgDice, rollDice } from '../engine/dice.js?v=mwjk6oid';
-import { slotLevels, sorceryPoints, cast, SPELLS } from './spells.js?v=mwjk6oid';
-import { melee as meleeAttack } from './lib.js?v=mwjk6oid';
-import { isEngaged } from '../engine/zones.js?v=mwjk6oid';
-import { steelDefender, drake, primalBeast, cannon, formFrom, shape, unshape } from './companions.js?v=mwjk6oid';
+import { avgDice, rollDice } from '../engine/dice.js?v=myethrk1';
+import { slotLevels, sorceryPoints, cast, SPELLS } from './spells.js?v=myethrk1';
+import { melee as meleeAttack } from './lib.js?v=myethrk1';
+import { isEngaged } from '../engine/zones.js?v=myethrk1';
+import { steelDefender, drake, primalBeast, cannon, formFrom, shape, unshape } from './companions.js?v=myethrk1';
 
 const foes = (E, c) => E.enemiesOf(c).filter((t) => !t.down);
 const friends = (E, c) => E.alliesOf(c).filter((a) => E.active(a));
@@ -1598,6 +1598,8 @@ const gunner = (x) => { if (x.tpl.actions.ranged) x.tpl.actions.ranged.noRangePe
 const bringAlong = (make) => (x) => ({
   onStart(E, c) {
     for (const tpl of [].concat(make(x.h, x))) {
+      // one creature can be listed on a sheet under several features (summon, command, essence)
+      if (E.list.some((p) => p.summonedBy === c.id && p.tpl.id === tpl.id)) continue;
       const pet = E.spawn(tpl, { side: c.side, name: tpl.name, after: c });
       pet.summonedBy = c.id;
       E.log('info', `${tpl.name} is at ${c.name}'s side.`, c);
