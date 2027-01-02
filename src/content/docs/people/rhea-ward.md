@@ -8,6 +8,9 @@ image:
 type: person
 kind: people
 tags:
+- Dawn
+- Bog
+- Leef
 - Rhea Ward
 - Rhea
 - Ensign Ward
@@ -31,6 +34,7 @@ fields:
   ggmtitle: Ensign, Astral Command; science officer
   status: Alive
 sources:
+- sources/sessions/siberys-2027-01-01-session-3.md
 - sources/sessions/siberys-2026-12-30-session-2.md
 - sources/sessions/siberys-2026-12-18-session-1.md
 - sources/sessions/grey-cloaks-2026-12-04-session-0.md
@@ -80,6 +84,22 @@ In [Siberys — Session 2](/sessions/siberys-session-2/) [Emiliano Green Jeans](
 Green Jeans had heard of her graduate paper, which dealt with the three kinds of [Khyber](/items/khyber-taxonomy/) and argued that [Honeydew](/items/honeydew/) might involve necromancy. She told him that a further ingredient was missing, "a magic beyond that, that no one seems to have really caught onto." The recruit who went missing before her, [Zigmund Burginbuns](/characters/zigmund-burginbuns/), had been at the Academy with her.
 
 On the flight to [Leef](/places/leef/) she cleared a way through a field of debris and saw the ship that was following them before it cloaked. At [the Booby Hatch](/places/the-booby-hatch/) she noticed the dragon medallion on the dancer Persephone, and saw McDycle's manner change when he spoke of Publius.
+
+In [Siberys — Session 3](/sessions/siberys-session-3/) she spoke with a three-headed dog, [Bog](/people/bog/), and won him from his masters. She threw off a spell from one of them and burned him with a rolling sphere of fire. The focus of her magic is a bracelet of black leather with three small beads of moonstone. She judged [Captain Zagnut](/people/captain-zagnut/)'s grief genuine, and kept from him the golden brooch of three dragons that she had taken from [Brother Dickwell](/people/malcolm-dickwell/)'s body.
+
+That night she dreamed again. A small golden dragon was in the room with her.
+
+> My name is Dawn. I am the spirit of Eberron. A spirit that is within you. A daughter of Eberron.
+
+> Your mission here is of the utmost importance. You must not fail.
+
+It said that Rhea could see it only because she was in her homeland.
+
+![The dragon in Rhea Ward's dream](/images/album/siberys-session-3-dawn.webp)
+
+*The dragon in Rhea Ward's dream.*
+
+In the morning she spoke with a bat that had belonged to the man held as [Publius](/people/publius/), and set it free.
 
 ## Before play
 

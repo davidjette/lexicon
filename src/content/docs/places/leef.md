@@ -2,6 +2,9 @@
 title: Leef
 description: The last eastern stop on the lightning rail, liberated from LeBeefe's occupation and refounded as the capital of the Republic of Talenta.
 tags:
+  - Captain Zagnut
+  - Malcolm Dickwell
+  - Publius
   - Leef
   - Leaf
   - Republic of Talenta
@@ -31,6 +34,7 @@ fields:
   history: Occupied by Grand Duke John C. LeBeefe with illithid city guards and Iron Veil; liberated by the future Inevitables and local defenders
   owner: The Republic of Talenta
 sources:
+  - sources/sessions/siberys-2027-01-01-session-3.md
   - sources/sessions/siberys-2026-12-30-session-2.md
   - sources/site/rebel-factions.txt
   - sources/wa/john-c-lebeefe-person.txt
@@ -123,5 +127,13 @@ Shony and Rhea reached the city in [Siberys — Session 2](/sessions/siberys-ses
 ![The landing pad at Leef](/images/album/siberys-session-2-leef-parking.webp)
 
 *The landing pad at Leef.*
+
+In [Siberys — Session 3](/sessions/siberys-session-3/) the leader of the Silver Flame in the city, [Brother Malcolm Dickwell](/people/malcolm-dickwell/), was found dead in the hands of two [cultists of the Eye](/organizations/the-cult-of-the-eye/). His temple is a large church on the hill at 14 Dragonfart Way. [Captain Zagnut](/people/captain-zagnut/) has the office of the old chancellor, in the Company's station house, and a man is held as [Publius](/people/publius/) in the Leef Maximum Security Prison. Company mercenaries stand at the street corners, and two of them tried to charge Shony an "out-of-towners tax".
+
+The city ends in the west at a row of warning signs, where the road goes on into [the New Mourning](/places/new-mourning/).
+
+![The end of the street in west Leef](/images/album/siberys-session-3-the-edge-of-town.webp)
+
+*The end of the street in west Leef.*
 
 ![Leef Lightning Rail and Air-Ship Terminal 2.png](/images/uploads/leef-lightning-rail-and-air-ship-termina-mu656kho.webp)

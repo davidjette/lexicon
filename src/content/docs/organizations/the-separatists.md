@@ -2,6 +2,8 @@
 title: The Separatists
 description: The armed movement on Eberron that opposes Locke Pierce and the Sovereignty, said to follow a prophet called Archimedes and to hold a weapon from the Hells.
 tags:
+  - Dragon Between
+  - Daniel Pinkwater
   - The Separatists
   - Separatists
   - Archimedes
@@ -32,6 +34,7 @@ fields:
   status: Active
   enemies: Locke Pierce; the Sovereignty of Realms; the Company; the Grey Cloaks
 sources:
+  - sources/sessions/siberys-2027-01-01-session-3.md
   - sources/sessions/siberys-2026-12-30-session-2.md
   - sources/sessions/siberys-2026-12-18-session-1.md
   - 'JL''s handout: Ramirez dossier, 2026-12-18'
@@ -42,7 +45,7 @@ campaigns:
 
 **Armed movement · Eberron · Opposed to [Locke Pierce](/people/locke-pierce/) and [the Sovereignty of Realms](/organizations/the-sovereignty-of-realms/) · Active**
 
-**The Separatists** are an armed movement on Eberron, active twenty years after First Contact, that opposes the rule of System Administrator [Locke Pierce](/people/locke-pierce/) and the presence of [the Sovereignty of Realms](/organizations/the-sovereignty-of-realms/). The name is the one used for them by the Sovereignty's officers and by the staff of [the Company](/organizations/sword-coast-trading-company/). What they call themselves has not been heard. In [Siberys — Session 1](/sessions/siberys-session-1/) five of them carried out [the attack on the Library Bar](/history/the-library-bar-attack/) aboard the station [Siberys](/places/siberys-station/).
+**The Separatists** are an armed movement on Eberron, active twenty years after First Contact, that opposes the rule of System Administrator [Locke Pierce](/people/locke-pierce/) and the presence of [the Sovereignty of Realms](/organizations/the-sovereignty-of-realms/). The name is the one used for them by the Sovereignty's officers and by the staff of [the Company](/organizations/sword-coast-trading-company/). The Company's file in Leef calls them **the Dragon Between**. What they call themselves has not been heard. In [Siberys — Session 1](/sessions/siberys-session-1/) five of them carried out [the attack on the Library Bar](/history/the-library-bar-attack/) aboard the station [Siberys](/places/siberys-station/).
 
 ## In their own words
 
@@ -73,6 +76,18 @@ Everything known of the movement's leader comes from Lieutenant Commander Ramire
 ## Publius
 
 The movement's pamphlets are signed Publius and give [Leef](/places/leef/) as their place of publication. Ramirez carried a tattered, yellowed copy, and the waiter had another in his breast pocket when he died. "It might be a pseudonym, it might not be," Ramirez said of the name. She believes that Publius may lead to Archimedes, and finding him is the first task she gave [Shony Hemlock](/people/shony-hemlock/) and [Rhea Ward](/people/rhea-ward/). Of the people who read him she said: "They're simple people, but quite dangerous."
+
+In [Siberys — Session 3](/sessions/siberys-session-3/) the Company's own file named him as Daniel Pinkwater, a halfling who had been in the Leef Maximum Security Prison for about three weeks. See [Publius](/people/publius/).
+
+## The Company's file
+
+[Shony Hemlock](/people/shony-hemlock/) read a file headed "Dragon Between" on the desk of [Captain Zagnut](/people/captain-zagnut/). It describes a nativist and nationalist cult, opposed to the Lexicon, to [Locke Pierce](/people/locke-pierce/) and to the Company. It has powerful cells in the major cities of Khorvaire, above all in East [Sharn](/places/sharn/). It is purported to supply weapons to Sarlona in [the war](/history/the-war-in-sarlona/) against Khorvaire. Its leader is purported to be Archimedes, who by current information is a folk legend.
+
+Somebody had carved "Archimedes lives" into the news screen outside the station house.
+
+![The news, on a screen outside the Company's station house in Leef](/images/album/siberys-session-3-archimedes-lives.webp)
+
+*The news, on a screen outside the Company's station house in Leef.*
 
 ## The weapon
 

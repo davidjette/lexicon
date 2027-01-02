@@ -8,6 +8,7 @@ image:
 type: person
 kind: people
 tags:
+- Malcolm Dickwell
 - Sleave McDycle
 - McDycle
 - The Booby Hatch
@@ -26,6 +27,7 @@ fields:
   ggmtitle: Owner of the Booby Hatch, Leef
   status: Alive
 sources:
+- sources/sessions/siberys-2027-01-01-session-3.md
 - sources/sessions/siberys-2026-12-30-session-2.md
 - sources/sessions/siberys-2026-12-18-session-1.md
 published: '2026-12-30'
@@ -56,3 +58,13 @@ The dying waiter had shouted "For the dragon between!" McDycle went on that he w
 > You stay away from Zagnut and his cronies. They're not to be trusted.
 
 Shony is to return in a couple of days to interview the staff.
+
+## The Company's file
+
+In [Siberys — Session 3](/sessions/siberys-session-3/) [Shony Hemlock](/people/shony-hemlock/) read in a file of [Captain Zagnut](/people/captain-zagnut/)'s that McDycle runs a prostitution ring, and that the dead churchman [Brother Malcolm Dickwell](/people/malcolm-dickwell/) was a frequent customer. McDycle and Zagnut hate each other. Dickwell was on good terms with both.
+
+Two of McDycle's men had followed Shony and Rhea from the club that night. They walked into a *snare* that Shony had laid and were left hanging by their feet.
+
+![The two men from the Booby Hatch find the snare](/images/album/siberys-session-3-the-hanging-men.webp)
+
+*The two men from the Booby Hatch find the snare.*

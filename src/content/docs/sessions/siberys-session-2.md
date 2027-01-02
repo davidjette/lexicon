@@ -420,7 +420,7 @@ The session ended as they left the club.
 
 [Shony Hemlock](/people/shony-hemlock/) (Dave) · [Rhea Ward](/people/rhea-ward/) (Nico) · [Emiliano Green Jeans](/people/emiliano-green-jeans/) · [Director Brandenburg](/people/director-brandenburg/) · Cinnamon, his secretary · Julius, a droid · the two parking attendants · a Company guard · the girl from the New Mourning · Bruno, doorman of [the Booby Hatch](/places/the-booby-hatch/) · Persephone and Dionysus, dancers · the warforged bartender · the tout from Magnificent Myrons · [Sleave McDycle](/people/sleave-mcdycle/) and two guards · a man in a towel
 
-Named and not seen: [Olan Ramirez](/people/olan-ramirez/) · [Zigmund Burginbuns](/characters/zigmund-burginbuns/) · Archimedes · Publius · Captain Zagnut · Digital Dan · Sable · [Andromeda Starweaver](/people/andromeda-starweaver/)
+Named and not seen: [Olan Ramirez](/people/olan-ramirez/) · [Zigmund Burginbuns](/characters/zigmund-burginbuns/) · Archimedes · [Publius](/people/publius/) · [Captain Zagnut](/people/captain-zagnut/) · Digital Dan · Sable · [Andromeda Starweaver](/people/andromeda-starweaver/)
 
 ## Consequences
 

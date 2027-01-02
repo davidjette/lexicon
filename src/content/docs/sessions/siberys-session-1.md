@@ -395,7 +395,7 @@ The passenger manifests are kept in Customer Services by a gnome named Gerald Ti
 
 [Shony Hemlock](/people/shony-hemlock/) (Dave) · [Rhea Ward](/people/rhea-ward/) (Nico) · [Olan Ramirez](/people/olan-ramirez/) · [Director Brandenburg](/people/director-brandenburg/) · Commander Green Jeans · Macaroni Gorilla Salad · Pumpy Festoon · four Separatist gunmen · the bartender of the Library Bar · Company mercenaries and medical officers · [the Lexicon](/items/the-lexicon/), at a station terminal
 
-Named and not seen: Archimedes · Publius · Sleave McDycle · Captain Zagnut · Gerald Tinselfoot · [Locke Pierce](/people/locke-pierce/) · [Zero-One](/people/zero-one-fema-nolan/) · [Billy Tremblepike](/people/billy-tremblepike/) · PFC Rigobert Tremblepike · the missing recruit
+Named and not seen: Archimedes · [Publius](/people/publius/) · Sleave McDycle · [Captain Zagnut](/people/captain-zagnut/) · Gerald Tinselfoot · [Locke Pierce](/people/locke-pierce/) · [Zero-One](/people/zero-one-fema-nolan/) · [Billy Tremblepike](/people/billy-tremblepike/) · PFC Rigobert Tremblepike · the missing recruit
 
 ## Consequences
 

@@ -4,6 +4,7 @@ description: The war between Locke Pierce's Khorvaire and the Army of the Inspir
 type: conflict
 kind: history
 tags:
+- The Separatists
 - The War in Sarlona
 - Sarlona
 - Army of the Inspired
@@ -26,6 +27,7 @@ fields:
   outcome: Undecided
   status: Ongoing; 50,000 Khorvarian dead
 sources:
+- sources/sessions/siberys-2027-01-01-session-3.md
 - sources/sessions/siberys-2026-12-18-session-1.md
 - "JL's handout: Ramirez dossier, 2026-12-18"
 published: '2026-12-19'
@@ -51,6 +53,9 @@ The picture with it showed Pierce and [Zero-One](/people/zero-one-fema-nolan/) a
 - Khorvaire's dead on the continent number 50,000. Company mercenaries fight and die beside the Khorvarian forces.
 - The dead of that day included Private First Class Rigobert Tremblepike, aged 23, grandson of Duke [Billy Tremblepike](/people/billy-tremblepike/).
 - The broadcast itself asked how much longer the war could last.
+
+- The Company's file on [the Separatists](/organizations/the-separatists/), read in [Siberys — Session 3](/sessions/siberys-session-3/), says that they are purported to supply Sarlona with weapons.
+- A hidden note found in Leef in the same session, from E to P, reads: "The package delivered to Sarlona will not return to Sharn until after election."
 
 ## Off-world
 

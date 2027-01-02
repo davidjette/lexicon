@@ -2,6 +2,8 @@
 title: New Mourning
 description: The toxic wasteland left when the rising against John C. LeBeefe collapsed Newham City in an otherworldly explosion.
 tags:
+  - The Eye
+  - Bog
   - New Mourning
   - Newham
   - John C. LeBeefe
@@ -28,6 +30,7 @@ fields:
   owner: Unclaimed
   defenses: The land itself
 sources:
+  - sources/sessions/siberys-2027-01-01-session-3.md
   - sources/sessions/siberys-2026-12-30-session-2.md
   - sources/site/rebel-factions.txt
   - sources/wa/john-c-lebeefe-person.txt
@@ -81,3 +84,5 @@ Nothing lives in New Mourning. Everything that made Newham — the lake named af
 ## Twenty years after First Contact
 
 In [Siberys — Session 2](/sessions/siberys-session-2/) New Mourning could be seen from orbit as a dark mark on Khorvaire, smaller than that of the Mournland. In Leef a scarred girl of eight or nine told Shony Hemlock: "My family's from the New Mourning, so I know what it's like when something bad happens."
+
+In [Siberys — Session 3](/sessions/siberys-session-3/) people were found to be living there. [The cult of the Eye](/organizations/the-cult-of-the-eye/) has its home in the New Mourning, and the two of its members who were seen in Leef were mutated, as was their three-headed dog, [Bog](/people/bog/), who called the place "good home, bad food." The signs at the edge of Leef warn of collapse, toxic air, no power and hostile entities.

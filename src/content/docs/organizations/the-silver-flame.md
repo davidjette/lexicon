@@ -4,6 +4,8 @@ description: The faith the Empire outlawed, whose paladins hold the Thrane front
 type: organization
 kind: organizations
 tags:
+- Malcolm Dickwell
+- Siberys (campaign)
 - The Silver Flame
 - Silver Flame
 - Zero-One
@@ -26,6 +28,7 @@ fields:
   allies: Fulcrum, the Nest, the Inevitables, R.U.S.T., the Republic of Talenta
   enemies: The Empire, the Iron Veil, the Black Doves, Project E.D.E.N.
 sources:
+- sources/sessions/siberys-2027-01-01-session-3.md
 - sources/site/rebel-factions.txt
 - sources/site/sharn-episode-summaries.txt
 - sources/site/korth-episode-summaries.txt
@@ -48,6 +51,7 @@ image:
   alt: "Paladins hold the portal"
   caption: "A winged paladin with a flaming sword and a line of armoured knights hold a glowing portal against a horde of rotting undead."
 campaigns:
+  - siberys
   - the-unforeseen-strike-back
 ---
 
@@ -88,6 +92,10 @@ In [Korth Ep 23](/sessions/korth-ep-23-the-father-of-the-hundreds/), under [Mt. 
 > I have learned of the Faith of the Silver Flame. It is a beautiful one, one of the purest I have found in all my travels across the stars. Rarely is there a tradition which exalts the spirit of all without the vain personification of such a power as being the same as one race or another. I commend you, Paladin. I believe you are an example of what could make the Sovereignty great.
 
 Zero-One, freed from the Lazaret, returned to Sharn with the Inevitables. Aboard the *Revenge* Dario told her he could not see the Flame, only darkness, fog and smoke. She answered: "Where there's smoke, there's fire."
+
+## Twenty years after First Contact
+
+[Zero-One](/people/zero-one-fema-nolan/) is "her holiness" on the news, and holds prayers for the dead in East Sharn with [Locke Pierce](/people/locke-pierce/). In [Siberys — Session 3](/sessions/siberys-session-3/) its leader in [Leef](/places/leef/), [Brother Malcolm Dickwell](/people/malcolm-dickwell/), was found dead. [Captain Zagnut](/people/captain-zagnut/), the Company's man there and a believer, said that some people call the Faith corrupt and find "the Church's connections with the Sovereignty and the Company to be distasteful."
 
 ## THE REBEL FACTIONS FILE — WHO THE FLAME IS
 

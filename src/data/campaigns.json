@@ -136,6 +136,10 @@
 				"people/director-brandenburg",
 				"people/emiliano-green-jeans",
 				"people/sleave-mcdycle",
+				"people/captain-zagnut",
+				"people/malcolm-dickwell",
+				"people/publius",
+				"people/bog",
 				"people/locke-pierce",
 				"people/eric-the-cleric",
 				"people/gemma-corso",
@@ -154,6 +158,7 @@
 			"organizations": [
 				"organizations/the-sovereignty-of-realms",
 				"organizations/the-separatists",
+				"organizations/the-cult-of-the-eye",
 				"organizations/osr3g"
 			],
 			"history": [
@@ -163,7 +168,8 @@
 			"sessions": [
 				"sessions/siberys-session-0",
 				"sessions/siberys-session-1",
-				"sessions/siberys-session-2"
+				"sessions/siberys-session-2",
+				"sessions/siberys-session-3"
 			],
 			"lore": []
 		}

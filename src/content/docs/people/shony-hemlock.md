@@ -8,6 +8,9 @@ image:
 type: person
 kind: people
 tags:
+- Watz
+- Captain Zagnut
+- Leef
 - Shony Hemlock
 - Shony
 - Shonough Hemlock
@@ -32,6 +35,7 @@ fields:
   ggmtitle: Investigator, Internal Affairs, Humanoid Resources, the Company
   status: Alive
 sources:
+- sources/sessions/siberys-2027-01-01-session-3.md
 - sources/sessions/siberys-2026-12-30-session-2.md
 - sources/sessions/siberys-2026-12-18-session-1.md
 - sources/dave/2026-11-21-shony-hemlock.md
@@ -49,7 +53,7 @@ campaigns:
 
 ## Description
 
-He looks like a young astral elf: thin, precise and dark-skinned, with close-cropped hair, a narrow moustache and a single earring. He wears a suit and tie and no hat. He is a changeling, and the elf is the face he presents. His sidearm is a hand crossbow built to look like a pistol, which he calls his bolt gun. His spell focus is a brass pocket watch, a scroller, on which he also takes his notes. A black cat keeps near him.
+He looks like a young astral elf: thin, precise and dark-skinned, with close-cropped hair, a narrow moustache and a single earring. He wears a suit and tie and no hat. He is a changeling, and the elf is the face he presents. His sidearm is a hand crossbow built to look like a pistol, which he calls his bolt gun. His spell focus is a brass pocket watch, a scroller, on which he also takes his notes. His familiar is a black cat named Watz.
 
 ![Studies of Shony Hemlock's head from eight angles](/images/album/shony-hemlock-study-heads.webp)
 
@@ -90,6 +94,16 @@ He kept Ramirez's mission from Brandenburg, who offered him money to inform on h
 ![Shony Hemlock flies the shuttle down by hand](/images/album/siberys-session-2-the-debris-field.webp)
 
 *Shony Hemlock flies the shuttle down by hand.*
+
+In [Siberys — Session 3](/sessions/siberys-session-3/) he killed a servant of [the Eye](/organizations/the-cult-of-the-eye/) in an alley in Leef and took the news of [Brother Dickwell](/people/malcolm-dickwell/)'s death to [Captain Zagnut](/people/captain-zagnut/). He read the captain's files while the captain was out, and offered him help: "Let's build you a little shelter before it hits." He found the hidden note in the apartment of the man held as [Publius](/people/publius/), and refused to pay two Company guards a tax that they had made up.
+
+> Your captain has already given me free rein to not have to deal with impediments from people like you.
+
+Asked his age by Rhea he said, "I'm an adult. I've seen it all." Asked whether he had a tattoo he said, "Nothing I can show at work." He dreams of alleys without an end and of someone whose face he cannot see.
+
+![Shony Hemlock declines to pay the out-of-towners' tax](/images/album/siberys-session-3-the-tax.webp)
+
+*Shony Hemlock declines to pay the out-of-towners' tax.*
 
 ## Before play
 
